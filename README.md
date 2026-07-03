@@ -1,13 +1,13 @@
 # my-kanata
 
-> A single-layer-first keyboard layout optimized for programming and writing.
+> A SpaceFn-based keyboard layout centered on a single layer, optimized for programming and writing.
 
 ## Why This Layout
 
-- Mnemonic keys reduce lookup cost.
-- Editing and navigation stay near the home row.
-- Left hand edits. Right hand navigates.
-- Timing-sensitive behavior is limited to `Space`/Shift/RAlt tap-hold and base-layer combos.
+- Mnemonic key placement minimizes the cognitive cost of recalling and locating keys.
+- Core editing and navigation keys stay close to the home row.
+- The left hand handles editing; the right hand handles navigation.
+- Timing-sensitive behavior is limited to `Space`, `Shift`, `RAlt` tap-holds, and base-layer combos.
 
 ## Quick Map
 
@@ -39,7 +39,7 @@ Labels are shortened to keep the README readable on GitHub.
 The base layer stays close to QWERTY, with a few tap-hold edits:
 
 - `CapsLock` acts as `Left Ctrl`.
-- The physical `Insert` key {selects the current line}: `Home`, then `Shift+End`.
+- The physical `Insert` key selects the current line via `Home`, then `Shift+End`.
 - Left/Right Shift tap `(`/`)` and hold as Shift.
 - Right Alt taps as RAlt and holds as Shift.
 
@@ -64,6 +64,7 @@ The base layer stays close to QWERTY, with a few tap-hold edits:
 ## SpaceFn Layer
 
 Hold `Space` for this layer. Release it to return to base.
+`▽` means transparent/pass-through: the key keeps its base-layer behavior.
 
 ```text
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-------+ +-----+
