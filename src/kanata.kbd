@@ -57,8 +57,8 @@
 
 (defalias
      spfn           (tap-hold $tt $ht _    (layer-while-held spacefnlayer))
-     lsb            (tap-hold $tt $ht S-9  lsft)
-     rsb            (tap-hold $tt $ht S-0  rsft)
+     lsb            (tap-hold-press $tt $ht S-9  lsft)
+     rsb            (tap-hold-press $tt $ht S-0  rsft)
      als            (tap-hold $tt $ht ralt lsft)
 )
 
