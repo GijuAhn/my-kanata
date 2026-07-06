@@ -21,7 +21,7 @@
 
 (deflayer spacefnlayer
      _    f1   f2   f3   f4   f5   f6   f7   f8   f9   f10  f11  f12  _    _
-     _    esc  [    ret  ]    tab  ins  pgup up   pgdn @snp @pap @nap _    _
+     _    [    ]    esc  ret  tab  ins  pgup up   pgdn prnt @pap @nap _    _
      _    lalt spc  del  bspc @row home left down rght end  _    _
      _    mrgt mlft @cpy @pst brk  =    -    @clf @crt menu _         @ma↑
      _    _    _              _              _    _    caps      @ma← @ma↓ @ma→
@@ -51,7 +51,6 @@
      crt            C-rght                        ;;Ctrl+Right
      nap            A-esc                         ;;Next App
      pap            A-S-esc                       ;;Prev App
-     snp            M-S-s                         ;;Capture Screen / Print Screen
      row            (macro home S-end)            ;;Select current Line(Row)
 )
 
