@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="354" viewBox="0 0 1480 354" role="img" aria-labelledby="title desc">
+  <title id="title">Superwork Base layer on a Windows keyboard</title>
+  <desc id="desc">Highlighted keys show their Base actions. For dual-role keys the tap action comes first.</desc>
+  <style>text { font-family: "Segoe UI", "DejaVu Sans", sans-serif; }
+    .normal rect { fill: #ffffff; stroke: #c9d2dc; } .normal text { fill: #39485a; }
+    .edit rect { fill: #d3eee6; stroke: #75ad9e; } .edit text { fill: #114c40; }
+    .nav rect { fill: #dbeafb; stroke: #8baed6; } .nav text { fill: #1b456e; }
+    .layer rect { fill: #e6e1f4; stroke: #aa9ac9; } .layer text { fill: #49356c; }
+    .mouse rect { fill: #f9e5c7; stroke: #cfac76; } .mouse text { fill: #664420; }
+    .system rect { fill: #dfe9ef; stroke: #99adbb; } .system text { fill: #314858; }
+    .device rect { fill: #f7f8fa; stroke: #9ca7b5; stroke-dasharray: 4 2; } .device text { fill: #536477; }
+  </style>
+  <rect width="1480" height="354" rx="10" fill="#f1f4f7"/>
+  <g id="row-1">
+    <g id="key-esc" class="normal" transform="translate(12 8)"><title>Esc</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">Esc</text></g>
+    <g id="key-f1" class="normal" transform="translate(140 8)"><title>F1</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">F1</text></g>
+    <g id="key-f2" class="normal" transform="translate(204 8)"><title>F2</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">F2</text></g>
+    <g id="key-f3" class="normal" transform="translate(268 8)"><title>F3</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">F3</text></g>
+    <g id="key-f4" class="normal" transform="translate(332 8)"><title>F4</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">F4</text></g>
+    <g id="key-f5" class="normal" transform="translate(428 8)"><title>F5</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">F5</text></g>
+    <g id="key-f6" class="normal" transform="translate(492 8)"><title>F6</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">F6</text></g>
+    <g id="key-f7" class="normal" transform="translate(556 8)"><title>F7</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">F7</text></g>
+    <g id="key-f8" class="normal" transform="translate(620 8)"><title>F8</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">F8</text></g>
+    <g id="key-f9" class="normal" transform="translate(716 8)"><title>F9</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">F9</text></g>
+    <g id="key-f10" class="normal" transform="translate(780 8)"><title>F10</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">F10</text></g>
+    <g id="key-f11" class="normal" transform="translate(844 8)"><title>F11</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">F11</text></g>
+    <g id="key-f12" class="normal" transform="translate(908 8)"><title>F12</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">F12</text></g>
+    <g id="key-prnt" class="normal" transform="translate(997.6 8)"><title>PrtSc</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">PrtSc</text></g>
+    <g id="key-slck" class="normal" transform="translate(1061.6 8)"><title>ScrLk</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">ScrLk</text></g>
+    <g id="key-brk" class="normal" transform="translate(1125.6 8)"><title>Pause</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">Pause</text></g>
+    <g id="key-f13" class="edit" transform="translate(1215.2 8)"><title>F13 · Select all</title><rect width="60.5" height="51.5" rx="5"/><text x="5" y="13" font-size="12" font-weight="600" text-anchor="start">F13</text><text x="30.2" y="30.8" font-size="16.5" font-weight="650" text-anchor="middle">Select</text><text x="30.2" y="46.3" font-size="16.5" font-weight="650" text-anchor="middle">all</text></g>
+    <g id="key-f14" class="edit" transform="translate(1279.2 8)"><title>F14 · Copy</title><rect width="60.5" height="51.5" rx="5"/><text x="5" y="13" font-size="12" font-weight="600" text-anchor="start">F14</text><text x="30.2" y="38.9" font-size="17.5" font-weight="650" text-anchor="middle">Copy</text></g>
+    <g id="key-f15" class="edit" transform="translate(1343.2 8)"><title>F15 · Paste</title><rect width="60.5" height="51.5" rx="5"/><text x="5" y="13" font-size="12" font-weight="600" text-anchor="start">F15</text><text x="30.2" y="38.9" font-size="17.5" font-weight="650" text-anchor="middle">Paste</text></g>
+    <g id="key-f16" class="edit" transform="translate(1407.2 8)"><title>F16 · Bksp</title><rect width="60.5" height="51.5" rx="5"/><text x="5" y="13" font-size="12" font-weight="600" text-anchor="start">F16</text><text x="30.2" y="38.9" font-size="17.5" font-weight="650" text-anchor="middle">Bksp</text></g>
+  </g>
+  <g id="row-2">
+    <g id="key-grv" class="normal" transform="translate(12 72)"><title>`</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">`</text></g>
+    <g id="key-1" class="normal" transform="translate(76 72)"><title>1</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">1</text></g>
+    <g id="key-2" class="normal" transform="translate(140 72)"><title>2</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">2</text></g>
+    <g id="key-3" class="normal" transform="translate(204 72)"><title>3</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">3</text></g>
+    <g id="key-4" class="normal" transform="translate(268 72)"><title>4</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">4</text></g>
+    <g id="key-5" class="normal" transform="translate(332 72)"><title>5</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">5</text></g>
+    <g id="key-6" class="normal" transform="translate(396 72)"><title>6</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">6</text></g>
+    <g id="key-7" class="normal" transform="translate(460 72)"><title>7</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">7</text></g>
+    <g id="key-8" class="normal" transform="translate(524 72)"><title>8</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">8</text></g>
+    <g id="key-9" class="normal" transform="translate(588 72)"><title>9</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">9</text></g>
+    <g id="key-0" class="normal" transform="translate(652 72)"><title>0</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">0</text></g>
+    <g id="key--2d" class="normal" transform="translate(716 72)"><title>-</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">-</text></g>
+    <g id="key--3d" class="normal" transform="translate(780 72)"><title>=</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">=</text></g>
+    <g id="key-bspc" class="normal" transform="translate(844 72)"><title>Backspace</title><rect width="124.5" height="51.5" rx="5"/><text x="62.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">Backspace</text></g>
+    <g id="key-ins" class="edit" transform="translate(997.6 72)"><title>Insert · Select line</title><rect width="60.5" height="51.5" rx="5"/><text x="5" y="13" font-size="12" font-weight="600" text-anchor="start">Insert</text><text x="30.2" y="30.8" font-size="16.5" font-weight="650" text-anchor="middle">Select</text><text x="30.2" y="46.3" font-size="16.5" font-weight="650" text-anchor="middle">line</text></g>
+    <g id="key-home" class="normal" transform="translate(1061.6 72)"><title>Home</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">Home</text></g>
+    <g id="key-pgup" class="normal" transform="translate(1125.6 72)"><title>PgUp</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">PgUp</text></g>
+    <g id="key-nlck" class="edit" transform="translate(1215.2 72)"><title>NumLk · =</title><rect width="60.5" height="51.5" rx="5"/><text x="5" y="13" font-size="12" font-weight="600" text-anchor="start">NumLk</text><text x="30.2" y="38.9" font-size="17.5" font-weight="650" text-anchor="middle">=</text></g>
+    <g id="key-kp-2f" class="normal" transform="translate(1279.2 72)"><title>÷</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">÷</text></g>
+    <g id="key-kp-2a" class="normal" transform="translate(1343.2 72)"><title>×</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">×</text></g>
+    <g id="key-kp-2d" class="normal" transform="translate(1407.2 72)"><title>-</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">-</text></g>
+  </g>
+  <g id="row-3">
+    <g id="key-tab" class="normal" transform="translate(12 127)"><title>Tab</title><rect width="92.5" height="51.5" rx="5"/><text x="46.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">Tab</text></g>
+    <g id="key-q" class="normal" transform="translate(108 127)"><title>Q</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">Q</text></g>
+    <g id="key-w" class="normal" transform="translate(172 127)"><title>W</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">W</text></g>
+    <g id="key-e" class="normal" transform="translate(236 127)"><title>E</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">E</text></g>
+    <g id="key-r" class="normal" transform="translate(300 127)"><title>R</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">R</text></g>
+    <g id="key-t" class="normal" transform="translate(364 127)"><title>T</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">T</text></g>
+    <g id="key-y" class="normal" transform="translate(428 127)"><title>Y</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">Y</text></g>
+    <g id="key-u" class="normal" transform="translate(492 127)"><title>U</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">U</text></g>
+    <g id="key-i" class="normal" transform="translate(556 127)"><title>I</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">I</text></g>
+    <g id="key-o" class="normal" transform="translate(620 127)"><title>O</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">O</text></g>
+    <g id="key-p" class="normal" transform="translate(684 127)"><title>P</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">P</text></g>
+    <g id="key--5b" class="normal" transform="translate(748 127)"><title>[</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">[</text></g>
+    <g id="key--5d" class="normal" transform="translate(812 127)"><title>]</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">]</text></g>
+    <g id="key--5c" class="normal" transform="translate(876 127)"><title>\</title><rect width="92.5" height="51.5" rx="5"/><text x="46.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">\</text></g>
+    <g id="key-del" class="normal" transform="translate(997.6 127)"><title>Delete</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.2" font-size="15.9" font-weight="500" text-anchor="middle">Delete</text></g>
+    <g id="key-end" class="normal" transform="translate(1061.6 127)"><title>End</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">End</text></g>
+    <g id="key-pgdn" class="normal" transform="translate(1125.6 127)"><title>PgDn</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">PgDn</text></g>
+    <g id="key-kp7" class="normal" transform="translate(1215.2 127)"><title>7</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">7</text></g>
+    <g id="key-kp8" class="normal" transform="translate(1279.2 127)"><title>8</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">8</text></g>
+    <g id="key-kp9" class="normal" transform="translate(1343.2 127)"><title>9</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">9</text></g>
+    <g id="key-kp-2b" class="normal" transform="translate(1407.2 127)"><title>+</title><rect width="60.5" height="106.5" rx="5"/><text x="30.2" y="59.4" font-size="18" font-weight="500" text-anchor="middle">+</text></g>
+  </g>
+  <g id="row-4">
+    <g id="key-caps" class="layer" transform="translate(12 182)"><title>Caps Lock · L Ctrl</title><rect width="108.5" height="51.5" rx="5"/><text x="5" y="13" font-size="12" font-weight="600" text-anchor="start">Caps Lock</text><text x="54.2" y="38.9" font-size="17.5" font-weight="650" text-anchor="middle">L Ctrl</text></g>
+    <g id="key-a" class="normal" transform="translate(124 182)"><title>A</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">A</text></g>
+    <g id="key-s" class="normal" transform="translate(188 182)"><title>S</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">S</text></g>
+    <g id="key-d" class="normal" transform="translate(252 182)"><title>D</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">D</text></g>
+    <g id="key-f" class="normal" transform="translate(316 182)"><title>F</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">F</text></g>
+    <g id="key-g" class="normal" transform="translate(380 182)"><title>G</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">G</text></g>
+    <g id="key-h" class="normal" transform="translate(444 182)"><title>H</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">H</text></g>
+    <g id="key-j" class="normal" transform="translate(508 182)"><title>J</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">J</text></g>
+    <g id="key-k" class="normal" transform="translate(572 182)"><title>K</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">K</text></g>
+    <g id="key-l" class="normal" transform="translate(636 182)"><title>L</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">L</text></g>
+    <g id="key--3b" class="normal" transform="translate(700 182)"><title>;</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">;</text></g>
+    <g id="key--27" class="normal" transform="translate(764 182)"><title>&#x27;</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">&#x27;</text></g>
+    <g id="key-ret" class="normal" transform="translate(828 182)"><title>Enter</title><rect width="140.5" height="51.5" rx="5"/><text x="70.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">Enter</text></g>
+    <g id="key-kp4" class="normal" transform="translate(1215.2 182)"><title>4</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">4</text></g>
+    <g id="key-kp5" class="normal" transform="translate(1279.2 182)"><title>5</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">5</text></g>
+    <g id="key-kp6" class="normal" transform="translate(1343.2 182)"><title>6</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">6</text></g>
+  </g>
+  <g id="row-5">
+    <g id="key-lsft" class="layer" transform="translate(12 237)"><title>L Shift · (  /  L Shift</title><rect width="140.5" height="51.5" rx="5"/><text x="5" y="13" font-size="12" font-weight="600" text-anchor="start">L Shift</text><text x="70.2" y="38.9" font-size="17.5" font-weight="650" text-anchor="middle">(  /  L Shift</text></g>
+    <g id="key-z" class="normal" transform="translate(156 237)"><title>Z</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">Z</text></g>
+    <g id="key-x" class="normal" transform="translate(220 237)"><title>X</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">X</text></g>
+    <g id="key-c" class="normal" transform="translate(284 237)"><title>C</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">C</text></g>
+    <g id="key-v" class="normal" transform="translate(348 237)"><title>V</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">V</text></g>
+    <g id="key-b" class="normal" transform="translate(412 237)"><title>B</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">B</text></g>
+    <g id="key-n" class="normal" transform="translate(476 237)"><title>N</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">N</text></g>
+    <g id="key-m" class="normal" transform="translate(540 237)"><title>M</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">M</text></g>
+    <g id="key--2c" class="normal" transform="translate(604 237)"><title>,</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">,</text></g>
+    <g id="key--2e" class="normal" transform="translate(668 237)"><title>.</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">.</text></g>
+    <g id="key--2f" class="normal" transform="translate(732 237)"><title>/</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">/</text></g>
+    <g id="key-rsft" class="layer" transform="translate(796 237)"><title>R Shift · )  /  R Shift</title><rect width="172.5" height="51.5" rx="5"/><text x="5" y="13" font-size="12" font-weight="600" text-anchor="start">R Shift</text><text x="86.2" y="38.9" font-size="17.5" font-weight="650" text-anchor="middle">)  /  R Shift</text></g>
+    <g id="key-up" class="normal" transform="translate(1061.6 237)"><title>↑</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">↑</text></g>
+    <g id="key-kp1" class="normal" transform="translate(1215.2 237)"><title>1</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">1</text></g>
+    <g id="key-kp2" class="normal" transform="translate(1279.2 237)"><title>2</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">2</text></g>
+    <g id="key-kp3" class="normal" transform="translate(1343.2 237)"><title>3</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">3</text></g>
+    <g id="key-kprt" class="normal" transform="translate(1407.2 237)"><title>Enter</title><rect width="60.5" height="106.5" rx="5"/><text x="30.2" y="59.4" font-size="18" font-weight="500" text-anchor="middle">Enter</text></g>
+  </g>
+  <g id="row-6">
+    <g id="key-lctl" class="normal" transform="translate(12 292)"><title>L Ctrl</title><rect width="76.5" height="51.5" rx="5"/><text x="38.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">L Ctrl</text></g>
+    <g id="key-lmet" class="normal" transform="translate(92 292)"><title>L Win</title><rect width="76.5" height="51.5" rx="5"/><text x="38.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">L Win</text></g>
+    <g id="key-lalt" class="normal" transform="translate(172 292)"><title>L Alt</title><rect width="76.5" height="51.5" rx="5"/><text x="38.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">L Alt</text></g>
+    <g id="key-spc" class="layer" transform="translate(252 292)"><title>Space · Space  /  SpaceFn</title><rect width="396.5" height="51.5" rx="5"/><text x="5" y="13" font-size="12" font-weight="600" text-anchor="start">Space</text><text x="198.2" y="38.9" font-size="17.5" font-weight="650" text-anchor="middle">Space  /  SpaceFn</text></g>
+    <g id="key-ralt" class="layer" transform="translate(652 292)"><title>R Alt · RAlt LShift</title><rect width="76.5" height="51.5" rx="5"/><text x="5" y="13" font-size="12" font-weight="600" text-anchor="start">R Alt</text><text x="38.2" y="30.6" font-size="17.5" font-weight="650" text-anchor="middle">RAlt</text><text x="38.2" y="47.1" font-size="17.5" font-weight="650" text-anchor="middle">LShift</text></g>
+    <g id="key-rmet" class="normal" transform="translate(732 292)"><title>R Win</title><rect width="76.5" height="51.5" rx="5"/><text x="38.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">R Win</text></g>
+    <g id="key-menu" class="layer" transform="translate(812 292)"><title>Menu · SpaceFn</title><rect width="76.5" height="51.5" rx="5"/><text x="5" y="13" font-size="12" font-weight="600" text-anchor="start">Menu</text><text x="38.2" y="38.9" font-size="17.5" font-weight="650" text-anchor="middle">SpaceFn</text></g>
+    <g id="key-rctl" class="layer" transform="translate(892 292)"><title>R Ctrl · RCtrl LCtrl</title><rect width="76.5" height="51.5" rx="5"/><text x="5" y="13" font-size="12" font-weight="600" text-anchor="start">R Ctrl</text><text x="38.2" y="30.6" font-size="17.5" font-weight="650" text-anchor="middle">RCtrl</text><text x="38.2" y="47.1" font-size="17.5" font-weight="650" text-anchor="middle">LCtrl</text></g>
+    <g id="key-left" class="normal" transform="translate(997.6 292)"><title>←</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">←</text></g>
+    <g id="key-down" class="normal" transform="translate(1061.6 292)"><title>↓</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">↓</text></g>
+    <g id="key-rght" class="normal" transform="translate(1125.6 292)"><title>→</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">→</text></g>
+    <g id="key-kp0" class="normal" transform="translate(1215.2 292)"><title>0</title><rect width="124.5" height="51.5" rx="5"/><text x="62.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">0</text></g>
+    <g id="key-kp-2e" class="normal" transform="translate(1343.2 292)"><title>.</title><rect width="60.5" height="51.5" rx="5"/><text x="30.2" y="31.9" font-size="18" font-weight="500" text-anchor="middle">.</text></g>
+  </g>
+</svg>

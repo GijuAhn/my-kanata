@@ -1,30 +1,36 @@
+;; Superwork, using the key codes reported by a standard Windows keyboard.
+;; The four optional keys above the keypad report F13 through F16.
+;; XX reserves a device-control position on SpaceFn and suppresses its Base action.
 (defcfg
      process-unmapped-keys no
      concurrent-tap-hold yes
 )
 
 (defsrc
-     grv  1    2    3    4    5    6    7    8    9    0    -    =    bspc ins
-     tab  q    w    e    r    t    y    u    i    o    p    [    ]    \    del
-     caps a    s    d    f    g    h    j    k    l    ;    '    ret
-     lsft z    x    c    v    b    n    m    ,    .    /    rsft      up
-     lctl lmet lalt           spc            ralt rmet rctl      left down rght
+     esc        f1   f2   f3     f4       f5   f6   f7   f8       f9   f10  f11  f12     prnt  slck brk     f13  f14  f15  f16
+     grv  1    2    3    4    5    6    7    8    9    0    -    =    bspc     ins  home pgup     nlck kp/  kp*  kp-
+     tab  q    w    e    r    t    y    u    i    o    p    [    ]    \        del  end  pgdn     kp7  kp8  kp9  kp+
+     caps a    s    d    f    g    h    j    k    l    ;    '    ret                              kp4  kp5  kp6
+     lsft z    x    c    v    b    n    m    ,    .    /    rsft                      up          kp1  kp2  kp3  kprt
+     lctl lmet lalt           spc                 ralt rmet menu rctl            left down rght     kp0       kp.
 )
 
 (deflayer base
-     grv  1    2    3    4    5    6    7    8    9    0    -    =    bspc @row
-     tab  q    w    e    r    t    y    u    i    o    p    [    ]    \    del
-     lctl a    s    d    f    g    h    j    k    l    ;    '    ret
-     @lsb z    x    c    v    b    n    m    ,    .    /    @rsb      up
-     lctl lmet lalt           @spfn          @als rmet rctl      left down rght
+     esc        f1   f2   f3     f4       f5   f6   f7   f8       f9   f10  f11  f12     prnt  slck brk     C-a  @cpy @pst bspc
+     grv  1    2    3    4    5    6    7    8    9    0    -    =    bspc     @row home pgup     =    kp/  kp*  kp-
+     tab  q    w    e    r    t    y    u    i    o    p    [    ]    \        del  end  pgdn     kp7  kp8  kp9  kp+
+     lctl a    s    d    f    g    h    j    k    l    ;    '    ret                              kp4  kp5  kp6
+     @lsb z    x    c    v    b    n    m    ,    .    /    @rsb                      up          kp1  kp2  kp3  kprt
+     lctl @lwin lalt          @spfn               @als @rwin @fn @rcl            left down rght     kp0       kp.
 )
 
 (deflayer spacefnlayer
-     _    f1   f2   f3   f4   f5   f6   f7   f8   f9   f10  f11  f12  _    _
-     _    [    ]    esc  ret  tab  ins  pgup up   pgdn prnt @pap @nap _    _
-     _    lalt spc  del  bspc @row home left down rght end  _    _
-     _    mrgt mlft @cpy @pst brk  =    -    @clf @crt menu _         @ma↑
-     _    _    _              _              _    _    caps      @ma← @ma↓ @ma→
+     C-S-esc    @dim @brt @files @calc    XX   XX   prev pp       next mute vold volu    @wlk  XX   XX      XX   XX   XX   XX
+     _    f1   f2   f3   f4   f5   f6   f7   f8   f9   f10  f11  f12  _        _    _    _        nlck _    _    _
+     _    [    ]    esc  ret  tab  ins  pgup up   pgdn prnt @pap @nap _        @cad _    _        @wh↑ @ma↑ @wh↓ mrgt
+     _    lalt spc  del  bspc @row home left down rght end  _    _                                @ma← @ma↓ @ma→
+     _    C-z  C-x  @cpy @pst brk  =    -    @clf @crt menu _                         _           mbck mmid mfwd _
+     _    _    _              _                   _    _    _    caps            _    _    _        mlft      _
 )
 
 (defvar
@@ -51,17 +57,40 @@
      crt            C-rght                        ;;Ctrl+Right
      nap            A-esc                         ;;Next App
      pap            A-S-esc                       ;;Prev App
-     row            (macro home S-end)            ;;Select current Line(Row)
+     cad            C-A-del                       ;; Windows handles secure attention separately from injected keys.
+     row            (macro home S-end)            ;; M0 selects the current line.
 )
 
 (defalias
-     spfn           (tap-hold $tt $ht _    (layer-while-held spacefnlayer))
+     fn             (layer-while-held spacefnlayer)
+     spfn           (tap-hold $tt $ht spc @fn)
      lsb            (tap-hold-press $tt $ht S-9  lsft)
      rsb            (tap-hold-press $tt $ht S-0  rsft)
      als            (tap-hold $tt $ht ralt lsft)
+     rcl            (tap-hold $tt $ht rctl lctl)
 )
 
+;; Lock Win toggles both physical Windows keys for this Kanata session.
+(defvirtualkeys win-lock nop0)
 (defalias
+     wlk            (on-press toggle-virtualkey win-lock)
+     lwin           (fork lmet XX (nop0))
+     rwin           (fork rmet XX (nop0))
+)
+
+;; Windows uses VK_LAUNCH_APP1 (182) for My Computer and VK_LAUNCH_APP2 (183)
+;; for Calculator, subject to the system's application assignments. Screen
+;; brightness uses consumer HID controls which this Windows backend cannot emit.
+(platform (win winiov2 wintercept)
+     (defalias dim XX brt XX files (arbitrary-code 182) calc (arbitrary-code 183)))
+(platform (linux)
+     (defalias dim brdn brt brup files (arbitrary-code 157) calc calc))
+(platform (macos)
+     (defalias dim brdn brt brup files XX calc XX))
+
+(defalias
+     wh↑            (mwheel-up   50 120)
+     wh↓            (mwheel-down 50 120)
      ma↑            (movemouse-accel-up    5 750 1 5)
      ma←            (movemouse-accel-left  5 750 1 5)
      ma↓            (movemouse-accel-down  5 750 1 5)

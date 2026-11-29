@@ -1,128 +1,102 @@
 # my-kanata
 
-> A SpaceFn-based keyboard layout centered on a single layer, optimized for programming and writing.
+The Superwork layout brings the Keychron K5 Pro editing and navigation layers to a Windows keyboard. Tap `Space` to type a space. Hold it for about 150 ms to edit with the left hand, navigate with the right, or use the numeric keypad as a mouse.
 
-## Why This Layout
+## Run on Windows
 
-- Mnemonic key placement minimizes the cognitive cost of recalling and locating keys.
-- Core editing and navigation keys stay close to the home row.
-- The left hand handles editing; the right hand handles navigation.
-- Timing-sensitive behavior is limited to `Space`, `Shift`, `RAlt` tap-holds, and base-layer combos.
+Run this command from the repository root. The bundled WinIOv2 build is Kanata 1.12.0.
 
-## Quick Map
-
-| Area                 | Behavior                                                       |
-| -------------------- | -------------------------------------------------------------- |
-| Base typing          | QWERTY-style typing, with `CapsLock` mapped to `Left Ctrl`     |
-| `Space` tap          | Normal Space                                                   |
-| `Space` hold         | Momentary `SpaceFn` layer                                      |
-| Left-hand `SpaceFn`  | Brackets, Esc/Enter/Tab, Alt/Space, editing, clipboard, clicks |
-| Right-hand `SpaceFn` | Home, End, arrows, Page Up/Down, system keys, app switching    |
-| Base combos          | Undo, cut, copy, paste, volume control                         |
-| Safety rule          | Base combos are disabled inside `SpaceFn`                      |
-
-## Files
-
-| Path                       | Purpose                                            |
-| -------------------------- | -------------------------------------------------- |
-| `src/kanata.kbd`           | Runtime config loaded by Kanata                    |
-| `assets/kanata_core.kbd`   | Core reference copy                                |
-| `assets/kanata_expand.kbd` | Expanded backup with unused or experimental layers |
-
-## Diagram Guide
-
-The compact diagrams follow a Leopold FC660M-style physical layout.
-Labels are shortened to keep the README readable on GitHub.
-
-## Base Layer
-
-The base layer stays close to QWERTY, with a few tap-hold edits:
-
-- `CapsLock` acts as `Left Ctrl`.
-- The physical `Insert` key selects the current line via `Home`, then `Shift+End`.
-- Left/Right Shift tap `(`/`)` and hold as Shift.
-- Right Alt taps as RAlt and holds as Shift.
-
-```text
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-------+ +-----+
-|  `  |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  9  |  0  |  -  |  =  | Bspc  | |SelLn|
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-------+ +-----+
-+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+ +-----+
-|  Tab  |  Q  |  W  |  E  |  R  |  T  |  Y  |  U  |  I  |  O  |  P  |  [  |  ]  |  \  | | Del |
-+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+ +-----+
-+---------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+---------+
-|  LCtrl  |  A  |  S  |  D  |  F  |  G  |  H  |  J  |  K  |  L  |  ;  |  '  |  Enter  |
-+---------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+---------+
-+-----------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----------+   +-----+
-|  LS / (   |  Z  |  X  |  C  |  V  |  B  |  N  |  M  |  ,  |  .  |  /  |  RS / )   |   | Up  |
-+-----------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----------+   +-----+
-+-------+-------+-------+-----------------------------+-------+-------+-------+   +-----+-----+-----+
-| LCtrl | LMeta | LAlt  |            SpaceFn          | LS/RA | RMeta | RCtrl |   |Left |Down |Right|
-+-------+-------+-------+-----------------------------+-------+-------+-------+   +-----+-----+-----+
+```powershell
+.\src\kanata_windows_tty_winIOv2_x64.exe --cfg .\src\kanata.kbd
 ```
 
-## SpaceFn Layer
+To check the configuration without starting the remapper, add `--check` to the command. The maps below assume ordinary Windows key codes. If the photographed layout is already stored on a K5 Pro, it can run on its own. To use Kanata, choose a keyboard profile that sends ordinary inputs such as `Space`, `Caps Lock` and `Insert` so Kanata can handle their Superwork actions.
 
-Hold `Space` for this layer. Release it to return to base.
-`▽` means transparent/pass-through: the key keeps its base-layer behavior.
+The K5 Pro’s physical `Fn` (`MO(3)`) operates inside the keyboard. On a keyboard that sends `Menu` (Application), holding that key activates SpaceFn immediately. [K5 Pro factory keymap](https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k5_pro/ansi/rgb/keymaps/via/keymap.c)
 
-```text
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-------+ +-----+
-|  ▽  | F1  | F2  | F3  | F4  | F5  | F6  | F7  | F8  | F9  | F10 | F11 | F12 |   ▽   | |  ▽  |
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-------+ +-----+
-+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+ +-----+
-|   ▽   |  [  |  ]  | Esc | Ret | Tab | Ins |PgUp |  ↑  |PgDn |PrtSc|Prev |Next |  ▽  | |  ▽  |
-+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+ +-----+
-+---------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+---------+
-|    ▽    | Alt | Spc | Del |Bspc |SelLn|Home |  ←  |  ↓  |  →  | End |  ▽  |    ▽    |
-+---------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+---------+
-+-----------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----------+   +-----+
-|     ▽     |RClk |LClk |Copy |Paste|Break|  =  |  -  | C←  | C→  |Menu |     ▽     |   | M↑  |
-+-----------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----------+   +-----+
-+-------+-------+-------+-----------------------------+-------+-------+-------+   +-----+-----+-----+
-|   ▽   |   ▽   |   ▽   |               ▽             |   ▽   |   ▽   | CapLk |   | M←  | M↓  | M→  |
-+-------+-------+-------+-----------------------------+-------+-------+-------+   +-----+-----+-----+
-```
+## Base layer
 
-## SpaceFn Key Reference
+![Superwork Base. Highlighted keycaps show tap-hold modifiers, line selection on Insert, equals on Num Lock and the four optional keys above the keypad.](assets/superwork-base.svg)
 
-| Group              | Physical keys         | `SpaceFn` action                                 | Mnemonic                                                 |
-| ------------------ | --------------------- | ------------------------------------------------ | -------------------------------------------------------- |
-| Function keys      | `1`..`=`              | `F1`..`F12`                                      | Number row becomes the function row                      |
-| Basic control      | `E` / `R` / `T`       | Escape / Enter / Tab                             | `E`=Escape, `R`=Return, `T`=Tab                          |
-| Brackets           | `Q` / `W`             | `[` / `]`                                        | Bracket pair from left to right: `Q` opens, `W` closes   |
-| System keys        | `Y` / `P`             | Insert / PrintScreen                             | `Y`=Yank/insert point, `P`=PrintScreen                   |
-| Arrow cluster      | `I` / `K` / `J` / `L` | Up / Down / Left / Right                         | `IJKL` arrow diamond: `I` above `K`, `J` left, `L` right |
-| Page movement      | `U` / `O`             | Page Up / Page Down                              | `U`=page Up, `O`=page dOwn                               |
-| Line edges         | `H` / `;`             | Home / End                                       | `H`=Home, `;`=end-of-line punctuation                    |
-| App switching      | `[` / `]`             | Previous / next app: `Alt+Shift+Esc` / `Alt+Esc` | Bracket direction: `[` previous, `]` next                |
-| Left-hand editing  | `D` / `F` / `G`       | Delete / Backspace / Select current line         | `D`=Delete, `F`=Fix typo backward, `G`=Grab line         |
-| Clipboard          | `C` / `V`             | Copy / paste via `Ctrl+Insert` / `Shift+Insert`  | `C`=Copy, `V`=paste by `Ctrl+V` muscle memory            |
-| Modifier and Space | `A` / `S`             | Left Alt / Space                                 | `A`=Alt, `S`=Space                                       |
-| Mouse clicks       | `Z` / `X`             | Mouse right / left click                         | `Z`=secondary click, `X`=click/select target             |
-| Symbols and pause  | `B` / `N` / `M`       | Pause/Break / `=` / `-`                          | `B`=Break, `N`=Name binding, `M`=Minus                   |
-| Word movement      | `,` / `.`             | Ctrl+Left / Ctrl+Right                           | `,`=`<` previous word, `.`=`>` next word                 |
-| Menu               | `/`                   | Context Menu                                     | `/?`=help/context menu                                   |
-| Mouse movement     | Arrow keys            | Accelerated mouse movement                       | Arrow keys move the pointer in the same direction        |
-| CapsLock toggle    | `Right Ctrl`          | CapsLock                                         | Right-side control toggles CapsLock state                |
+On highlighted keys the small legend identifies the **physical key**. For dual-role keys the **tap** action comes first and the **hold** action second.
 
-## Base Combos
+| Physical key | Tap or single press | Hold |
+| --- | --- | --- |
+| `Space` | Space | SpaceFn |
+| `Left Shift` / `Right Shift` | `(` / `)` | Left Shift / Right Shift |
+| `Right Alt` | Right Alt (한/영 on Korean Type 1) | Left Shift |
+| `Right Ctrl` | Right Ctrl (한자 on Korean Type 1) | Left Ctrl |
+| `Menu` | — | SpaceFn from key-down |
 
-These combos work on base only.
-They are disabled inside `SpaceFn`, so fast edit chords stay deterministic.
+The Korean IME functions depend on the Windows keyboard layout. The two tap actions send the original right-side modifier keys.
 
-| Keys    | Action          |
-| ------- | --------------- |
-| `Z + X` | Undo: `Ctrl+Z`  |
-| `X + C` | Cut: `Ctrl+X`   |
-| `C + V` | Copy: `Ctrl+C`  |
-| `V + B` | Paste: `Ctrl+V` |
-| `M + ,` | Volume down     |
-| `M + .` | Volume up       |
-| `, + .` | Mute            |
+| Physical key | Base action |
+| --- | --- |
+| `Caps Lock` | Left Ctrl |
+| `Insert` | **M0, select the current line.** Press and release `Home`, then press `Shift+End`. |
+| `Num Lock` | `=` (hold Shift for `+`). Use `SpaceFn+Num Lock` to toggle Num Lock. |
+| `F13` / `F14` / `F15` / `F16`, if present | Select all (`Ctrl+A`) / copy (`Ctrl+Insert`) / paste (`Shift+Insert`) / Backspace. These are the four positions above the K5 Pro keypad. |
 
-## References
+## SpaceFn layer
 
-- Kanata project: https://github.com/jtroo/kanata
-- Kanata configuration guide: https://github.com/jtroo/kanata/blob/main/docs/config.adoc
-- Kanata key names source: https://github.com/jtroo/kanata/blob/main/parser/src/keys/mod.rs
+![Superwork SpaceFn. Editing is on the left, I J K L move the caret, and the keypad controls the mouse. White keys inherit Base and dashed keys mark device controls.](assets/superwork-spacefn.svg)
+
+Hold `Space` or `Menu` while pressing the physical keys below. Releasing the layer key returns to Base. **White keys inherit Base**, including `Insert` for M0 and the four physical arrows for ordinary cursor movement. Dashed outlines mark device controls with no output in the Windows profile.
+
+| Physical keys | SpaceFn action |
+| --- | --- |
+| `1` through `0`, `-`, `=` | `F1` through `F12`, in order |
+| `Q` / `W` | `[` / `]` |
+| `E` / `R` / `T` | Escape / Enter / Tab |
+| `Y` / `P` | Insert / Print Screen |
+| `A` / `S` | Left Alt / Space |
+| `D` / `F` / `G` | Delete / Backspace / **M0, select the current line** |
+| `Z` / `X` / `C` / `V` | Undo (`Ctrl+Z`) / cut (`Ctrl+X`) / copy (`Ctrl+Insert`) / paste (`Shift+Insert`) |
+| `I` / `J` / `K` / `L` | ↑ / ← / ↓ / → |
+| `U` / `O` and `H` / `;` | Page Up / Page Down and Home / End |
+| `,` / `.` | Previous / next word (`Ctrl+Left` / `Ctrl+Right`) |
+| `[` / `]` | Previous / next app (`Alt+Shift+Esc` / `Alt+Esc`) |
+| `B` / `N` / `M` / `/` | Pause / `=` / `-` / context menu |
+| `Right Ctrl` | Caps Lock. Holding Left Shift as well produces Scroll Lock. |
+| `Esc` / `Delete` | Task Manager (`Ctrl+Shift+Esc`) / `Ctrl+Alt+Delete` key chord |
+| `F3` / `F4` | Windows app-launch keys for My Computer and Calculator. Windows controls which apps open. |
+| `F7` / `F8` / `F9` | Previous track / play or pause / next track |
+| `F10` / `F11` / `F12` | Mute / volume down / volume up |
+| `Print Screen` | Toggle both Windows keys off or on for the current Kanata session (the photo’s *Lock Win*). |
+
+### Numeric keypad
+
+Hold SpaceFn for the mouse actions. Holding a direction accelerates the pointer. Holding a wheel key repeats one notch every 50 ms. The keypad `+` and `0` also work as held buttons for dragging.
+
+| Key | Action | Key | Action |
+| --- | --- | --- | --- |
+| `7` / `9` | Wheel up / down | `8` / `5` | Move pointer up / down |
+| `4` / `6` | Move pointer left / right | `1` / `3` | Back / forward buttons (4 / 5) |
+| `0` / `+` | Left / right buttons (1 / 2) | `2` | Middle button (3) |
+| `Num Lock` | Toggle Num Lock | `/`, `*`, `-`, `.`, `Enter` | Inherit their Base keypad actions |
+
+### Device and Windows controls
+
+The reference assigns screen brightness to `F1/F2`, keyboard backlight level to `F5/F6`, RGB toggle and mode to the `Scroll Lock/Pause` positions, and Bluetooth slots 1–3 and battery status to `F13`–`F16`. On Windows these SpaceFn positions are reserved. Use the keyboard’s own controls for these functions. In particular, holding SpaceFn with `F16` produces no Backspace. [Kanata WinIOv2 output](https://github.com/jtroo/kanata/blob/v1.12.0/src/oskbd/windows/mod.rs) · [K5 Pro firmware keymap](https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k5_pro/ansi/rgb/keymaps/via/keymap.c)
+
+`SpaceFn+Delete` emits the three configured keys. To open the Windows security screen, use physical `Ctrl+Alt+Delete`. Windows handles that secure attention sequence separately. [Microsoft secure attention documentation](https://learn.microsoft.com/en-us/windows/win32/api/sas/nf-sas-sendsas)
+
+## Base combos
+
+Press both keys within 20 ms. These existing combos are active only on Base, so each SpaceFn editing key works independently.
+
+| Keys | Action |
+| --- | --- |
+| `Z + X` / `X + C` | Undo (`Ctrl+Z`) / cut (`Ctrl+X`) |
+| `C + V` / `V + B` | Copy (`Ctrl+C`) / paste (`Ctrl+V`) |
+| `M + ,` / `M + .` / `, + .` | Volume down / volume up / mute |
+
+## Files and references
+
+| File | Purpose |
+| --- | --- |
+| [src/kanata.kbd](src/kanata.kbd) | Superwork runtime configuration |
+| [Layout references](assets/keyboard-layout-editor-permalink.md) | Current diagrams and earlier layout-editor links |
+| [Core layout](assets/kanata_core.kbd) / [expanded layout](assets/kanata_expand.kbd) | Earlier compact layout and experimental layers |
+
+Configuration syntax and platform key names are documented upstream. [Kanata 1.12.0 guide](https://jtroo.github.io/config-1.12.0.html) · [Kanata key names](https://github.com/jtroo/kanata/blob/v1.12.0/parser/src/keys/mod.rs)
