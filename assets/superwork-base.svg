@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1480" height="398" viewBox="0 0 1480 398" role="img" aria-labelledby="title desc">
-  <title id="title">Superwork Base layer</title>
-  <desc id="desc">Each keycap shows its main action. Purple marks keys with a changed tap or hold action.</desc>
+  <title id="title">Keychron K5 Pro Superwork Base layer</title>
+  <desc id="desc">Purple marks positions that differ from a standard ANSI keyboard. Dual-role keys show both their tap and hold actions.</desc>
   <style>
     text { font-family: "Segoe UI", "DejaVu Sans", "Malgun Gothic", "Noto Sans KR", sans-serif; }
     .keys rect { fill: #F8FAFC; stroke: #9AAABB; }
@@ -25,6 +25,18 @@
     <g id="key-prnt" transform="translate(997.6 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">PrtSc</text></g>
     <g id="key-slck" transform="translate(1061.6 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">ScrLk</text></g>
     <g id="key-brk" transform="translate(1125.6 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Pause</text></g>
+    <g id="key-extra-circle" class="remapped" transform="translate(1215.2 8)">
+      <title>○ Select All (Ctrl+A)</title>
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Select</tspan><tspan x="30.25" y="35.75">All</tspan></text>
+    </g>
+    <g id="key-extra-triangle" class="remapped" transform="translate(1279.2 8)"><title>△ Copy (Ctrl+Insert)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Copy</text></g>
+    <g id="key-extra-square" class="remapped" transform="translate(1343.2 8)"><title>□ Paste (Shift+Insert)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Paste</text></g>
+    <g id="key-extra-cross" class="remapped" transform="translate(1407.2 8)">
+      <title>× Backspace</title>
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Back</tspan><tspan x="30.25" y="35.75">space</tspan></text>
+    </g>
   </g>
   <g id="row-2" class="keys" font-size="17.5" font-weight="600">
     <g id="key-grv" transform="translate(12 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">`</text></g>
@@ -95,7 +107,11 @@
     <g id="key-kp6" transform="translate(1343.2 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">6</text></g>
   </g>
   <g id="row-5" class="keys" font-size="17.5" font-weight="600">
-    <g id="key-lsft" class="remapped" transform="translate(12 237)"><title>Tap for an opening parenthesis. Hold for Left Shift.</title><rect width="140.5" height="51.5" rx="5"/><text x="70.25" y="25.75">(</text></g>
+    <g id="key-lsft" class="remapped" transform="translate(12 237)">
+      <title>Tap for an opening parenthesis. Hold for Left Shift.</title>
+      <rect width="140.5" height="51.5" rx="5"/>
+      <text font-size="16"><tspan x="70.25" y="15.75">TAP: (</tspan><tspan x="70.25" y="35.75">HOLD: LShift</tspan></text>
+    </g>
     <g id="key-z" transform="translate(156 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Z</text></g>
     <g id="key-x" transform="translate(220 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">X</text></g>
     <g id="key-c" transform="translate(284 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">C</text></g>
@@ -106,7 +122,11 @@
     <g id="key--2c" transform="translate(604 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">,</text></g>
     <g id="key--2e" transform="translate(668 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">.</text></g>
     <g id="key--2f" transform="translate(732 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">/</text></g>
-    <g id="key-rsft" class="remapped" transform="translate(796 237)"><title>Tap for a closing parenthesis. Hold for Right Shift.</title><rect width="172.5" height="51.5" rx="5"/><text x="86.25" y="25.75">)</text></g>
+    <g id="key-rsft" class="remapped" transform="translate(796 237)">
+      <title>Tap for a closing parenthesis. Hold for Right Shift.</title>
+      <rect width="172.5" height="51.5" rx="5"/>
+      <text font-size="16"><tspan x="86.25" y="15.75">TAP: )</tspan><tspan x="86.25" y="35.75">HOLD: RShift</tspan></text>
+    </g>
     <g id="key-up" transform="translate(1061.6 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">↑</text></g>
     <g id="key-kp1" transform="translate(1215.2 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">1</text></g>
     <g id="key-kp2" transform="translate(1279.2 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">2</text></g>
@@ -117,11 +137,23 @@
     <g id="key-lctl" transform="translate(12 292)"><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75">LCtrl</text></g>
     <g id="key-lmet" transform="translate(92 292)"><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75">LWin</text></g>
     <g id="key-lalt" transform="translate(172 292)"><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75">LAlt</text></g>
-    <g id="key-spc" class="remapped" transform="translate(252 292)"><title>Tap for Space. Hold for SpaceFn.</title><rect width="396.5" height="51.5" rx="5"/><text x="198.25" y="25.75">Space</text></g>
-    <g id="key-ralt" class="remapped" transform="translate(652 292)"><title>Tap for Right Alt (한/영 on Korean Type 1). Hold for Left Shift.</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75">RAlt</text></g>
+    <g id="key-spc" class="remapped" transform="translate(252 292)">
+      <title>Tap for Space. Hold for SpaceFn.</title>
+      <rect width="396.5" height="51.5" rx="5"/>
+      <text font-size="16"><tspan x="198.25" y="15.75">TAP: Space</tspan><tspan x="198.25" y="35.75">HOLD: SpaceFn</tspan></text>
+    </g>
+    <g id="key-ralt" class="remapped" transform="translate(652 292)">
+      <title>Tap for Right Alt (한/영 on Korean Type 1). Hold for Left Shift.</title>
+      <rect width="76.5" height="51.5" rx="5"/>
+      <text font-size="14.5"><tspan x="38.25" y="11.75">T: RAlt</tspan><tspan x="38.25" y="25.75">(한/영)</tspan><tspan x="38.25" y="39.75">H: LShift</tspan></text>
+    </g>
     <g id="key-rmet" transform="translate(732 292)"><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75">RWin</text></g>
-    <g id="key-menu" class="remapped" transform="translate(812 292)"><title>Hold for SpaceFn.</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75">SpaceFn</text></g>
-    <g id="key-rctl" class="remapped" transform="translate(892 292)"><title>Tap for Right Ctrl (한자 on Korean Type 1). Hold for Left Ctrl.</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75">RCtrl</text></g>
+    <g id="key-menu" transform="translate(812 292)"><title>Windows Menu (Application) key</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75">Menu</text></g>
+    <g id="key-rctl" class="remapped" transform="translate(892 292)">
+      <title>Tap for Right Ctrl (한자 on Korean Type 1). Hold for Left Ctrl.</title>
+      <rect width="76.5" height="51.5" rx="5"/>
+      <text font-size="14.5"><tspan x="38.25" y="11.75">T: RCtrl</tspan><tspan x="38.25" y="25.75">(한자)</tspan><tspan x="38.25" y="39.75">H: LCtrl</tspan></text>
+    </g>
     <g id="key-left" transform="translate(997.6 292)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">←</text></g>
     <g id="key-down" transform="translate(1061.6 292)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">↓</text></g>
     <g id="key-rght" transform="translate(1125.6 292)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">→</text></g>
@@ -130,6 +162,6 @@
   </g>
   <g id="legend" role="group" aria-label="Key color legend">
     <path d="M12 354.5H1468" fill="none" stroke="#c4cfd9"/>
-    <g class="remapped" transform="translate(12 367)"><rect width="18" height="18" rx="4"/><text x="26" y="14" font-size="15" font-weight="600">변경된 키 / Remapped</text></g>
+    <g class="remapped" transform="translate(12 367)"><rect width="18" height="18" rx="4"/><text x="26" y="14" font-size="15" font-weight="600">변경·추가된 키 / Remapped or added</text></g>
   </g>
 </svg>
