@@ -10,7 +10,7 @@
     .editing rect { fill: #C8EEDC; stroke: #508A73; } .editing text { fill: #164B37; }
     .function rect { fill: #FBE9AB; stroke: #A78A3F; } .function text { fill: #5A4315; }
     .modifier rect { fill: #E5D9FB; stroke: #9074B7; } .modifier text { fill: #4A316B; }
-    .mouse rect { fill: #FFD8C4; stroke: #BE805F; } .mouse text { fill: #60351E; }
+    .mouse rect { fill: #DADADA; stroke: #858585; } .mouse text { fill: #303030; }
     .transparent text { fill: #465568; }
   </style>
   <rect width="1480" height="398" rx="10" fill="#f1f4f7"/>

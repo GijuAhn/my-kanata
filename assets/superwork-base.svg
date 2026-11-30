@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1480" height="398" viewBox="0 0 1480 398" role="img" aria-labelledby="title desc">
   <title id="title">Keychron K5 Pro Superwork Base layer</title>
-  <desc id="desc">Purple marks positions that differ from a standard ANSI keyboard. Dual-role keys show both their tap and hold actions.</desc>
+  <desc id="desc">Purple marks positions that differ from a standard ANSI keyboard. The number row shows Shift symbols above the unshifted characters. Dual-role keys show both their tap and hold actions.</desc>
   <style>
     text { font-family: "Segoe UI", "DejaVu Sans", "Malgun Gothic", "Noto Sans KR", sans-serif; }
     .keys rect { fill: #F8FAFC; stroke: #9AAABB; }
@@ -39,19 +39,19 @@
     </g>
   </g>
   <g id="row-2" class="keys" font-size="17.5" font-weight="600">
-    <g id="key-grv" transform="translate(12 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">`</text></g>
-    <g id="key-1" transform="translate(76 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">1</text></g>
-    <g id="key-2" transform="translate(140 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">2</text></g>
-    <g id="key-3" transform="translate(204 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">3</text></g>
-    <g id="key-4" transform="translate(268 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">4</text></g>
-    <g id="key-5" transform="translate(332 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">5</text></g>
-    <g id="key-6" transform="translate(396 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">6</text></g>
-    <g id="key-7" transform="translate(460 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">7</text></g>
-    <g id="key-8" transform="translate(524 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">8</text></g>
-    <g id="key-9" transform="translate(588 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">9</text></g>
-    <g id="key-0" transform="translate(652 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">0</text></g>
-    <g id="key--2d" transform="translate(716 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">-</text></g>
-    <g id="key--3d" transform="translate(780 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">=</text></g>
+    <g id="key-grv" transform="translate(12 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">~</tspan><tspan x="30.25" y="35.75">`</tspan></text></g>
+    <g id="key-1" transform="translate(76 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">!</tspan><tspan x="30.25" y="35.75">1</tspan></text></g>
+    <g id="key-2" transform="translate(140 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">@</tspan><tspan x="30.25" y="35.75">2</tspan></text></g>
+    <g id="key-3" transform="translate(204 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">#</tspan><tspan x="30.25" y="35.75">3</tspan></text></g>
+    <g id="key-4" transform="translate(268 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">$</tspan><tspan x="30.25" y="35.75">4</tspan></text></g>
+    <g id="key-5" transform="translate(332 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">%</tspan><tspan x="30.25" y="35.75">5</tspan></text></g>
+    <g id="key-6" transform="translate(396 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">^</tspan><tspan x="30.25" y="35.75">6</tspan></text></g>
+    <g id="key-7" transform="translate(460 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">&amp;</tspan><tspan x="30.25" y="35.75">7</tspan></text></g>
+    <g id="key-8" transform="translate(524 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">*</tspan><tspan x="30.25" y="35.75">8</tspan></text></g>
+    <g id="key-9" transform="translate(588 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">(</tspan><tspan x="30.25" y="35.75">9</tspan></text></g>
+    <g id="key-0" transform="translate(652 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">)</tspan><tspan x="30.25" y="35.75">0</tspan></text></g>
+    <g id="key--2d" transform="translate(716 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">_</tspan><tspan x="30.25" y="35.75">-</tspan></text></g>
+    <g id="key--3d" transform="translate(780 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">+</tspan><tspan x="30.25" y="35.75">=</tspan></text></g>
     <g id="key-bspc" transform="translate(844 72)"><rect width="124.5" height="51.5" rx="5"/><text x="62.25" y="25.75">Backspace</text></g>
     <g id="key-ins" class="remapped" transform="translate(997.6 72)">
       <title>Select the current line (Home, then Shift+End)</title>
@@ -138,9 +138,9 @@
     <g id="key-lmet" transform="translate(92 292)"><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75">LWin</text></g>
     <g id="key-lalt" transform="translate(172 292)"><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75">LAlt</text></g>
     <g id="key-spc" class="remapped" transform="translate(252 292)">
-      <title>Tap for Space. Hold for SpaceFn.</title>
+      <title>Tap for Space. Hold to activate the SpaceFn layer.</title>
       <rect width="396.5" height="51.5" rx="5"/>
-      <text font-size="16"><tspan x="198.25" y="15.75">TAP: Space</tspan><tspan x="198.25" y="35.75">HOLD: SpaceFn</tspan></text>
+      <text font-size="16"><tspan x="198.25" y="15.75">TAP: Space</tspan><tspan x="198.25" y="35.75">HOLD: SpaceFn Layer</tspan></text>
     </g>
     <g id="key-ralt" class="remapped" transform="translate(652 292)">
       <title>Tap for Right Alt (한/영 on Korean Type 1). Hold for Left Shift.</title>
