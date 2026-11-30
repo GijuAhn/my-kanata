@@ -1,6 +1,6 @@
 # my-kanata
 
-The Superwork layout brings the Keychron K5 Pro editing and navigation layers to a Windows keyboard. Tap `Space` to type a space. Hold it for about 150 ms to edit with the left hand, navigate with the right, or use the numeric keypad as a mouse.
+Superwork is an editing and navigation layout for standard Windows keyboards. Tap `Space` to type a space. Hold it for about 150 ms to edit with the left hand, navigate with the right, or use the numeric keypad as a mouse.
 
 ## Run on Windows
 
@@ -10,15 +10,17 @@ Run this command from the repository root. The bundled WinIOv2 build is Kanata 1
 .\src\kanata_windows_tty_winIOv2_x64.exe --cfg .\src\kanata.kbd
 ```
 
-To check the configuration without starting the remapper, add `--check` to the command. The maps below assume ordinary Windows key codes. If the photographed layout is already stored on a K5 Pro, it can run on its own. To use Kanata, choose a keyboard profile that sends ordinary inputs such as `Space`, `Caps Lock` and `Insert` so Kanata can handle their Superwork actions.
+To check the configuration without starting the remapper, add `--check` to the command. Use a keyboard profile that sends ordinary key codes such as `Space`, `Caps Lock` and `Insert`. Holding `Menu` (Application) activates SpaceFn immediately. A dedicated Fn key can serve this role if its keyboard profile sends `Menu` to Windows.
 
-The K5 Pro’s physical `Fn` (`MO(3)`) operates inside the keyboard. On a keyboard that sends `Menu` (Application), holding that key activates SpaceFn immediately. [K5 Pro factory keymap](https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k5_pro/ansi/rgb/keymaps/via/keymap.c)
+The diagrams show the inputs Kanata handles. In the physical function row it maps only `Esc`. Other top-row inputs keep their native behavior, including any lighting or wireless controls stored on the keyboard. The number row on SpaceFn still outputs standard `F1` through `F12`.
 
 ## Base layer
 
-![Superwork Base. Highlighted keycaps show tap-hold modifiers, line selection on Insert, equals on Num Lock and the four optional keys above the keypad.](assets/superwork-base.svg)
+![Superwork Base with color-coded key groups. Space, both Shift keys, Right Alt and Right Ctrl show their tap and hold actions. Insert selects the current line.](assets/superwork-base.svg)
 
-On highlighted keys the small legend identifies the **physical key**. For dual-role keys the **tap** action comes first and the **hold** action second.
+Both diagrams color keys by their action. Navigation is blue, editing green, function and system keys yellow, modifiers and layer keys purple, and mouse actions peach. Character and number keys use a neutral background. Each diagram includes its own color legend.
+
+Read each keycap by its position. Its centered label shows the output or action. Dual-role keys show **TAP** and **HOLD** on two centered lines, shortened to **T** and **H** on narrow keys. The Korean labels on Right Alt and Right Ctrl describe their tap actions.
 
 | Physical key | Tap or single press | Hold |
 | --- | --- | --- |
@@ -35,13 +37,12 @@ The Korean IME functions depend on the Windows keyboard layout. The two tap acti
 | `Caps Lock` | Left Ctrl |
 | `Insert` | **M0, select the current line.** Press and release `Home`, then press `Shift+End`. |
 | `Num Lock` | `=` (hold Shift for `+`). Use `SpaceFn+Num Lock` to toggle Num Lock. |
-| `F13` / `F14` / `F15` / `F16`, if present | Select all (`Ctrl+A`) / copy (`Ctrl+Insert`) / paste (`Shift+Insert`) / Backspace. These are the four positions above the K5 Pro keypad. |
 
 ## SpaceFn layer
 
-![Superwork SpaceFn. Editing is on the left, I J K L move the caret, and the keypad controls the mouse. White keys inherit Base and dashed keys mark device controls.](assets/superwork-spacefn.svg)
+![Superwork SpaceFn. Green keys edit, blue keys navigate, and peach keypad keys control the mouse. A centered triangle marks an inherited Base action.](assets/superwork-spacefn.svg)
 
-Hold `Space` or `Menu` while pressing the physical keys below. Releasing the layer key returns to Base. **White keys inherit Base**, including `Insert` for M0 and the four physical arrows for ordinary cursor movement. Dashed outlines mark device controls with no output in the Windows profile.
+Hold `Space` or `Menu` while pressing the physical keys below. Releasing the layer key returns to Base. **▽** is a transparent key. It uses the action at the same position on Base. For example, `Insert` still selects a line and the physical arrows still move the caret.
 
 | Physical keys | SpaceFn action |
 | --- | --- |
@@ -59,10 +60,6 @@ Hold `Space` or `Menu` while pressing the physical keys below. Releasing the lay
 | `B` / `N` / `M` / `/` | Pause / `=` / `-` / context menu |
 | `Right Ctrl` | Caps Lock. Holding Left Shift as well produces Scroll Lock. |
 | `Esc` / `Delete` | Task Manager (`Ctrl+Shift+Esc`) / `Ctrl+Alt+Delete` key chord |
-| `F3` / `F4` | Windows app-launch keys for My Computer and Calculator. Windows controls which apps open. |
-| `F7` / `F8` / `F9` | Previous track / play or pause / next track |
-| `F10` / `F11` / `F12` | Mute / volume down / volume up |
-| `Print Screen` | Toggle both Windows keys off or on for the current Kanata session (the photo’s *Lock Win*). |
 
 ### Numeric keypad
 
@@ -75,20 +72,16 @@ Hold SpaceFn for the mouse actions. Holding a direction accelerates the pointer.
 | `0` / `+` | Left / right buttons (1 / 2) | `2` | Middle button (3) |
 | `Num Lock` | Toggle Num Lock | `/`, `*`, `-`, `.`, `Enter` | Inherit their Base keypad actions |
 
-### Device and Windows controls
-
-The reference assigns screen brightness to `F1/F2`, keyboard backlight level to `F5/F6`, RGB toggle and mode to the `Scroll Lock/Pause` positions, and Bluetooth slots 1–3 and battery status to `F13`–`F16`. On Windows these SpaceFn positions are reserved. Use the keyboard’s own controls for these functions. In particular, holding SpaceFn with `F16` produces no Backspace. [Kanata WinIOv2 output](https://github.com/jtroo/kanata/blob/v1.12.0/src/oskbd/windows/mod.rs) · [K5 Pro firmware keymap](https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k5_pro/ansi/rgb/keymaps/via/keymap.c)
+### Windows security screen
 
 `SpaceFn+Delete` emits the three configured keys. To open the Windows security screen, use physical `Ctrl+Alt+Delete`. Windows handles that secure attention sequence separately. [Microsoft secure attention documentation](https://learn.microsoft.com/en-us/windows/win32/api/sas/nf-sas-sendsas)
 
-## Base combos
+## Base volume combos
 
-Press both keys within 20 ms. These existing combos are active only on Base, so each SpaceFn editing key works independently.
+On Base, press both keys within 20 ms to adjust the volume. After an ordinary keypress, Kanata skips combo detection for 100 ms so a quick `m.` in an identifier such as `item.name` can be typed normally. Undo, cut, copy and paste are available individually on `SpaceFn+Z/X/C/V`.
 
 | Keys | Action |
 | --- | --- |
-| `Z + X` / `X + C` | Undo (`Ctrl+Z`) / cut (`Ctrl+X`) |
-| `C + V` / `V + B` | Copy (`Ctrl+C`) / paste (`Ctrl+V`) |
 | `M + ,` / `M + .` / `, + .` | Volume down / volume up / mute |
 
 ## Files and references
