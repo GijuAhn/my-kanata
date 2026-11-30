@@ -12,7 +12,7 @@ Run this command from the repository root. The bundled WinIOv2 build is Kanata 1
 
 To check the configuration without starting the remapper, add `--check` to the command. In the keyboard profile used with Kanata, send the ordinary physical key codes, including `Space`, `Caps Lock`, `Insert` and `Num Lock`. Set the three keys above `Insert`, `Home`, and `Page Up` to `Print Screen`, `Scroll Lock`, and `Pause`. Set the Fn position between Right Win and Right Ctrl to `Menu` (Application) and the four keys above the number pad to `F13` through `F16` from left to right. [K5 Pro factory keymap](https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k5_pro/ansi/rgb/keymaps/via/keymap.c)
 
-The configuration and diagrams use the K5 Pro 108-key ANSI layout with the four additional keys above the number pad.
+The configuration and diagrams use the K5 Pro 108-key ANSI layout.
 
 ## Base layer
 
@@ -35,19 +35,16 @@ The Korean IME functions depend on the Windows keyboard layout. The two tap acti
 | `Insert` | **M0, select the current line.** Press and release `Home`, then press `Shift+End`. |
 | `Num Lock` | `=` (hold Shift for `+`). Use `SpaceFn+Num Lock` to toggle Num Lock. |
 | `Menu` | Menu (the Windows Application key) |
-
-| Extra key | Input to Kanata | Base action |
-| --- | --- | --- |
-| ○ | `F13` | Select all (`Ctrl+A`) |
-| △ | `F14` | Copy (`Ctrl+Insert`) |
-| □ | `F15` | Paste (`Shift+Insert`) |
-| × | `F16` | Backspace |
+| `F13` | Select all (`Ctrl+A`) |
+| `F14` | Copy (`Ctrl+Insert`) |
+| `F15` | Paste (`Shift+Insert`) |
+| `F16` | Backspace |
 
 ## SpaceFn layer
 
 ![Superwork SpaceFn. Green keys edit, blue keys navigate, and peach keypad keys control the mouse. A centered triangle marks an inherited Base action.](assets/superwork-spacefn.svg)
 
-Hold `Space` while pressing the physical keys below. Releasing it returns to Base. **▽** uses the action at the same position on Base. Every key in the top row inherits Base except `Esc`, which opens Task Manager. Purple outlines identify the four extra K5 Pro keys.
+Hold `Space` while pressing the physical keys below. Releasing it returns to Base. **▽** uses the action at the same position on Base. Every key in the top row inherits Base except `Esc`, which opens Task Manager.
 
 | Physical keys | SpaceFn action |
 | --- | --- |
