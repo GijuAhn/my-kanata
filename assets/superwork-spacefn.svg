@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1480" height="398" viewBox="0 0 1480 398" role="img" aria-labelledby="title desc">
   <title id="title">Keychron K5 Pro Superwork SpaceFn layer</title>
-  <desc id="desc">Each keycap shows its SpaceFn action. A centered ▽ inherits the action at the same position on Base. Purple outlines mark the four extra K5 Pro keys above the number pad.</desc>
+  <desc id="desc">Each keycap shows its SpaceFn action. A centered ▽ inherits the action at the same position on Base.</desc>
   <style>
     text { font-family: "Segoe UI", "DejaVu Sans", "Malgun Gothic", "Noto Sans KR", sans-serif; }
     .keys rect { fill: #F8FAFC; stroke: #9AAABB; }
@@ -12,7 +12,6 @@
     .modifier rect { fill: #E5D9FB; stroke: #9074B7; } .modifier text { fill: #4A316B; }
     .mouse rect { fill: #FFD8C4; stroke: #BE805F; } .mouse text { fill: #60351E; }
     .transparent text { fill: #465568; }
-    .extra rect { stroke: #9074B7; stroke-width: 1.5; }
   </style>
   <rect width="1480" height="398" rx="10" fill="#f1f4f7"/>
   <g id="row-1" class="keys" font-size="17.5" font-weight="600">
@@ -36,10 +35,10 @@
     <g id="key-prnt" class="transparent" transform="translate(997.6 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
     <g id="key-slck" class="transparent" transform="translate(1061.6 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
     <g id="key-brk" class="transparent" transform="translate(1125.6 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-extra-circle" class="transparent extra" transform="translate(1215.2 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-extra-triangle" class="transparent extra" transform="translate(1279.2 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-extra-square" class="transparent extra" transform="translate(1343.2 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-extra-cross" class="transparent extra" transform="translate(1407.2 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-extra-circle" class="transparent" transform="translate(1215.2 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-extra-triangle" class="transparent" transform="translate(1279.2 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-extra-square" class="transparent" transform="translate(1343.2 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-extra-cross" class="transparent" transform="translate(1407.2 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
   </g>
   <g id="row-2" class="keys" font-size="17.5" font-weight="600">
     <g id="key-grv" class="transparent" transform="translate(12 72)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>

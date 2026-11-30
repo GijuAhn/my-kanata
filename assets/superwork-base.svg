@@ -26,14 +26,14 @@
     <g id="key-slck" transform="translate(1061.6 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">ScrLk</text></g>
     <g id="key-brk" transform="translate(1125.6 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Pause</text></g>
     <g id="key-extra-circle" class="remapped" transform="translate(1215.2 8)">
-      <title>○ Select All (Ctrl+A)</title>
+      <title>F13 · Select All (Ctrl+A)</title>
       <rect width="60.5" height="51.5" rx="5"/>
       <text><tspan x="30.25" y="15.75">Select</tspan><tspan x="30.25" y="35.75">All</tspan></text>
     </g>
-    <g id="key-extra-triangle" class="remapped" transform="translate(1279.2 8)"><title>△ Copy (Ctrl+Insert)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Copy</text></g>
-    <g id="key-extra-square" class="remapped" transform="translate(1343.2 8)"><title>□ Paste (Shift+Insert)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Paste</text></g>
+    <g id="key-extra-triangle" class="remapped" transform="translate(1279.2 8)"><title>F14 · Copy (Ctrl+Insert)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Copy</text></g>
+    <g id="key-extra-square" class="remapped" transform="translate(1343.2 8)"><title>F15 · Paste (Shift+Insert)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Paste</text></g>
     <g id="key-extra-cross" class="remapped" transform="translate(1407.2 8)">
-      <title>× Backspace</title>
+      <title>F16 · Backspace</title>
       <rect width="60.5" height="51.5" rx="5"/>
       <text><tspan x="30.25" y="15.75">Back</tspan><tspan x="30.25" y="35.75">space</tspan></text>
     </g>
