@@ -16,7 +16,7 @@ The configuration and diagrams use the K5 Pro 108-key ANSI layout.
 
 ## Base layer
 
-![Superwork Base on the 108-key K5 Pro. Purple highlights remapped or added keys. Dual-role keys show tap and hold.](assets/superwork-base.svg)
+![Superwork Base on the 108-key K5 Pro. The number row shows Shift symbols above the unshifted characters. Purple highlights remapped or added keys. Dual-role keys show tap and hold.](assets/superwork-base.svg)
 
 Each keycap shows its action. Purple marks positions that differ from a standard ANSI keyboard. Dual-role keys show tap and hold on separate lines, abbreviated to **T** and **H** on the narrow Right Alt and Right Ctrl keys.
 
@@ -42,7 +42,7 @@ The Korean IME functions depend on the Windows keyboard layout. The two tap acti
 
 ## SpaceFn layer
 
-![Superwork SpaceFn. Green keys edit, blue keys navigate, and peach keypad keys control the mouse. A centered triangle marks an inherited Base action.](assets/superwork-spacefn.svg)
+![Superwork SpaceFn. Green keys edit, blue keys navigate, and gray keypad keys control the mouse. A centered triangle marks an inherited Base action.](assets/superwork-spacefn.svg)
 
 Hold `Space` while pressing the physical keys below. Releasing it returns to Base. **▽** uses the action at the same position on Base. Every key in the top row inherits Base except `Esc`, which opens Task Manager.
 
