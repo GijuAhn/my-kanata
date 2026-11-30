@@ -1,6 +1,6 @@
 # my-kanata
 
-Superwork is an editing and navigation layout for standard Windows keyboards. Tap `Space` to type a space. Hold it for about 150 ms to edit with the left hand, navigate with the right, or use the numeric keypad as a mouse.
+Superwork is a Windows editing and navigation layout for the Keychron K5 Pro. Tap `Space` to type a space. Hold it for about 150 ms to edit with the left hand, navigate with the right, or use the numeric keypad as a mouse.
 
 ## Run on Windows
 
@@ -10,15 +10,15 @@ Run this command from the repository root. The bundled WinIOv2 build is Kanata 1
 .\src\kanata_windows_tty_winIOv2_x64.exe --cfg .\src\kanata.kbd
 ```
 
-To check the configuration without starting the remapper, add `--check` to the command. Use a keyboard profile that sends ordinary key codes such as `Space`, `Caps Lock` and `Insert`. Holding `Menu` (Application) activates SpaceFn immediately. A dedicated Fn key can serve this role if its keyboard profile sends `Menu` to Windows.
+To check the configuration without starting the remapper, add `--check` to the command. In the keyboard profile used with Kanata, send the ordinary physical key codes, including `Space`, `Caps Lock`, `Insert` and `Num Lock`. Set the three keys above `Insert`, `Home`, and `Page Up` to `Print Screen`, `Scroll Lock`, and `Pause`. Set the Fn position between Right Win and Right Ctrl to `Menu` (Application) and the four keys above the number pad to `F13` through `F16` from left to right. [K5 Pro factory keymap](https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k5_pro/ansi/rgb/keymaps/via/keymap.c)
 
-The configuration and diagrams use the standard 104-key ANSI layout, including the physical function row and the `Print Screen`, `Scroll Lock`, and `Pause` cluster.
+The configuration and diagrams use the K5 Pro 108-key ANSI layout with the four additional keys above the number pad.
 
 ## Base layer
 
-![Superwork Base on a 104-key keyboard. Purple keys have a different tap or hold action, such as Left Ctrl at the Caps Lock position and Select Line at Insert.](assets/superwork-base.svg)
+![Superwork Base on the 108-key K5 Pro. Purple highlights remapped or added keys. Dual-role keys show tap and hold.](assets/superwork-base.svg)
 
-Each keycap shows its main action. Purple highlights keys with a changed tap or hold action. For dual-role keys the diagram shows the tap action, and the table gives both actions.
+Each keycap shows its action. Purple marks positions that differ from a standard ANSI keyboard. Dual-role keys show tap and hold on separate lines, abbreviated to **T** and **H** on the narrow Right Alt and Right Ctrl keys.
 
 | Physical key | Tap or single press | Hold |
 | --- | --- | --- |
@@ -26,7 +26,6 @@ Each keycap shows its main action. Purple highlights keys with a changed tap or 
 | `Left Shift` / `Right Shift` | `(` / `)` | Left Shift / Right Shift |
 | `Right Alt` | Right Alt (한/영 on Korean Type 1) | Left Shift |
 | `Right Ctrl` | Right Ctrl (한자 on Korean Type 1) | Left Ctrl |
-| `Menu` | — | SpaceFn from key-down |
 
 The Korean IME functions depend on the Windows keyboard layout. The two tap actions send the original right-side modifier keys.
 
@@ -35,12 +34,20 @@ The Korean IME functions depend on the Windows keyboard layout. The two tap acti
 | `Caps Lock` | Left Ctrl |
 | `Insert` | **M0, select the current line.** Press and release `Home`, then press `Shift+End`. |
 | `Num Lock` | `=` (hold Shift for `+`). Use `SpaceFn+Num Lock` to toggle Num Lock. |
+| `Menu` | Menu (the Windows Application key) |
+
+| Extra key | Input to Kanata | Base action |
+| --- | --- | --- |
+| ○ | `F13` | Select all (`Ctrl+A`) |
+| △ | `F14` | Copy (`Ctrl+Insert`) |
+| □ | `F15` | Paste (`Shift+Insert`) |
+| × | `F16` | Backspace |
 
 ## SpaceFn layer
 
 ![Superwork SpaceFn. Green keys edit, blue keys navigate, and peach keypad keys control the mouse. A centered triangle marks an inherited Base action.](assets/superwork-spacefn.svg)
 
-Hold `Space` or `Menu` while pressing the physical keys below. Releasing the layer key returns to Base. **▽** uses the action at the same position on Base. This includes the physical `F1` through `F12` keys, the `Print Screen` cluster, and the arrow keys.
+Hold `Space` while pressing the physical keys below. Releasing it returns to Base. **▽** uses the action at the same position on Base. Every key in the top row inherits Base except `Esc`, which opens Task Manager. Purple outlines identify the four extra K5 Pro keys.
 
 | Physical keys | SpaceFn action |
 | --- | --- |
