@@ -12,15 +12,13 @@ Run this command from the repository root. The bundled WinIOv2 build is Kanata 1
 
 To check the configuration without starting the remapper, add `--check` to the command. Use a keyboard profile that sends ordinary key codes such as `Space`, `Caps Lock` and `Insert`. Holding `Menu` (Application) activates SpaceFn immediately. A dedicated Fn key can serve this role if its keyboard profile sends `Menu` to Windows.
 
-The diagrams show the inputs Kanata handles. In the physical function row it maps only `Esc`. Other top-row inputs keep their native behavior, including any lighting or wireless controls stored on the keyboard. The number row on SpaceFn still outputs standard `F1` through `F12`.
+The configuration and diagrams use the standard 104-key ANSI layout, including the physical function row and the `Print Screen`, `Scroll Lock`, and `Pause` cluster.
 
 ## Base layer
 
-![Superwork Base with color-coded key groups. Space, both Shift keys, Right Alt and Right Ctrl show their tap and hold actions. Insert selects the current line.](assets/superwork-base.svg)
+![Superwork Base on a 104-key keyboard. Purple keys have a different tap or hold action, such as Left Ctrl at the Caps Lock position and Select Line at Insert.](assets/superwork-base.svg)
 
-Both diagrams color keys by their action. Navigation is blue, editing green, function and system keys yellow, modifiers and layer keys purple, and mouse actions peach. Character and number keys use a neutral background. Each diagram includes its own color legend.
-
-Read each keycap by its position. Its centered label shows the output or action. Dual-role keys show **TAP** and **HOLD** on two centered lines, shortened to **T** and **H** on narrow keys. The Korean labels on Right Alt and Right Ctrl describe their tap actions.
+Each keycap shows its main action. Purple highlights keys with a changed tap or hold action. For dual-role keys the diagram shows the tap action, and the table gives both actions.
 
 | Physical key | Tap or single press | Hold |
 | --- | --- | --- |
@@ -42,7 +40,7 @@ The Korean IME functions depend on the Windows keyboard layout. The two tap acti
 
 ![Superwork SpaceFn. Green keys edit, blue keys navigate, and peach keypad keys control the mouse. A centered triangle marks an inherited Base action.](assets/superwork-spacefn.svg)
 
-Hold `Space` or `Menu` while pressing the physical keys below. Releasing the layer key returns to Base. **▽** is a transparent key. It uses the action at the same position on Base. For example, `Insert` still selects a line and the physical arrows still move the caret.
+Hold `Space` or `Menu` while pressing the physical keys below. Releasing the layer key returns to Base. **▽** uses the action at the same position on Base. This includes the physical `F1` through `F12` keys, the `Print Screen` cluster, and the arrow keys.
 
 | Physical keys | SpaceFn action |
 | --- | --- |

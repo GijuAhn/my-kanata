@@ -1,22 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1480" height="398" viewBox="0 0 1480 398" role="img" aria-labelledby="title desc">
   <title id="title">Superwork SpaceFn layer</title>
-  <desc id="desc">Keycaps show their output. A centered ▽ inherits the action at the same position on Base.</desc>
+  <desc id="desc">Each keycap shows its SpaceFn action. A centered ▽ inherits the action at the same position on Base.</desc>
   <style>
     text { font-family: "Segoe UI", "DejaVu Sans", "Malgun Gothic", "Noto Sans KR", sans-serif; }
-    .keys text { text-anchor: middle; dominant-baseline: central; }
+    .keys rect { fill: #F8FAFC; stroke: #9AAABB; }
+    .keys text { fill: #293B4B; text-anchor: middle; dominant-baseline: central; }
     .typing rect { fill: #F8FAFC; stroke: #9AAABB; } .typing text { fill: #293B4B; }
     .navigation rect { fill: #CAE5FF; stroke: #5A88AE; } .navigation text { fill: #153E62; }
     .editing rect { fill: #C8EEDC; stroke: #508A73; } .editing text { fill: #164B37; }
     .function rect { fill: #FBE9AB; stroke: #A78A3F; } .function text { fill: #5A4315; }
     .modifier rect { fill: #E5D9FB; stroke: #9074B7; } .modifier text { fill: #4A316B; }
     .mouse rect { fill: #FFD8C4; stroke: #BE805F; } .mouse text { fill: #60351E; }
+    .transparent text { fill: #465568; }
   </style>
   <rect width="1480" height="398" rx="10" fill="#f1f4f7"/>
   <g id="row-1" class="keys" font-size="17.5" font-weight="600">
-    <g id="key-esc" class="function" transform="translate(12 8)"><title>Task Manager (Ctrl+Shift+Esc)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="13">Task Mgr</text></g>
+    <g id="key-esc" class="function" transform="translate(12 8)">
+      <title>Task Manager (Ctrl+Shift+Esc)</title>
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text font-size="15"><tspan x="30.25" y="15.75">Task</tspan><tspan x="30.25" y="35.75" textLength="52.5" lengthAdjust="spacingAndGlyphs">Manager</tspan></text>
+    </g>
+    <g id="key-f1" class="transparent" transform="translate(140 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-f2" class="transparent" transform="translate(204 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-f3" class="transparent" transform="translate(268 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-f4" class="transparent" transform="translate(332 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-f5" class="transparent" transform="translate(428 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-f6" class="transparent" transform="translate(492 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-f7" class="transparent" transform="translate(556 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-f8" class="transparent" transform="translate(620 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-f9" class="transparent" transform="translate(716 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-f10" class="transparent" transform="translate(780 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-f11" class="transparent" transform="translate(844 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-f12" class="transparent" transform="translate(908 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-prnt" class="transparent" transform="translate(997.6 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-slck" class="transparent" transform="translate(1061.6 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-brk" class="transparent" transform="translate(1125.6 8)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
   </g>
   <g id="row-2" class="keys" font-size="17.5" font-weight="600">
-    <g id="key-grv" class="typing" transform="translate(12 72)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-grv" class="transparent" transform="translate(12 72)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
     <g id="key-1" class="function" transform="translate(76 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F1</text></g>
     <g id="key-2" class="function" transform="translate(140 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F2</text></g>
     <g id="key-3" class="function" transform="translate(204 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F3</text></g>
@@ -29,17 +50,17 @@
     <g id="key-0" class="function" transform="translate(652 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F10</text></g>
     <g id="key--2d" class="function" transform="translate(716 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F11</text></g>
     <g id="key--3d" class="function" transform="translate(780 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F12</text></g>
-    <g id="key-bspc" class="editing" transform="translate(844 72)"><title>Inherit the action at this position on Base</title><rect width="124.5" height="51.5" rx="5"/><text x="62.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-ins" class="editing" transform="translate(997.6 72)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-home" class="navigation" transform="translate(1061.6 72)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-pgup" class="navigation" transform="translate(1125.6 72)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-nlck" class="function" transform="translate(1215.2 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="16.4">NumLk</text></g>
-    <g id="key-kp-2f" class="typing" transform="translate(1279.2 72)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-kp-2a" class="typing" transform="translate(1343.2 72)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-kp-2d" class="typing" transform="translate(1407.2 72)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-bspc" class="transparent" transform="translate(844 72)"><title>Inherit the action at this position on Base</title><rect width="124.5" height="51.5" rx="5"/><text x="62.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-ins" class="transparent" transform="translate(997.6 72)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-home" class="transparent" transform="translate(1061.6 72)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-pgup" class="transparent" transform="translate(1125.6 72)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-nlck" class="function" transform="translate(1215.2 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="16.1">NumLk</text></g>
+    <g id="key-kp-2f" class="transparent" transform="translate(1279.2 72)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-kp-2a" class="transparent" transform="translate(1343.2 72)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-kp-2d" class="transparent" transform="translate(1407.2 72)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
   </g>
   <g id="row-3" class="keys" font-size="17.5" font-weight="600">
-    <g id="key-tab" class="editing" transform="translate(12 127)"><title>Inherit the action at this position on Base</title><rect width="92.5" height="51.5" rx="5"/><text x="46.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-tab" class="transparent" transform="translate(12 127)"><title>Inherit the action at this position on Base</title><rect width="92.5" height="51.5" rx="5"/><text x="46.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
     <g id="key-q" class="typing" transform="translate(108 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">[</text></g>
     <g id="key-w" class="typing" transform="translate(172 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">]</text></g>
     <g id="key-e" class="function" transform="translate(236 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Esc</text></g>
@@ -50,68 +71,124 @@
     <g id="key-i" class="navigation" transform="translate(556 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">↑</text></g>
     <g id="key-o" class="navigation" transform="translate(620 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">PgDn</text></g>
     <g id="key-p" class="function" transform="translate(684 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">PrtSc</text></g>
-    <g id="key--5b" class="function" transform="translate(748 127)"><title>Previous app (Alt+Shift+Esc)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="13.4">Prev app</text></g>
-    <g id="key--5d" class="function" transform="translate(812 127)"><title>Next app (Alt+Esc)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="12.8">Next app</text></g>
-    <g id="key--5c" class="typing" transform="translate(876 127)"><title>Inherit the action at this position on Base</title><rect width="92.5" height="51.5" rx="5"/><text x="46.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-del" class="function" transform="translate(997.6 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="11" textLength="53.5" lengthAdjust="spacingAndGlyphs">Ctrl+Alt+Del</text></g>
-    <g id="key-end" class="navigation" transform="translate(1061.6 127)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-pgdn" class="navigation" transform="translate(1125.6 127)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-kp7" class="mouse" transform="translate(1215.2 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="14.7">Wheel ↑</text></g>
-    <g id="key-kp8" class="mouse" transform="translate(1279.2 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="16.2">Move ↑</text></g>
-    <g id="key-kp9" class="mouse" transform="translate(1343.2 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="14.7">Wheel ↓</text></g>
-    <g id="key-kp-2b" class="mouse" transform="translate(1407.2 127)"><rect width="60.5" height="106.5" rx="5"/><text x="30.25" y="53.25" font-size="11.4">Right click</text></g>
+    <g id="key--5b" class="function" transform="translate(748 127)">
+      <title>Previous app (Alt+Shift+Esc)</title>
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Prev</tspan><tspan x="30.25" y="35.75">App</tspan></text>
+    </g>
+    <g id="key--5d" class="function" transform="translate(812 127)">
+      <title>Next app (Alt+Esc)</title>
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Next</tspan><tspan x="30.25" y="35.75">App</tspan></text>
+    </g>
+    <g id="key--5c" class="transparent" transform="translate(876 127)"><title>Inherit the action at this position on Base</title><rect width="92.5" height="51.5" rx="5"/><text x="46.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-del" class="function" transform="translate(997.6 127)">
+      <title>Ctrl+Alt+Delete</title>
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text font-size="15"><tspan x="30.25" y="15.75" textLength="52.5" lengthAdjust="spacingAndGlyphs">Ctrl+Alt</tspan><tspan x="30.25" y="35.75" textLength="52.5" lengthAdjust="spacingAndGlyphs">+Delete</tspan></text>
+    </g>
+    <g id="key-end" class="transparent" transform="translate(1061.6 127)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-pgdn" class="transparent" transform="translate(1125.6 127)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-kp7" class="mouse" transform="translate(1215.2 127)">
+      <title>Scroll up</title>
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Wheel</tspan><tspan x="30.25" y="35.75">↑</tspan></text>
+    </g>
+    <g id="key-kp8" class="mouse" transform="translate(1279.2 127)">
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Move</tspan><tspan x="30.25" y="35.75">↑</tspan></text>
+    </g>
+    <g id="key-kp9" class="mouse" transform="translate(1343.2 127)">
+      <title>Scroll down</title>
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Wheel</tspan><tspan x="30.25" y="35.75">↓</tspan></text>
+    </g>
+    <g id="key-kp-2b" class="mouse" transform="translate(1407.2 127)">
+      <title>Right click</title>
+      <rect width="60.5" height="106.5" rx="5"/>
+      <text><tspan x="30.25" y="43.25">Right</tspan><tspan x="30.25" y="63.25">Click</tspan></text>
+    </g>
   </g>
   <g id="row-4" class="keys" font-size="17.5" font-weight="600">
-    <g id="key-caps" class="modifier" transform="translate(12 182)"><title>Inherit the action at this position on Base</title><rect width="108.5" height="51.5" rx="5"/><text x="54.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-a" class="modifier" transform="translate(124 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">L Alt</text></g>
+    <g id="key-caps" class="transparent" transform="translate(12 182)"><title>Inherit the action at this position on Base</title><rect width="108.5" height="51.5" rx="5"/><text x="54.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-a" class="modifier" transform="translate(124 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">LAlt</text></g>
     <g id="key-s" class="typing" transform="translate(188 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Space</text></g>
     <g id="key-d" class="editing" transform="translate(252 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Delete</text></g>
-    <g id="key-f" class="editing" transform="translate(316 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="11.4">Backspace</text></g>
-    <g id="key-g" class="editing" transform="translate(380 182)"><title>Select the current line (Home, then Shift+End)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="11.6">Select line</text></g>
+    <g id="key-f" class="editing" transform="translate(316 182)">
+      <title>Backspace</title>
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Back</tspan><tspan x="30.25" y="35.75">space</tspan></text>
+    </g>
+    <g id="key-g" class="editing" transform="translate(380 182)">
+      <title>Select the current line (Home, then Shift+End)</title>
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Select</tspan><tspan x="30.25" y="35.75">Line</tspan></text>
+    </g>
     <g id="key-h" class="navigation" transform="translate(444 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Home</text></g>
     <g id="key-j" class="navigation" transform="translate(508 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">←</text></g>
     <g id="key-k" class="navigation" transform="translate(572 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">↓</text></g>
     <g id="key-l" class="navigation" transform="translate(636 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">→</text></g>
     <g id="key--3b" class="navigation" transform="translate(700 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">End</text></g>
-    <g id="key--27" class="typing" transform="translate(764 182)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-ret" class="editing" transform="translate(828 182)"><title>Inherit the action at this position on Base</title><rect width="140.5" height="51.5" rx="5"/><text x="70.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-kp4" class="mouse" transform="translate(1215.2 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="14.4">Move ←</text></g>
-    <g id="key-kp5" class="mouse" transform="translate(1279.2 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="16.2">Move ↓</text></g>
-    <g id="key-kp6" class="mouse" transform="translate(1343.2 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="14.4">Move →</text></g>
+    <g id="key--27" class="transparent" transform="translate(764 182)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-ret" class="transparent" transform="translate(828 182)"><title>Inherit the action at this position on Base</title><rect width="140.5" height="51.5" rx="5"/><text x="70.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-kp4" class="mouse" transform="translate(1215.2 182)">
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Move</tspan><tspan x="30.25" y="35.75">←</tspan></text>
+    </g>
+    <g id="key-kp5" class="mouse" transform="translate(1279.2 182)">
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Move</tspan><tspan x="30.25" y="35.75">↓</tspan></text>
+    </g>
+    <g id="key-kp6" class="mouse" transform="translate(1343.2 182)">
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Move</tspan><tspan x="30.25" y="35.75">→</tspan></text>
+    </g>
   </g>
   <g id="row-5" class="keys" font-size="17.5" font-weight="600">
-    <g id="key-lsft" class="modifier" transform="translate(12 237)"><title>Inherit the action at this position on Base</title><rect width="140.5" height="51.5" rx="5"/><text x="70.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-lsft" class="transparent" transform="translate(12 237)"><title>Inherit the action at this position on Base</title><rect width="140.5" height="51.5" rx="5"/><text x="70.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
     <g id="key-z" class="editing" transform="translate(156 237)"><title>Undo (Ctrl+Z)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Ctrl+Z</text></g>
     <g id="key-x" class="editing" transform="translate(220 237)"><title>Cut (Ctrl+X)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Ctrl+X</text></g>
-    <g id="key-c" class="editing" transform="translate(284 237)"><title>Copy (Ctrl+Insert)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="14.8">Ctrl+Ins</text></g>
-    <g id="key-v" class="editing" transform="translate(348 237)"><title>Paste (Shift+Insert)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="13">Shift+Ins</text></g>
+    <g id="key-c" class="editing" transform="translate(284 237)">
+      <title>Copy (Ctrl+Insert)</title>
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Ctrl+</tspan><tspan x="30.25" y="35.75">Insert</tspan></text>
+    </g>
+    <g id="key-v" class="editing" transform="translate(348 237)">
+      <title>Paste (Shift+Insert)</title>
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Shift+</tspan><tspan x="30.25" y="35.75">Insert</tspan></text>
+    </g>
     <g id="key-b" class="function" transform="translate(412 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Pause</text></g>
     <g id="key-n" class="typing" transform="translate(476 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">=</text></g>
     <g id="key-m" class="typing" transform="translate(540 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">-</text></g>
-    <g id="key--2c" class="navigation" transform="translate(604 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="16.8">Ctrl+←</text></g>
-    <g id="key--2e" class="navigation" transform="translate(668 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="16.8">Ctrl+→</text></g>
+    <g id="key--2c" class="navigation" transform="translate(604 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="16.5">Ctrl+←</text></g>
+    <g id="key--2e" class="navigation" transform="translate(668 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="16.5">Ctrl+→</text></g>
     <g id="key--2f" class="function" transform="translate(732 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Menu</text></g>
-    <g id="key-rsft" class="modifier" transform="translate(796 237)"><title>Inherit the action at this position on Base</title><rect width="172.5" height="51.5" rx="5"/><text x="86.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-up" class="navigation" transform="translate(1061.6 237)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-rsft" class="transparent" transform="translate(796 237)"><title>Inherit the action at this position on Base</title><rect width="172.5" height="51.5" rx="5"/><text x="86.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-up" class="transparent" transform="translate(1061.6 237)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
     <g id="key-kp1" class="mouse" transform="translate(1215.2 237)"><title>Back mouse button</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Back</text></g>
-    <g id="key-kp2" class="mouse" transform="translate(1279.2 237)"><title>Middle mouse button</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="16.8">Middle</text></g>
-    <g id="key-kp3" class="mouse" transform="translate(1343.2 237)"><title>Forward mouse button</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="14.2">Forward</text></g>
-    <g id="key-kprt" class="editing" transform="translate(1407.2 237)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="106.5" rx="5"/><text x="30.25" y="53.25" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-kp2" class="mouse" transform="translate(1279.2 237)"><title>Middle mouse button</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="16.4">Middle</text></g>
+    <g id="key-kp3" class="mouse" transform="translate(1343.2 237)"><title>Forward mouse button</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="15" textLength="52.5" lengthAdjust="spacingAndGlyphs">Forward</text></g>
+    <g id="key-kprt" class="transparent" transform="translate(1407.2 237)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="106.5" rx="5"/><text x="30.25" y="53.25" font-size="21.5" font-weight="500">▽</text></g>
   </g>
   <g id="row-6" class="keys" font-size="17.5" font-weight="600">
-    <g id="key-lctl" class="modifier" transform="translate(12 292)"><title>Inherit the action at this position on Base</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-lmet" class="modifier" transform="translate(92 292)"><title>Inherit the action at this position on Base</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-lalt" class="modifier" transform="translate(172 292)"><title>Inherit the action at this position on Base</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-spc" class="modifier" transform="translate(252 292)"><title>Inherit the action at this position on Base</title><rect width="396.5" height="51.5" rx="5"/><text x="198.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-ralt" class="modifier" transform="translate(652 292)"><title>Inherit the action at this position on Base</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-rmet" class="modifier" transform="translate(732 292)"><title>Inherit the action at this position on Base</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-menu" class="modifier" transform="translate(812 292)"><title>Inherit the action at this position on Base</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-rctl" class="modifier" transform="translate(892 292)"><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75" font-size="15.3">Caps Lock</text></g>
-    <g id="key-left" class="navigation" transform="translate(997.6 292)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-down" class="navigation" transform="translate(1061.6 292)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-rght" class="navigation" transform="translate(1125.6 292)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
-    <g id="key-kp0" class="mouse" transform="translate(1215.2 292)"><rect width="124.5" height="51.5" rx="5"/><text x="62.25" y="25.75">Left click</text></g>
-    <g id="key-kp-2e" class="typing" transform="translate(1343.2 292)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-lctl" class="transparent" transform="translate(12 292)"><title>Inherit the action at this position on Base</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-lmet" class="transparent" transform="translate(92 292)"><title>Inherit the action at this position on Base</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-lalt" class="transparent" transform="translate(172 292)"><title>Inherit the action at this position on Base</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-spc" class="transparent" transform="translate(252 292)"><title>Inherit the action at this position on Base</title><rect width="396.5" height="51.5" rx="5"/><text x="198.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-ralt" class="transparent" transform="translate(652 292)"><title>Inherit the action at this position on Base</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-rmet" class="transparent" transform="translate(732 292)"><title>Inherit the action at this position on Base</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-menu" class="transparent" transform="translate(812 292)"><title>Inherit the action at this position on Base</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-rctl" class="modifier" transform="translate(892 292)">
+      <title>Caps Lock</title>
+      <rect width="76.5" height="51.5" rx="5"/>
+      <text><tspan x="38.25" y="15.75">Caps</tspan><tspan x="38.25" y="35.75">Lock</tspan></text>
+    </g>
+    <g id="key-left" class="transparent" transform="translate(997.6 292)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-down" class="transparent" transform="translate(1061.6 292)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-rght" class="transparent" transform="translate(1125.6 292)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
+    <g id="key-kp0" class="mouse" transform="translate(1215.2 292)"><rect width="124.5" height="51.5" rx="5"/><text x="62.25" y="25.75">Left Click</text></g>
+    <g id="key-kp-2e" class="transparent" transform="translate(1343.2 292)"><title>Inherit the action at this position on Base</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="21.5" font-weight="500">▽</text></g>
   </g>
   <g id="legend" role="group" aria-label="Key color legend">
     <path d="M12 354.5H1468" fill="none" stroke="#c4cfd9"/>

@@ -1,5 +1,5 @@
-;; Superwork, using the key codes reported by a standard Windows keyboard.
-;; All three maps use six text columns per 1u. Wide key labels sit in the middle of the key.
+;; Superwork for a standard 104-key ANSI Windows keyboard.
+;; All three maps use six monospaced columns per 1u. Wide key tokens align to the center of the key.
 (defcfg
      process-unmapped-keys no
      concurrent-tap-hold yes
@@ -7,7 +7,7 @@
 )
 
 (defsrc
-    esc
+    esc         f1    f2    f3    f4       f5    f6    f7    f8       f9    f10   f11   f12     prnt  slck  brk
 
     grv   1     2     3     4     5     6     7     8     9     0     -     =        bspc       ins   home  pgup     nlck  kp/   kp*   kp-
       tab    q     w     e     r     t     y     u     i     o     p     [     ]       \        del   end   pgdn     kp7   kp8   kp9   kp+
@@ -17,22 +17,22 @@
 )
 
 (deflayer base
-    esc
+    esc         f1    f2    f3    f4       f5    f6    f7    f8       f9    f10   f11   f12     prnt  slck  brk
 
-    grv   1     2     3     4     5     6     7     8     9     0     -     =        bspc       @row  home  pgup     =     kp/   kp*   kp-
+    grv   1     2     3     4     5     6     7     8     9     0     -     =        bspc       @line home  pgup     =     kp/   kp*   kp-
       tab    q     w     e     r     t     y     u     i     o     p     [     ]       \        del   end   pgdn     kp7   kp8   kp9   kp+
       lctl     a     s     d     f     g     h     j     k     l     ;     '        ret                              kp4   kp5   kp6
-        @lsb      z     x     c     v     b     n     m     ,     .     /          @rsb               up             kp1   kp2   kp3   kprt
-     lctl   lmet    lalt                  @spfn                  @als   rmet    @fn    @rcl     left  down  rght        kp0      kp.
+        @lpar     z     x     c     v     b     n     m     ,     .     /          @rpar              up             kp1   kp2   kp3   kprt
+     lctl   lmet    lalt                  @spfn                  @alsh  rmet    @layr  @rclt    left  down  rght        kp0      kp.
 )
 
 (deflayer spacefnlayer
-    @tmgr
+    @tmgr       _     _     _     _        _     _     _     _        _     _     _     _       _     _     _
 
     _     f1    f2    f3    f4    f5    f6    f7    f8    f9    f10   f11   f12      _          _     _     _        nlck  _     _     _
-      _      [     ]     esc   ret   tab   ins   pgup  up    pgdn  prnt  @pap  @nap    _        @cad  _     _        @whup @mvup @whdn mrgt
-      _        lalt  spc   del   bspc  @row  home  left  down  rght  end   _        _                                @mvlt @mvdn @mvrt
-        _         @undo @cut  @cpy  @pst  brk   =     -     @clf  @crt  menu       _                  _              mbck  mmid  mfwd  _
+      _      [     ]     esc   ret   tab   ins   pgup  up    pgdn  prnt  @pvap @nxap   _        @cald _     _        @whup @mvup @whdn mrgt
+      _        lalt  spc   del   bspc  @line home  left  down  rght  end   _        _                                @mvlt @mvdn @mvrt
+        _         @undo @xcut @copy @pste brk   =     -     @clft @crgt menu       _                  _              mbck  mmid  mfwd  _
      _      _       _                     _                      _      _       _      caps     _     _     _           mlft     _
 )
 
@@ -52,24 +52,24 @@
 (defalias
      tmgr           C-S-esc                       ;; Task Manager
      undo           C-z
-     cut            C-x
-     cpy            C-ins                         ;;Copy (works in terminal)
-     pst            S-ins                         ;;Paste (works in terminal)
-     clf            C-left                        ;;Ctrl+Left
-     crt            C-rght                        ;;Ctrl+Right
-     nap            A-esc                         ;;Next App
-     pap            A-S-esc                       ;;Prev App
-     cad            C-A-del                       ;; Windows handles secure attention separately from injected keys.
-     row            (macro home S-end)            ;; M0 selects the current line.
+     xcut           C-x
+     copy           C-ins                         ;; Copy (works in terminal)
+     pste           S-ins                         ;; Paste (works in terminal)
+     clft           C-left                        ;; Ctrl+Left
+     crgt           C-rght                        ;; Ctrl+Right
+     nxap           A-esc                         ;; Next app
+     pvap           A-S-esc                       ;; Previous app
+     cald           C-A-del                       ;; Windows handles secure attention separately from injected keys.
+     line           (macro home S-end)            ;; M0 selects the current line.
 )
 
 (defalias
-     fn             (layer-while-held spacefnlayer)      ;; Menu activates SpaceFn on key-down.
-     spfn           (tap-hold $tt $ht spc @fn)           ;; TAP: Space         HOLD: SpaceFn
-     lsb            (tap-hold-press $tt $ht S-9 lsft)    ;; TAP: (             HOLD: LShift
-     rsb            (tap-hold-press $tt $ht S-0 rsft)    ;; TAP: )             HOLD: RShift
-     als            (tap-hold $tt $ht ralt lsft)         ;; TAP: RAlt (한/영)  HOLD: LShift
-     rcl            (tap-hold $tt $ht rctl lctl)         ;; TAP: RCtrl (한자)  HOLD: LCtrl
+     layr           (layer-while-held spacefnlayer)      ;; Menu activates SpaceFn on key-down.
+     spfn           (tap-hold $tt $ht spc @layr)          ;; TAP: Space         HOLD: SpaceFn
+     lpar           (tap-hold-press $tt $ht S-9 lsft)     ;; TAP: (             HOLD: LShift
+     rpar           (tap-hold-press $tt $ht S-0 rsft)     ;; TAP: )             HOLD: RShift
+     alsh           (tap-hold $tt $ht ralt lsft)          ;; TAP: RAlt (한/영)  HOLD: LShift
+     rclt           (tap-hold $tt $ht rctl lctl)          ;; TAP: RCtrl (한자)  HOLD: LCtrl
 )
 
 (defalias
