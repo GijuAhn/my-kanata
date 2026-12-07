@@ -1,6 +1,6 @@
 ;; Superwork for the Keychron K5 Pro 108-key ANSI layout.
 ;; The four keys above the numpad (○ △ □ ×) send F13 through F16.
-;; All three maps use six monospaced columns per 1u. Wide key tokens align to the center of the key.
+;; The 108-key rows use six monospaced columns per 1u.
 (defcfg
      process-unmapped-keys no
      concurrent-tap-hold yes
@@ -8,9 +8,9 @@
 )
 
 (defsrc
-    esc         f1    f2    f3    f4       f5    f6    f7    f8       f9    f10   f11   f12     prnt  slck  brk      f13   f14   f15   f16
+    esc         f1    f2    f3    f4       f5    f6    f7    f8       f9    f10   f11   f12     prtsc slck  pause    f13   f14   f15   f16
 
-    grv   1     2     3     4     5     6     7     8     9     0     -     =        bspc       ins   home  pgup     nlck  kp/   kp*   kp-
+    `     1     2     3     4     5     6     7     8     9     0     -     =        bspc       ins   home  pgup     nlck  kp/   kp*   kp-
       tab    q     w     e     r     t     y     u     i     o     p     [     ]       \        del   end   pgdn     kp7   kp8   kp9   kp+
       caps     a     s     d     f     g     h     j     k     l     ;     '        ret                              kp4   kp5   kp6
         lsft      z     x     c     v     b     n     m     ,     .     /          rsft               up             kp1   kp2   kp3   kprt
@@ -18,9 +18,9 @@
 )
 
 (deflayer base
-    esc         f1    f2    f3    f4       f5    f6    f7    f8       f9    f10   f11   f12     prnt  slck  brk      @sall @copy @pste bspc
+    esc         f1    f2    f3    f4       f5    f6    f7    f8       f9    f10   f11   f12     prtsc slck  pause    @sall @copy @pste bspc
 
-    grv   1     2     3     4     5     6     7     8     9     0     -     =        bspc       @line home  pgup     =     kp/   kp*   kp-
+    `     1     2     3     4     5     6     7     8     9     0     -     =        bspc       @line home  pgup     =     kp/   kp*   kp-
       tab    q     w     e     r     t     y     u     i     o     p     [     ]       \        del   end   pgdn     kp7   kp8   kp9   kp+
       lctl     a     s     d     f     g     h     j     k     l     ;     '        ret                              kp4   kp5   kp6
         @lpar     z     x     c     v     b     n     m     ,     .     /          @rpar              up             kp1   kp2   kp3   kprt
@@ -31,14 +31,14 @@
     @tmgr       _     _     _     _        _     _     _     _        _     _     _     _       _     _     _        _     _     _     _
 
     _     f1    f2    f3    f4    f5    f6    f7    f8    f9    f10   f11   f12      _          _     _     _        nlck  _     _     _
-      _      [     ]     esc   ret   tab   ins   pgup  up    pgdn  prnt  @pvap @nxap   _        @cald _     _        @whup @mvup @whdn mrgt
+      menu   [     ]     esc   ret   tab   ins   pgup  up    pgdn  pause @pvap @nxap   prtsc    @sasq _     _        @whup @mvup @whdn mrgt
       _        lalt  spc   del   bspc  @line home  left  down  rght  end   _        _                                @mvlt @mvdn @mvrt
-        _         @undo @xcut @copy @pste brk   =     -     @clft @crgt menu       _                  _              mbck  mmid  mfwd  _
-     _      _       _                     _                      _      _       _      caps     _     _     _           mlft     _
+        _         @undo @xcut @copy @pste `     =     -     @clft @crgt \          _                  _              mbck  mmid  mfwd  _
+     caps   _       _                     _                      _      _       _      slck     _     _     _           mlft     _
 )
 
 (defvar
-     tap-repress-timeout      150
+     tap-repress-timeout      0
      hold-timeout             150
      tt                       $tap-repress-timeout
      ht                       $hold-timeout
@@ -61,7 +61,7 @@
      crgt           C-rght                        ;; Ctrl+Right
      nxap           A-esc                         ;; Next app
      pvap           A-S-esc                       ;; Previous app
-     cald           C-A-del                       ;; Windows handles secure attention separately from injected keys.
+     sasq           C-A-del                       ;; SAS key chord. Windows handles secure attention separately.
      line           (macro home S-end)            ;; M0 selects the current line.
 )
 
@@ -81,8 +81,4 @@
      mvlt           (movemouse-accel-left  5 750 1 5)
      mvdn           (movemouse-accel-down  5 750 1 5)
      mvrt           (movemouse-accel-right 5 750 1 5)
-)
-
-(defoverrides
-     (lsft caps)    (slck)    ;;Shift+capslock => scroll lock
 )

@@ -22,9 +22,9 @@
     <g id="key-f10" transform="translate(780 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F10</text></g>
     <g id="key-f11" transform="translate(844 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F11</text></g>
     <g id="key-f12" transform="translate(908 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F12</text></g>
-    <g id="key-prnt" transform="translate(997.6 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">PrtSc</text></g>
+    <g id="key-prtsc" transform="translate(997.6 8)"><title>Print Screen / SysRq (prtsc)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">PrtSc</text></g>
     <g id="key-slck" transform="translate(1061.6 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">ScrLk</text></g>
-    <g id="key-brk" transform="translate(1125.6 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Pause</text></g>
+    <g id="key-pause" transform="translate(1125.6 8)"><title>Pause / Break (pause)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Pause</text></g>
     <g id="key-extra-circle" class="remapped" transform="translate(1215.2 8)">
       <title>F13 · Select All (Ctrl+A)</title>
       <rect width="60.5" height="51.5" rx="5"/>
@@ -39,7 +39,7 @@
     </g>
   </g>
   <g id="row-2" class="keys" font-size="17.5" font-weight="600">
-    <g id="key-grv" transform="translate(12 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">~</tspan><tspan x="30.25" y="35.75">`</tspan></text></g>
+    <g id="key--60" transform="translate(12 72)"><title>Backtick (`). Add Shift for tilde.</title><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">~</tspan><tspan x="30.25" y="35.75">`</tspan></text></g>
     <g id="key-1" transform="translate(76 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">!</tspan><tspan x="30.25" y="35.75">1</tspan></text></g>
     <g id="key-2" transform="translate(140 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">@</tspan><tspan x="30.25" y="35.75">2</tspan></text></g>
     <g id="key-3" transform="translate(204 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">#</tspan><tspan x="30.25" y="35.75">3</tspan></text></g>
