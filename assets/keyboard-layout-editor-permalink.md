@@ -1,6 +1,6 @@
 # Keyboard layout references
 
-The Superwork diagrams show the Windows host mappings in [the runtime configuration](../src/kanata.kbd). [Base layer](superwork-base.svg) · [SpaceFn layer](superwork-spacefn.svg) · [Key reference](../README.md#spacefn-layer)
+The current Superwork diagrams show the Windows host mappings. In SpaceFn, physical Left Ctrl sends Caps Lock, Right Ctrl sends Scroll Lock, and the numeric keypad contains all 11 mouse actions. The key titles give the Kanata spellings for backtick, Pause, Print Screen and `@sasq`. [Runtime configuration](../src/kanata.kbd) · [Base layer](superwork-base.svg) · [SpaceFn layer](superwork-spacefn.svg) · [Key reference](../README.md#spacefn-layer)
 
 ## Earlier compact Base layout
 
