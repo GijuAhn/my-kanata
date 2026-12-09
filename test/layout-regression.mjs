@@ -126,23 +126,26 @@ sameKeys(fn + "d:' t:10 " + tap('k') + " u:' u:spc", "d:' t:10 " + tap('down') +
 
 for (const [key, out] of Object.entries({
   i: 'up', j: 'left', k: 'down', l: 'rght', u: 'pgup', o: 'pgdn', h: 'home', ';': 'end',
-  b: '`', '`': '`', "'": "'", '/': '\\', '\\': 'prtsc', p: 'pause', t: 'tab',
+  b: 'pause', '`': '`', "'": "'", '/': '\\', '\\': '`', p: 'prtsc', t: 'tab',
   prtsc: 'prtsc', pause: 'pause',
 })) {
   sameKeys(fn + tap(key) + ' u:spc', tap(out));
 }
 for (const shift of ['lsft', 'rsft']) {
   const hold = 'd:' + shift + ' t:185 ';
-  sameKeys(fn + hold + tap('b') + ' u:' + shift + ' u:spc', hold + tap('`') + ' u:' + shift);
+  sameKeys(fn + hold + tap('\\') + ' u:' + shift + ' u:spc', hold + tap('`') + ' u:' + shift);
   sameKeys(fn + hold + tap('/') + ' u:' + shift + ' u:spc', hold + tap('\\') + ' u:' + shift);
   sameKeys(fn + hold + tap("'") + ' u:' + shift + ' u:spc', hold + tap("'") + ' u:' + shift);
 }
 sameKeys(tap('/'), tap('/'));
 sameKeys(tap('\\'), tap('\\'));
-sameKeys('d:lalt t:12 ' + fn + tap('\\') + ' u:spc u:lalt',
+sameKeys('d:lalt t:12 ' + fn + tap('p') + ' u:spc u:lalt',
   'd:lalt t:12 ' + tap('prtsc') + ' u:lalt');
-sameKeys(fn + 'd:caps t:8 ' + tap('p') + ' u:caps u:spc', 'd:lctl t:8 ' + tap('pause') + ' u:lctl');
+sameKeys(fn + 'd:caps t:8 ' + tap('b') + ' u:caps u:spc', 'd:lctl t:8 ' + tap('pause') + ' u:lctl');
 const spaceFnActions = config.match(/\(deflayer spacefnlayer\s+([^)]*)\)/)[1].trim().split(/\s+/);
+assert.equal(spaceFnActions[keys.indexOf('b')], 'break');
+assert.equal(spaceFnActions[keys.indexOf('p')], 'prtsc');
+assert.equal(spaceFnActions[keys.indexOf('\\')], '`');
 assert.equal(spaceFnActions[keys.indexOf('lctl')], 'caps');
 assert.equal(spaceFnActions[keys.indexOf('rctl')], 'slck');
 assert.equal(spaceFnActions[keys.indexOf('caps')], '_');
@@ -245,7 +248,7 @@ for (const [index, layer] of via.layers.entries()) {
 }
 assert.ok(reserved.every(key => key === 'KC_TRNS' || key === 'KC_NO'));
 for (const [key, out] of Object.entries({
-  B: 'GRV', SLSH: 'BSLS', BSLS: 'PSCR', P: 'PAUS', LCTL: 'CAPS', RCTL: 'SLCK', PSCR: 'VOLD', SLCK: 'VOLU', PAUS: 'MUTE',
+  B: 'PAUS', SLSH: 'BSLS', BSLS: 'GRV', P: 'PSCR', LCTL: 'CAPS', RCTL: 'SLCK', PSCR: 'VOLD', SLCK: 'VOLU', PAUS: 'MUTE',
 })) {
   assert.equal(cell(spaceFn,'KC_' + key), 'KC_' + out);
 }

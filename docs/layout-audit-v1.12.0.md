@@ -1,6 +1,6 @@
 # Superwork 키보드 레이아웃 평가
 
-2026년 12월 8일 · Keychron K5 Pro 108키 ANSI · Kanata v1.12.0 · 비교 기준 `ffbea5c`, 평가 대상은 수정된 `src/kanata.kbd`
+2026년 12월 9일 개정 · Keychron K5 Pro 108키 ANSI · Kanata v1.12.0 · 이력 비교 기준 `ffbea5c`
 
 ## 평가 결론
 
@@ -22,6 +22,8 @@
 
 90점에서 더해진 1점은 재누름 판정 개선에 해당한다. 사용자는 연속 공백·괄호를 넣는 재누름 제스처나 오른쪽 Alt·Ctrl 코드를 유지하는 제스처를 사용하지 않는다. 그 전제에서 공백 뒤 SpaceFn과 괄호 뒤 Shift 홀드를 바로 이어 쓸 수 있게 되어 빠른 연타 항목을 3점에서 4점으로 올렸다. 이 점수는 배치와 판정 규칙에 대한 설계 평가다.
 
+Tab·B·P·백슬래시 네 자리의 배치 비교에서는 니모닉·운지 40점, 프로그래밍 사용 빈도 30점, 일반 글쓰기 사용 빈도 30점으로 채점했다. 좌상단이 Esc인 60%를 가정하면 최종안이 82.2/100점으로 가장 높았다. 위 91점은 좌상단 백틱을 포함한 기준 도면에서 전체 레이아웃을 평가한 결과다.
+
 채점표는 Esc를 제어 키에 포함하므로 표준 키코드를 62개와 25개로 나눈다. 일반 Ctrl 단축키나 Ctrl+실물 마우스를 가로채는 배치는 점수와 별도로 탈락 조건이다. 실제 커서 정밀도와 타건 오차율은 각각 실물 측정 항목이다.
 
 ## 1. ANSI 60% 기준 도면과 키코드 지원 범위
@@ -38,7 +40,7 @@
 | --- | ---: | --- |
 | Esc | 1 | `Fn+E` |
 | F1–F12 | 12 | `Fn+1`부터 `Fn+0`, `Fn+-`, `Fn+=`까지 순서대로 |
-| Print Screen / SysRq, Scroll Lock, Pause / Break | 3 | `Fn+\`, `Fn+오른쪽 Ctrl`, `Fn+P` |
+| Print Screen / SysRq, Scroll Lock, Pause / Break | 3 | `Fn+P`, `Fn+오른쪽 Ctrl`, `Fn+B` |
 | Insert, Home, Page Up, Delete, End, Page Down | 6 | `Fn+Y/H/U/D/;/O` |
 | 방향키 ↑ ← ↓ → | 4 | `Fn+I/J/K/L` |
 | **26개 중 도달 가능한 키코드** | **26/26** | 전부 SpaceFn에서 사용 가능 |
@@ -60,9 +62,9 @@ Kanata의 `prtsc`는 Windows에서 Print Screen(`VK_SNAPSHOT`), Linux에서 `KEY
 
 | 손가락·학습 기준 | 평가 |
 | --- | --- |
-| 강한 손가락과 엄지 | 오른손 검지·중지·약지가 J/K/L, 중지가 I를 담당한다. 왼손 중지·검지의 D/F에 Delete/Backspace가 있다. 오른손으로 이동할 때는 왼엄지, 왼손으로 편집할 때는 오른엄지로 Space를 잡을 수 있다. 큰 Space 하나로 진입하는 구조가 K5의 장점이다. |
+| 강한 손가락과 엄지 | 오른손 검지·중지·약지가 J/K/L, 중지가 I를 담당한다. 왼손 중지·검지의 D/F에 Delete/Backspace가 있다. 사용자는 왼엄지로 Space를 누른다. SpaceFn의 탐색·백틱은 오른손으로 입력하고, D/F 편집에는 왼엄지와 왼손 중지·검지를 함께 쓴다. |
 | 새끼손가락과 실제 운지 | 사용자는 왼새끼로 Caps 위치의 Ctrl을, 왼약지로 A를 누른다. 전체 선택은 한 손의 서로 다른 손가락 두 개로 이미 해결된다. 대괄호를 Q/W에서 치면 오른새끼의 이동을 왼새끼·약지가 나눠 맡는다. End의 `;`와 양쪽 Shift의 괄호 탭에는 여전히 새끼손가락을 쓴다. |
-| 니모닉 | H–Home, P–Pause, Z/X/C/V의 익숙한 편집 위치, 숫자열의 F1–F12, IJKL의 역T 모양은 회상이 쉽다. B는 SpaceFn에서 Backtick이며 `Fn+/`는 방향이 반대인 백슬래시다. Y–Insert, N/M–등호·빼기는 따로 익혀야 한다. Vim에서는 같은 J/K/L이 기본층과 SpaceFn에서 다른 방향을 뜻한다. |
+| 니모닉 | H–Home, B–Break, P–Print Screen, Z/X/C/V의 편집 위치, 숫자열의 F1–F12, IJKL의 역T 모양은 회상이 쉽다. Backslash와 Backtick은 이름의 앞부분을 공유하며 `Fn+/`는 방향이 반대인 백슬래시다. Y–Insert, N/M–등호·빼기는 따로 익혀야 한다. Vim에서는 같은 J/K/L이 기본층과 SpaceFn에서 다른 방향을 뜻한다. |
 | 숫자 입력과 포인터 | K5의 숫자패드에서는 오른손 한 위치로 연속 숫자와 연산자를 입력한다. SpaceFn을 잡으면 같은 숫자패드에서 오른엄지에 좌버튼을, 나머지 손가락에 방향 조작을 맡길 수 있다. 탐색에는 물리 방향키 또는 SpaceFn의 IJKL을 쓴다. |
 | 시간 의존성 | 기본 Space는 `tap-hold 0 150`이다. 공백 직후에도 새 Space 누름을 150ms 유지해야 SpaceFn이 켜진다. 양쪽 Shift를 겹쳐 누르면 다음 키의 눌림이 먼저 누른 Shift를 홀드로 판정할 수 있다. |
 
@@ -74,7 +76,7 @@ Kanata의 `prtsc`는 Windows에서 Print Screen(`VK_SNAPSHOT`), Linux에서 `KEY
 | 회의 자료를 검토하고 수정한 보고서를 이메일로 보냈습니다. | 60 | 42 (70.0%) | 4 |
 | 아래 C·Java·JavaScript·Python 예시 합계 | 83 | 56 (67.5%) | 3 |
 
-같은 운지의 일반 QWERTY·두벌식도 위 문자 집계는 정확히 같다. 따라서 Superwork가 개선하는 부분은 **입력한 글자를 찾아가고, 고치고, 선택하는 동작**이다. 장시간 피로, 누름 힘, 개인별 오타율은 실물에서 측정할 항목이다. 사용자의 왼손 운지와 두 엄지로 Space를 쓴다는 전제는 프로젝트의 설계 대화를 반영했다.
+같은 운지의 일반 QWERTY·두벌식도 위 문자 집계는 정확히 같다. 따라서 Superwork가 개선하는 부분은 **입력한 글자를 찾아가고, 고치고, 선택하는 동작**이다. 장시간 피로, 누름 힘, 개인별 오타율은 실물에서 측정할 항목이다. 손 분담은 사용자가 Space에 왼엄지를 쓰는 운지를 기준으로 했다.
 
 ## 3. 프로그래밍과 Windows·Linux 명령줄
 
@@ -82,7 +84,7 @@ Kanata의 `prtsc`는 Windows에서 Print Screen(`VK_SNAPSHOT`), Linux에서 `KEY
 | --- | --- | --- |
 | C · 포인터, 배열, 조건문 | `()`는 두 Shift 탭, `[]`는 기본 키 또는 `Fn+Q/W`, `{}`는 Shift를 더해 입력한다. `Fn+N/M`으로 `=`와 `-`에 접근한다. | 비트 OR는 물리 Shift+백슬래시 두 키로 입력한다. `->`와 `&&`에는 기본 기호·Shift 조합을 쓰며, 괄호 두 개는 겹치지 않게 탭해야 한다. |
 | Java · 메서드·중첩 블록·IDE | 호출 괄호와 배열 편집, `Fn+F/D` 정정, `Fn+H/;` 줄 경계가 유용하다. F5/F10/F11/F12에 숫자열로 접근해 IDE 단축키를 재사용할 수 있다. | 꺾쇠와 중괄호는 Shift를 쓴다. `Fn+Shift+Q/W`로 중괄호 한 쌍을 치면 4회, 기본 `Shift+[ ]`는 3회다. 익숙한 쪽을 고를 수 있다. |
-| JavaScript · 템플릿과 논리식 | 도면의 60%·TKL·K5에서 좌상단 물리 백틱으로 템플릿을 열고 닫는다. 논리 OR는 Shift를 유지하고 물리 백슬래시를 두 번 친다. | `Fn+B`는 SpaceFn에서 편집하던 손을 유지할 때 쓸 수 있는 보조 경로다. |
+| JavaScript · 템플릿과 논리식 | 도면의 60%·TKL·K5에서 좌상단 물리 백틱으로 템플릿을 열고 닫는다. 논리 OR는 Shift를 유지하고 물리 백슬래시를 두 번 친다. | `Fn+\`로 오른손에서 백틱을 입력하고, Shift를 더하면 틸드가 된다. 좌상단 키가 Esc인 60%에서는 이 경로로 백틱·틸드를 입력할 수 있다. |
 | Python · 들여쓰기와 인덱싱 | 물리 Tab과 `Fn+T`, `Fn+R`의 Enter, `Fn+Q/W` 인덱스, `Fn+F` 정정이 유용하다. | 콜론·밑줄은 기존 Shift 조합이다. 공백으로 들여쓰는 편집기에서는 Tab 확장 설정과 공백 탭 후 재홀드 동작이 실제 편의성을 좌우한다. |
 | Windows Terminal · PowerShell | 물리 `Ctrl+C`로 명령을 중단할 수 있다. `Fn+C/V`는 Ctrl+Insert/Shift+Insert를 보내며 Windows Terminal의 기본 복사·붙여넣기와 맞는다. | 복사는 선택 영역이 필요하다. 경로 구분자는 물리 백슬래시나 `Fn+/`, 파이프는 여기에 Shift를 더한다. |
 | Linux Bash · SSH | Bash의 기본 Emacs 편집에서 `Ctrl+A/E`로 행 양끝, `Alt+B/F`로 단어 이동이 가능하다. `ssh -p 2222 user@host`의 일반 키와 원격 중단용 Ctrl+C가 보존된다. | 기본 Readline에서 물리 Ctrl+U는 커서부터 줄 시작까지, Ctrl+K는 줄 끝까지 지우고 Ctrl+L은 화면을 지운다. `Fn+,/.`의 Ctrl+방향키는 터미널·Readline 바인딩에 의존한다. SSH의 붙여넣기는 로컬 터미널이 처리한다. GNOME Terminal의 기본 복사·붙여넣기는 Ctrl+Shift+C/V이며, `Fn+Z`의 Ctrl+Z는 셸 작업을 중지할 수 있다. |
@@ -107,9 +109,9 @@ def pick(xs): return xs[0] if xs else None
 - **Linux 한글 입력.** XKB에는 `korean:ralt_hangul`과 `korean:rctrl_hanja`가 있다. 해당 옵션과 한글 입력기(예: IBus Hangul)의 키 설정이 일치해야 같은 제스처를 쓸 수 있다. 검수는 편집기에 `보고서 API 수정`을 입력해 두 번의 언어 전환을 확인하고, `한국`을 입력해 한자 후보에서 `韓國`을 선택하는 것까지 포함한다. [XKB의 한글·한자 키 옵션][13]
 - **띄어쓰기 후 바로 고칠 때.** Space를 탭한 직후 다시 눌러 150ms 유지하면 SpaceFn이 켜진다. 이어서 H를 누르면 Home이다. 연속 공백이 필요할 때는 SpaceFn을 유지한 채 `S`를 길게 누른다. [v1.12.0 탭·홀드 규칙][14]
 
-## 5. 원격 대비 변경 감사
+## 5. 이전 기준 대비 변경 감사
 
-비교 기준은 원격 기본 브랜치 `origin/main`의 `ffbea5c140d8a7ce74bc831d7cb2d44ac0a40f54`다. 이전 작업 사본에서 변경했던 입력과 현재 상태를 모두 기록했다. [원격 설정][29]
+이력 비교 기준은 이전 배포 커밋 `ffbea5c140d8a7ce74bc831d7cb2d44ac0a40f54`다. 이전 작업 사본에서 변경했던 입력과 현재 상태를 모두 기록했다. [비교 기준 설정][29]
 
 | 항목 | 직전 로컬 변경 | 현재 처리 |
 | --- | --- | --- |
@@ -119,16 +121,16 @@ def pick(xs): return xs[0] if xs else None
 | `SpaceFn+작은따옴표` | 작은따옴표를 마우스층 진입으로 지정했다. | 원격과 같은 투명 키로 복원했다. Base의 작은따옴표와 Shift+작은따옴표를 상속한다. |
 | Caps Lock · Scroll Lock | `SpaceFn+오른쪽 Ctrl`이 Caps Lock을 보냈고, 왼쪽 Shift를 더하면 `defoverrides`가 Scroll Lock으로 바꿨다. | `SpaceFn+왼쪽 Ctrl`은 `caps`, `SpaceFn+오른쪽 Ctrl`은 `slck`다. 두 키를 직접 매핑하고 `defoverrides` 블록을 삭제했다. |
 | 공용 탭·홀드 재누름 | `tap-repress-timeout`이 150ms여서 빠른 재누름에서 탭 동작을 유지했다. | Space, 양쪽 Shift, 오른쪽 Alt·Ctrl이 공용 `tap-repress-timeout 0`과 `hold-timeout 150`을 사용한다. |
-| 백틱 · Pause/Break · Print Screen | `SpaceFn+B`를 Pause에서 백틱으로 바꿨다. Pause를 `SpaceFn+P`에 배치하면서 Print Screen의 60% 경로가 사라졌다. | `SpaceFn+B`는 백틱(`` ` ``), `SpaceFn+P`는 `pause`, `SpaceFn+\`는 `prtsc`를 보낸다. |
+| 백틱 · Pause/Break · Print Screen | 직전 배치는 `SpaceFn+B`에 백틱, `SpaceFn+P`에 Pause, `SpaceFn+\`에 Print Screen을 뒀다. | `SpaceFn+B`는 `break`, `SpaceFn+P`는 `prtsc`, `SpaceFn+\`는 백틱(`` ` ``)을 보낸다. |
 | 포인터와 VIA 장치 제어 | 포인터 6동작을 전용 마우스층에서 SpaceFn의 물리 방향키·End·PgDn으로 옮겼다. | 물리 방향키·End·PgDn에 Base 상속을 복원하고, 마우스 동작은 SpaceFn 숫자패드 11곳에 둔다. VIA 장치 제어는 SpaceFn의 물리 F열과 숫자패드 위 추가 키에 있다. |
 
 **음량 삭제 원인.** 이전 변경에서는 보통의 VIA 설정 파일에 두 키 동시 입력을 등록할 수 없다는 제약을 기준으로 두 구현의 손동작을 맞췄다. 그 과정에서 이미 자주 사용한다고 명시한 Kanata 콤보를 기본값에서 제거하고 README의 선택 예제로 밀었다. 호환성을 위해 기존 동작을 바꾸는 결정에 사용자 승인이 없었다. 이제 Kanata는 원격 콤보를 사용하고, 독립 실행 VIA는 SpaceFn에서 직접 미디어 코드를 보낸다. [QMK 콤보][25]
 
 물리 백틱·Pause·Print Screen은 Base에서 각각 백틱 리터럴(`` ` ``), `pause`, `prtsc`를 사용한다. 세 물리 키의 SpaceFn 칸은 모두 `▽`로 Base를 상속한다. `sasq`는 네 글자 형식에 맞춘 내부 별칭이며, `SpaceFn+물리 Delete`에서 `@sasq`로 참조해 `C-A-del`을 보낸다. [현재 실행 설정][1] · [K5 SpaceFn 도면](../assets/superwork-spacefn.svg)
 
-**원격 대비 매핑 차이.** Base와 SpaceFn은 각각 108자리를 정의한다. 공식 키 이름과 별칭의 동등성을 적용해 대조한 결과, SpaceFn의 직접 배치가 달라진 곳은 **Tab, P, 백슬래시, B, 슬래시, 왼쪽 Ctrl, 오른쪽 Ctrl** 7자리다. 기존 Scroll Lock 재정의를 제거하고 다섯 탭·홀드 키의 공용 재누름 시간을 150ms에서 0ms로 바꿨다. Base의 키 위치와 탭·홀드 출력 키코드, 음량 콤보는 동일하다. [현재 설정][1] · [원격 설정][29]
+**이전 기준 대비 매핑 차이.** Base와 SpaceFn은 각각 108자리를 정의한다. 공식 키 이름과 별칭의 동등성을 적용하면 SpaceFn의 직접 배치가 달라진 곳은 **Tab, 백슬래시, 슬래시, 왼쪽 Ctrl, 오른쪽 Ctrl** 5자리다. B의 `brk`와 `break`, P의 `prnt`와 `prtsc`는 각각 같은 키코드다. 기존 Scroll Lock 재정의를 제거하고 다섯 탭·홀드 키의 공용 재누름 시간을 150ms에서 0ms로 바꿨다. Base의 키 위치와 탭·홀드 출력 키코드, 음량 콤보는 동일하다. [현재 설정][1] · [비교 기준 설정][29]
 
-같은 ANSI 61키 도면으로 원격 설정도 검토했다. 두 설정 모두 표준 키코드 **87/87개**를 제공한다. Scroll Lock의 경로는 원격의 `Fn+왼쪽 Shift+오른쪽 Ctrl`에서 현재의 `Fn+오른쪽 Ctrl`로 짧아졌다. [현재 설정][1] · [원격 설정][29]
+같은 ANSI 61키 도면으로 이전 설정도 검토했다. 두 설정 모두 표준 키코드 **87/87개**를 제공한다. Scroll Lock의 경로는 이전의 `Fn+왼쪽 Shift+오른쪽 Ctrl`에서 현재의 `Fn+오른쪽 Ctrl`로 짧아졌다. [현재 설정][1] · [비교 기준 설정][29]
 
 ## 6. SpaceFn 포인터 조작과 VIA 구현
 
@@ -143,9 +145,9 @@ K5 숫자패드에서는 왼엄지로 Space를 누른 채 오른엄지로 넓은
 | 기능 | Kanata 1.12.0 | K5 독립 VIA |
 | --- | --- | --- |
 | SpaceFn과 마우스 | Space 재누름 0ms, 홀드 150ms, SpaceFn 숫자패드 11곳에서 마우스 조작 | `LT(1,KC_SPC)`, 같은 숫자패드 위치에 QMK Mouse Keys |
-| Pause/Break, 백슬래시, 백틱 | `Fn+P`는 `pause`, `Fn+/`는 백슬래시, `Fn+B`는 백틱(`` ` ``) | 같은 위치에 `KC_PAUS`, `KC_BSLS`, `KC_GRV` |
+| Pause/Break, 백슬래시, 백틱 | `Fn+B`는 `break`, `Fn+/`는 백슬래시, `Fn+\`는 백틱(`` ` ``) | 같은 위치에 `KC_PAUS`, `KC_BSLS`, `KC_GRV` |
 | 작은따옴표와 Menu | 작은따옴표는 Base 상속, `Fn+Tab`은 Menu | 따옴표는 `KC_TRNS`, Tab 자리는 `KC_APP` |
-| Print Screen | Base의 물리 Print Screen과 `Fn+\`의 `prtsc` | 같은 위치의 `KC_PSCR` |
+| Print Screen | Base의 물리 Print Screen과 `Fn+P`의 `prtsc` | 같은 위치의 `KC_PSCR` |
 | Caps Lock, Scroll Lock | `Fn+왼쪽 Ctrl`은 `caps`, `Fn+오른쪽 Ctrl`은 `slck` | 같은 위치의 `KC_CAPS`, `KC_SLCK`. 물리 Caps Lock 자리는 SpaceFn에서도 Base의 왼쪽 Ctrl을 상속한다. |
 | Ctrl+Alt+Delete 키 조합 | `Fn+물리 Delete`의 `@sasq`가 `C-A-del`을 보낸다. | `Fn+물리 Delete`의 `C(A(KC_DEL))` |
 | 음량 감소·증가·음소거 | 기본층의 세 콤보 | SpaceFn에서 물리 Print Screen / Scroll Lock / Pause. 동시 눌림 자체를 재현하려면 QMK Combo 설정이 필요하다. |
@@ -155,7 +157,7 @@ K5 숫자패드에서는 왼엄지로 Space를 누른 채 오른엄지로 넓은
 
 **입력 시간.** Kanata의 공용 `tap-repress-timeout`은 0ms이고 `hold-timeout`은 150ms다. K5의 `LT`와 Mod-Tap은 펌웨어의 `TAPPING_TERM`과 `QUICK_TAP_TERM`을 따르며, 순정 VIA 저장 파일은 이 값을 지정할 수 없다. 확인한 K5 펌웨어 소스의 기본 `TAPPING_TERM`은 200ms다. Space Cadet은 누를 때 Shift를 등록하고, Kanata의 Shift `tap-hold-press`는 다른 키의 눌림이나 시간 경과에 따라 홀드를 판정한다. 마우스 반복·가속도 각 엔진의 설정을 따른다. [QMK Quick Tap Term][38] · [K5의 QMK 탭 판정 기본값][35] · [K5의 Space Cadet 구현][36] · [QMK 마우스 키][24]
 
-**위치 비교.** Base는 108자리 모두 대응하고, SpaceFn은 89/108자리가 대응한다. 독립 VIA의 나머지 19자리는 조명·NKRO·블루투스·배터리 16자리와 미디어 키 3자리다. F1–F12는 SpaceFn 숫자열에서, Print Screen·Scroll Lock·Pause는 `Fn+\` / `Fn+오른쪽 Ctrl` / `Fn+P`에서 양쪽 모두 쓸 수 있다. 이식성 점수와 60% 목록은 Kanata 실행 설정을 기준으로 한다. [VIA 키맵][18] · [현재 실행 설정][1]
+**위치 비교.** Base는 108자리 모두 대응하고, SpaceFn은 89/108자리가 대응한다. 독립 VIA의 나머지 19자리는 조명·NKRO·블루투스·배터리 16자리와 미디어 키 3자리다. F1–F12는 SpaceFn 숫자열에서, Print Screen·Scroll Lock·Pause는 `Fn+P` / `Fn+오른쪽 Ctrl` / `Fn+B`에서 양쪽 모두 쓸 수 있다. 이식성 점수와 60% 목록은 Kanata 실행 설정을 기준으로 한다. [VIA 키맵][18] · [현재 실행 설정][1]
 
 ## 7. 이전 입력 시뮬레이션 기록
 
@@ -175,7 +177,7 @@ K5 숫자패드에서는 왼엄지로 Space를 누른 채 오른엄지로 넓은
 
 - 번들 Kanata 1.12.0의 `--check`로 설정 문법을 검증하고, 공식 키 이름과 `defsrc`·Base·SpaceFn의 각 108자리를 대조했다. [릴리스][16] · [공식 키 이름][4]
 - `tap-repress-timeout 0`, `hold-timeout 150`과 다섯 별칭의 공용 변수 참조를 정적으로 확인했다. 회귀 자료에는 두 설정값의 확인을 추가했다. [실행 설정][1] · [회귀 자료][27]
-- Base와 SpaceFn SVG의 각 108개 물리 키 위치, 투명 키, Caps Lock·Scroll Lock 표시를 설정과 대조했다. K5의 VIA 프로토콜 12를 기준으로 504칸과 16개 매크로 슬롯을 공식 Save + Load 변환 규칙과 비교했다. [VIA 변환기][28] · [VIA 저장·불러오기][22]
+- Base와 SpaceFn SVG의 각 108개 물리 키 위치, 투명 키, Caps Lock·Scroll Lock 표시와 B·P·백슬래시의 새 레이블을 설정과 대조했다. VIA 키맵은 504칸과 16개 매크로 슬롯의 형식을 유지하며 SpaceFn의 세 위치를 Kanata와 맞췄다. [VIA 변환기][28] · [VIA 저장·불러오기][22]
 - 기준 도면의 흰색 키를 행별 14·14·13·12·8자리로 세고, 이 61자리에 대응하는 `defsrc`와 두 레이어의 출력 코드를 대조했다. 회귀 자료도 같은 61자리와 표준 출력 87개를 기준으로 삼는다. 이번 판정은 설정 문법과 키코드 경로에 한정한다. [ANSI 폼팩터 도면][33] · [회귀 자료][27]
 
 ```powershell

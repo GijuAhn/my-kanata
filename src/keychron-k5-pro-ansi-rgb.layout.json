@@ -14,9 +14,9 @@
     [
       "C(S(KC_ESC))", "RGB_TOG", "RGB_MOD", "RGB_RMOD", "RGB_VAI", "RGB_VAD", "RGB_HUI", "RGB_HUD", "RGB_SAI", "RGB_SAD", "RGB_SPI", "RGB_SPD", "MAGIC_TOGGLE_NKRO", "KC_NO", "KC_VOLD", "KC_VOLU", "KC_MUTE", "CUSTOM(11)", "CUSTOM(12)", "CUSTOM(13)", "CUSTOM(14)",
       "KC_TRNS", "KC_F1", "KC_F2", "KC_F3", "KC_F4", "KC_F5", "KC_F6", "KC_F7", "KC_F8", "KC_F9", "KC_F10", "KC_F11", "KC_F12", "KC_TRNS", "KC_TRNS", "KC_TRNS", "KC_TRNS", "KC_NLCK", "KC_TRNS", "KC_TRNS", "KC_TRNS",
-      "KC_APP", "KC_LBRC", "KC_RBRC", "KC_ESC", "KC_ENT", "KC_TAB", "KC_INS", "KC_PGUP", "KC_UP", "KC_PGDN", "KC_PAUS", "A(S(KC_ESC))", "A(KC_ESC)", "KC_PSCR", "C(A(KC_DEL))", "KC_TRNS", "KC_TRNS", "KC_MS_WH_UP", "KC_MS_UP", "KC_MS_WH_DOWN", "KC_MS_BTN2",
+      "KC_APP", "KC_LBRC", "KC_RBRC", "KC_ESC", "KC_ENT", "KC_TAB", "KC_INS", "KC_PGUP", "KC_UP", "KC_PGDN", "KC_PSCR", "A(S(KC_ESC))", "A(KC_ESC)", "KC_GRV", "C(A(KC_DEL))", "KC_TRNS", "KC_TRNS", "KC_MS_WH_UP", "KC_MS_UP", "KC_MS_WH_DOWN", "KC_MS_BTN2",
       "KC_TRNS", "KC_LALT", "KC_SPC", "KC_DEL", "KC_BSPC", "MACRO(0)", "KC_HOME", "KC_LEFT", "KC_DOWN", "KC_RGHT", "KC_END", "KC_TRNS", "KC_NO", "KC_TRNS", "KC_NO", "KC_NO", "KC_NO", "KC_MS_LEFT", "KC_MS_DOWN", "KC_MS_RIGHT", "KC_NO",
-      "KC_TRNS", "KC_NO", "C(KC_Z)", "C(KC_X)", "C(KC_INS)", "S(KC_INS)", "KC_GRV", "KC_EQL", "KC_MINS", "C(KC_LEFT)", "C(KC_RGHT)", "KC_BSLS", "KC_NO", "KC_TRNS", "KC_NO", "KC_TRNS", "KC_NO", "KC_MS_BTN4", "KC_MS_BTN3", "KC_MS_BTN5", "KC_TRNS",
+      "KC_TRNS", "KC_NO", "C(KC_Z)", "C(KC_X)", "C(KC_INS)", "S(KC_INS)", "KC_PAUS", "KC_EQL", "KC_MINS", "C(KC_LEFT)", "C(KC_RGHT)", "KC_BSLS", "KC_NO", "KC_TRNS", "KC_NO", "KC_TRNS", "KC_NO", "KC_MS_BTN4", "KC_MS_BTN3", "KC_MS_BTN5", "KC_TRNS",
       "KC_CAPS", "KC_TRNS", "KC_TRNS", "KC_NO", "KC_NO", "KC_NO", "KC_TRNS", "KC_NO", "KC_NO", "KC_NO", "KC_TRNS", "KC_TRNS", "KC_TRNS", "KC_SLCK", "KC_TRNS", "KC_TRNS", "KC_TRNS", "KC_MS_BTN1", "KC_NO", "KC_TRNS", "KC_NO"
     ],
     [

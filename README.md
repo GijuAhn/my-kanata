@@ -84,7 +84,7 @@ Hold Space while pressing the physical keys below. Releasing it ends SpaceFn. **
 | `Q` / `W` | `[` / `]` |
 | `E` / `R` / `T` | Escape / Enter / Tab |
 | Physical `Tab` | Menu (Application key) |
-| `Y` / `P` | Insert / Pause/Break (`pause`). For Ctrl+Pause, hold physical `Caps Lock` as well. |
+| `Y` | Insert |
 | `A` / `S` | Left Alt / Space |
 | `D` / `F` / `G` | Delete / Backspace / **M0, select the current line** |
 | `Z` / `X` / `C` / `V` | Undo (`Ctrl+Z`) / cut (`Ctrl+X`) / copy (`Ctrl+Insert`) / paste (`Shift+Insert`) |
@@ -92,8 +92,9 @@ Hold Space while pressing the physical keys below. Releasing it ends SpaceFn. **
 | `U` / `O` and `H` / `;` | Page Up / Page Down and Home / End |
 | `,` / `.` | Previous / next word (`Ctrl+Left` / `Ctrl+Right`) |
 | `[` / `]` | Previous / next app (`Alt+Shift+Esc` / `Alt+Esc`) |
-| Physical backslash (`\`) | Print Screen / SysRq (`prtsc`) |
-| `B` | Backtick (`` ` ``). Add either Shift for tilde. |
+| `B` | Pause/Break (`break`). For Ctrl+Pause, hold physical `Caps Lock` as well. |
+| `P` | Print Screen / SysRq (`prtsc`) |
+| Physical backslash (`\`) | Backtick (`` ` ``). Add either Shift for tilde. |
 | `/` | Backslash (`\`). Add either Shift for a pipe. |
 | `N` / `M` | `=` / `-` |
 | Physical `Left Ctrl` / `Right Ctrl` | Caps Lock / Scroll Lock |

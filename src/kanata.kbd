@@ -31,9 +31,9 @@
     @tmgr       _     _     _     _        _     _     _     _        _     _     _     _       _     _     _        _     _     _     _
 
     _     f1    f2    f3    f4    f5    f6    f7    f8    f9    f10   f11   f12      _          _     _     _        nlck  _     _     _
-      menu   [     ]     esc   ret   tab   ins   pgup  up    pgdn  pause @pvap @nxap   prtsc    @sasq _     _        @whup @mvup @whdn mrgt
+      menu   [     ]     esc   ret   tab   ins   pgup  up    pgdn  prtsc @pvap @nxap   `        @sasq _     _        @whup @mvup @whdn mrgt
       _        lalt  spc   del   bspc  @line home  left  down  rght  end   _        _                                @mvlt @mvdn @mvrt
-        _         @undo @xcut @copy @pste `     =     -     @clft @crgt \          _                  _              mbck  mmid  mfwd  _
+        _         @undo @xcut @copy @pste break =     -     @clft @crgt \          _                  _              mbck  mmid  mfwd  _
      caps   _       _                     _                      _      _       _      slck     _     _     _           mlft     _
 )
 
