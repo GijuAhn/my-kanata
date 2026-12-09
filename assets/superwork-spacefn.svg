@@ -74,7 +74,7 @@
     <g id="key-u" class="navigation" transform="translate(492 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">PgUp</text></g>
     <g id="key-i" class="navigation" transform="translate(556 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">↑</text></g>
     <g id="key-o" class="navigation" transform="translate(620 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">PgDn</text></g>
-    <g id="key-p" class="function" transform="translate(684 127)"><title>Pause / Break (pause)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Pause</text></g>
+    <g id="key-p" class="function" transform="translate(684 127)"><title>Print Screen / SysRq (prtsc)</title><rect width="60.5" height="51.5" rx="5"/><text font-size="15.5"><tspan x="30.25" y="15.75">PrtSc</tspan><tspan x="30.25" y="35.75">SysRq</tspan></text></g>
     <g id="key--5b" class="function" transform="translate(748 127)">
       <title>Previous app (Alt+Shift+Esc)</title>
       <rect width="60.5" height="51.5" rx="5"/>
@@ -85,7 +85,11 @@
       <rect width="60.5" height="51.5" rx="5"/>
       <text><tspan x="30.25" y="15.75">Next</tspan><tspan x="30.25" y="35.75">App</tspan></text>
     </g>
-    <g id="key--5c" class="function" transform="translate(876 127)"><title>Print Screen / SysRq (prtsc)</title><rect width="92.5" height="51.5" rx="5"/><text font-size="15.5"><tspan x="46.25" y="15.75">PrtSc</tspan><tspan x="46.25" y="35.75">SysRq</tspan></text></g>
+    <g id="key--5c" class="typing" transform="translate(876 127)">
+      <title>Backtick (`). Add Shift for tilde.</title>
+      <rect width="92.5" height="51.5" rx="5"/>
+      <text><tspan x="46.25" y="15.75">~</tspan><tspan x="46.25" y="35.75">`</tspan></text>
+    </g>
     <g id="key-del" class="function" transform="translate(997.6 127)">
       <title>@sasq emits Ctrl+Alt+Delete</title>
       <rect width="60.5" height="51.5" rx="5"/>
@@ -162,11 +166,7 @@
       <rect width="60.5" height="51.5" rx="5"/>
       <text><tspan x="30.25" y="15.75">Shift+</tspan><tspan x="30.25" y="35.75">Insert</tspan></text>
     </g>
-    <g id="key-b" class="typing" transform="translate(412 237)">
-      <title>B for backtick (`). Add Shift for tilde.</title>
-      <rect width="60.5" height="51.5" rx="5"/>
-      <text><tspan x="30.25" y="15.75">~</tspan><tspan x="30.25" y="35.75">`</tspan></text>
-    </g>
+    <g id="key-b" class="function" transform="translate(412 237)"><title>Pause / Break (break)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Break</text></g>
     <g id="key-n" class="typing" transform="translate(476 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">=</text></g>
     <g id="key-m" class="typing" transform="translate(540 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">-</text></g>
     <g id="key--2c" class="navigation" transform="translate(604 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75" font-size="16.5">Ctrl+←</text></g>
