@@ -1,0 +1,10 @@
+# Local keyboard exports can contain replayable personal keystrokes.
+[Mm][Aa][Cc][Rr][Oo]*.[Jj][Ss][Oo][Nn]
+/assets/private/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
