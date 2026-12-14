@@ -2,6 +2,8 @@
 
 Superwork is an editing and navigation layout for the Keychron K5 Pro. Tap Space to type a space or hold it for SpaceFn. Mouse controls are available only on the full-size numeric keypad.
 
+The Silakka54 split version runs on Vial with SpaceFn and A/S/D/F holds for mouse, symbols, digits and function keys. Digit and Function share positions 1–9 on the right hand. Sign maps the first eight of those positions to `! @ # $ % ^ & *`. Both keyboards use **SpaceFn+N/M for tab switching**. [Silakka54 layout and evaluation](docs/silakka54-superwork.md)
+
 ## Run on Windows
 
 Run this command from the repository root. The bundled WinIOv2 build is Kanata 1.12.0.
@@ -18,14 +20,24 @@ The layout evaluation uses the 61 white keys in the ANSI reference diagram for 6
 
 ## Run on the keyboard with VIA
 
-The [K5 Pro ANSI RGB layout](src/keychron-k5-pro-ansi-rgb.layout.json) is a **VIA Save + Load** file for device `3434:0250`. Save your existing layout first if you plan to load it. Import replaces all four layer maps and the 16 macro slots. It also repurposes the keyboard's Mac switch position. The file can be inspected offline.
+Choose one **VIA Save + Load** file for K5 Pro ANSI RGB `3434:0250`. Save your current layout first. Loading either file replaces all four layers and 16 macro slots. Both use the Mac switch position for Superwork with Windows/Linux keycodes.
 
-| K5 switch | Keyboard mapping in this file | Host setup |
+| VIA file | Mac switch | Win / Linux switch |
 | --- | --- | --- |
-| **Mac** | Superwork standalone. Layer 0 is Base, and Space holds layer 1 for editing and numeric keypad mouse controls. The keys send Windows/Linux codes in this position. | Run with Kanata stopped to avoid applying the layout twice. |
-| **Win** | Layer 2 sends the original 108 host codes, including F13–F16. | Run Kanata for Superwork, or leave it stopped for ordinary keyboard input. |
+| [Dual mode](src/keychron-k5-pro-ansi-rgb.layout.json) | Standalone Base 0, SpaceFn 1, Ctrl 3 | **Use with Kanata.** Layer 2 sends the original 108 host codes, including F13–F16. With Kanata stopped this is ordinary keyboard input. |
+| [Win standalone](src/keychron-k5-pro-ansi-rgb-win.layout.json) | Standalone Base 0, SpaceFn 3, Ctrl 1 | **Standalone Base 2, SpaceFn 3, Ctrl 1.** Both switch positions run Superwork on the keyboard. |
 
-On the standalone layout, Space uses `LT(1,KC_SPC)`, the Shift keys use Space Cadet, and Right Alt/Ctrl use Mod-Tap. SpaceFn maps physical Left Ctrl to Caps Lock (`KC_CAPS`) and Right Ctrl to Scroll Lock (`KC_SLCK`) through direct VIA keycodes. The fourth VIA slot is transparent to match the K5 firmware's four-layer format.
+**For a Windows/Linux computer that cannot run Kanata, use Win standalone and set the switch to Win.** Load the file on a computer where VIA is allowed. The keyboard stores the layout and macros. VIA can be closed after setup. Check the layout after reconnecting the keyboard. In dual mode the Win position sends ordinary host codes and needs Kanata for Superwork.
+
+Stop Kanata when using any standalone position. Space uses `LT(1,KC_SPC)` or `LT(3,KC_SPC)`, the Shift keys use Space Cadet, and Right Alt/Ctrl use Mod-Tap. On SpaceFn, physical Left Ctrl toggles Caps Lock and physical Right Ctrl toggles Scroll Lock. Physical Caps Lock still acts as Ctrl.
+
+Both standalone layouts keep M0 on bare Insert. Physical Left Ctrl and Caps Lock use [QMK layer modifiers](https://docs.qmk.fm/feature_layers) to send Left Ctrl and temporarily enable a layer that changes only Insert to `KC_INS`. In the Win standalone file, transparent Insert on layer 2 resolves to layer 1 under Ctrl and [falls back to layer 0](https://github.com/Keychron/qmk_firmware/blob/666862cb8123b64a6b96718d739c6203ad99031f/quantum/action_layer.c#L323-L339) otherwise. The two exports assume this K5 firmware behavior. Their keycodes and layer lookup were checked offline.
+
+**For standalone paste, use `SpaceFn+V` or the □ key above the keypad (F15 on Base).** Physical Shift+Insert runs the line macro with Shift held. A quick release can also type `9` or `)` on US ANSI. Right Ctrl held with Insert can select the entire document. Alt and Win alone also leave the macro active. Release all modifiers before using Insert alone or `SpaceFn+G`.
+
+For copy use `SpaceFn+C` or the △ key above the keypad (F14 on Base). You can also press Insert while holding either physical Left Ctrl or Caps Lock on Base. Holding both and releasing one can turn off the Insert override. For a native Insert use `SpaceFn+Y`.
+
+On the public K5 Pro ANSI RGB v1.02 firmware in offline tests, SpaceFn took 200 ms on the tested sequence. After typing a space, a quick second hold could repeat Space. Allow the layer to activate before using N/M or Caps Lock + T. [Standalone input examples and limits (Korean)](docs/k5-pro-shortcuts-2026-12-13.md#독립-via-사용-시-주의점)
 
 The standalone K5 profile uses physical Print Screen and Scroll Lock for those respective keys on Base. While holding SpaceFn, press the physical **Print Screen / Scroll Lock / Pause** keys for volume down / up / mute. The three Kanata Base chords use `defchordsv2`. [QMK combos](https://docs.qmk.fm/features/combo)
 
@@ -54,7 +66,7 @@ The Korean IME functions depend on the Windows keyboard layout. The two tap acti
 | --- | --- |
 | `Caps Lock` | Left Ctrl |
 | Physical `Left Ctrl` | Immediate Left Ctrl, including Ctrl+K, Ctrl+O, Ctrl+click and Ctrl+wheel. |
-| `Insert` | **M0, select the current line.** Press and release `Home`, then press `Shift+End`. |
+| `Insert` | **Alone, Select Line.** Press and release `Home`, then press `Shift+End`. In Kanata an active Ctrl, Shift, Alt or Win preserves the native Insert shortcut. The [fork](https://jtroo.github.io/config-1.12.0.html#fork) applies only to physical Insert. See the standalone limitation above. |
 | `Num Lock` | `=` (hold Shift for `+`). Use `SpaceFn+Num Lock` to toggle Num Lock. |
 | `Menu` | Menu (the Windows Application key) |
 | `F13` | Select all (`Ctrl+A`) |
@@ -74,7 +86,7 @@ On Base, press the two keys within 20 ms. Kanata skips chord detection for 100 m
 
 ## SpaceFn layer
 
-![Superwork SpaceFn. Left Ctrl sends Caps Lock, Right Ctrl sends Scroll Lock, and gray keypad keys control the mouse. A centered triangle marks an inherited Base action.](assets/superwork-spacefn.svg)
+![Superwork SpaceFn. N sends Ctrl+Shift+Tab and M sends Ctrl+Tab. Gray keypad keys control the mouse. A centered triangle inherits Base.](assets/superwork-spacefn.svg)
 
 Hold Space while pressing the physical keys below. Releasing it ends SpaceFn. **▽** uses the action at the same position on Base. The top row in the Kanata map inherits Base except Esc, which opens Task Manager.
 
@@ -96,12 +108,21 @@ Hold Space while pressing the physical keys below. Releasing it ends SpaceFn. **
 | `P` | Print Screen / SysRq (`prtsc`) |
 | Physical backslash (`\`) | Backtick (`` ` ``). Add either Shift for tilde. |
 | `/` | Backslash (`\`). Add either Shift for a pipe. |
-| `N` / `M` | `=` / `-` |
+| `N` | **Negative Move Tab** — `Ctrl+Shift+Tab` |
+| `M` | **Move Tab** — `Ctrl+Tab` |
 | Physical `Left Ctrl` / `Right Ctrl` | Caps Lock / Scroll Lock |
 | Physical `Caps Lock` | Left Ctrl inherited from Base. Use it for Ctrl-modified shortcuts while SpaceFn is active. |
 | `Esc` / `Delete` | Task Manager (`Ctrl+Shift+Esc`) / `@sasq` (`Ctrl+Alt+Delete`) |
 
 SpaceFn inherits the apostrophe, double quote, physical backtick, Print Screen, Pause, arrow keys, End and Page Down from Base. Use `SpaceFn+T` for Tab while the layer is active.
+
+### Switching tabs and selecting lines
+
+Hold Space and tap N or M to send a complete shortcut. Some applications use recent history instead of tab order. In Kanata, hold physical Caps Lock with Space to keep Ctrl down while tapping N/M in a switcher. With the same hold, T sends Ctrl+Tab and U/O send Ctrl+Page Up/Down. On the K5, the original `=` and `-` keys on Base still give `+` and `_` with Shift.
+
+On the [Silakka54](docs/silakka54-superwork.md#sign과-spacefn), hold the left inner thumb key for SpaceFn. N sends `Ctrl+Shift+Tab` and M sends `Ctrl+Tab`. Release Space and hold S for Sign. The outer keys of the five-column block form `()`, `[]`, `{}` and `<>` from top to bottom. Use F for `-`, V for `_`, the physical 8 key for `+` and O for `=`. To type `->`, keep S held and tap F, then slash. The Digit 8 position (I) still types `*` on Sign.
+
+Release modifiers before using `SpaceFn+G`. The line macro inherits held modifiers and Ctrl can extend the selection to the entire document. The editor determines where Home lands on indented and wrapped lines.
 
 ### Numeric keypad
 
@@ -123,9 +144,12 @@ Hold SpaceFn to use the 11 mouse actions on the full-size numeric keypad. TKL an
 | File | Purpose |
 | --- | --- |
 | [src/kanata.kbd](src/kanata.kbd) | Superwork runtime configuration |
-| [K5 VIA layout](src/keychron-k5-pro-ansi-rgb.layout.json) | Standalone firmware keymap and raw host profile |
+| [K5 VIA dual mode](src/keychron-k5-pro-ansi-rgb.layout.json) / [Win standalone](src/keychron-k5-pro-ansi-rgb-win.layout.json) | Choose the switch behavior before importing |
+| [Silakka54 Vial layout](src/silakka54-superwork.vil) · [Diagram](assets/silakka54-superwork.svg) · [Checks](test/silakka54-layout.mjs) | Six active layers with SpaceFn tab switching and Sign symbols |
 | [Regression material](test/layout-regression.mjs) | Artifact assertions and prior input cases for the pinned Kanata simulator. |
 | [Layout evaluation and changes (Korean)](docs/layout-audit-v1.12.0.md) | Form-factor coverage, score, and SpaceFn mappings |
+| [K5 shortcut review (Korean)](docs/k5-pro-shortcuts-2026-12-13.md) | One-handed reach, modifier behavior and verification |
+| [Superwork evaluation (Korean)](docs/superwork-layout-review-2026-12-11.md) | Editing tasks, typing examples and timing |
 | [Layout references](assets/keyboard-layout-editor-permalink.md) | Current diagrams and earlier layout-editor links |
 | [Core layout](assets/kanata_core.kbd) / [expanded layout](assets/kanata_expand.kbd) | Earlier compact layout and experimental layers |
 

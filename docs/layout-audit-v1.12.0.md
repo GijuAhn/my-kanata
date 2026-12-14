@@ -1,10 +1,10 @@
 # Superwork 키보드 레이아웃 평가
 
-2026년 12월 9일 개정 · Keychron K5 Pro 108키 ANSI · Kanata v1.12.0 · 이력 비교 기준 `ce2999e`
+2026년 12월 9일 평가 · 12월 13일 K5 배치 및 검증 갱신 · Keychron K5 Pro 108키 ANSI · Kanata v1.12.0 · 이력 비교 기준 `ce2999e`
 
 ## 평가 결론
 
-**ANSI 60%와 TKL의 설계 평가 점수는 모두 91.00/100점이다.** 기준 도면의 ANSI 60%는 물리 키 61개로 숫자패드를 제외한 표준 ANSI 키코드 **87/87개**에 접근한다. TKL도 **87/87개**다. 키보드 마우스는 풀사이즈 숫자패드 전용이다. [현재 실행 설정][1] · [ANSI 폼팩터 도면 원본][33]
+**12월 9일 ANSI 60%와 TKL의 설계 평가는 모두 91.00/100점이었다.** 12월 13일에는 점수 재산정 없이 [K5 단축키와 검증 결과](k5-pro-shortcuts-2026-12-13.md)를 갱신했다. 기준 도면의 ANSI 60%는 물리 키 61개로 숫자패드를 제외한 표준 ANSI 키코드 **87/87개**에 접근한다. TKL도 **87/87개**다. 키보드 마우스는 풀사이즈 숫자패드 전용이다. [현재 실행 설정][1] · [ANSI 폼팩터 도면 원본][33]
 
 ### 배점과 판정
 
@@ -52,7 +52,7 @@ Kanata의 `prtsc`는 Windows에서 Print Screen(`VK_SNAPSHOT`), Linux에서 `KEY
 ### 숫자패드와 K5의 추가 키
 
 - **숫자패드 전용 17개**가 빠진다. Num Lock, KP0–KP9, KP 덧셈·뺄셈·곱셈·나눗셈, KP 소수점, KP Enter다. 이 항목은 합산 점수에서 제외했다.
-- **F13, F14, F15, F16 원래 코드**는 Kanata를 켠 K5에서도 편집 동작으로 바뀐다. 60%에서는 전체 선택 `Ctrl+A`, 복사 `Fn+C`, 붙여넣기 `Fn+V`, Backspace `Fn+F`로 네 동작을 모두 쓴다. 물리 Insert의 한 줄 선택은 `Fn+G`에 있다.
+- **F13, F14, F15, F16 원래 코드**는 Kanata를 켠 K5에서도 편집 동작으로 바뀐다. 60%에서는 전체 선택 `Ctrl+A`, 복사 `Fn+C`, 붙여넣기 `Fn+V`, Backspace `Fn+F`로 네 동작을 모두 쓴다. 수식키 없이 물리 Insert를 누르면 `Fn+G`와 같은 줄 선택이다. Kanata의 `@sins`는 Ctrl·Shift·Alt·Win이 활성화된 물리 Insert만 `ins`로 보낸다. `Fn+Y`로 Insert 자체를 보낼 수 있다.
 - **마우스 동작**은 설정상 K5 숫자패드에서 11개, TKL과 60%에서 각각 0개다.
 - **Windows 보안 화면**은 OS가 인정하는 보안 주의 시퀀스가 필요하다. 60%가 `Fn+D`로 Delete를 내고 Ctrl+Alt+Delete 키 조합을 만들 수 있더라도, 그 출력만으로 보안 화면 진입은 검증되지 않는다. [Microsoft SAS 문서][5]
 
@@ -64,7 +64,7 @@ Kanata의 `prtsc`는 Windows에서 Print Screen(`VK_SNAPSHOT`), Linux에서 `KEY
 | --- | --- |
 | 강한 손가락과 엄지 | 오른손 검지·중지·약지가 J/K/L, 중지가 I를 담당한다. 왼손 중지·검지의 D/F에 Delete/Backspace가 있다. 사용자는 왼엄지로 Space를 누른다. SpaceFn의 탐색·백틱은 오른손으로 입력하고, D/F 편집에는 왼엄지와 왼손 중지·검지를 함께 쓴다. |
 | 새끼손가락과 실제 운지 | 사용자는 왼새끼로 Caps 위치의 Ctrl을, 왼약지로 A를 누른다. 전체 선택은 한 손의 서로 다른 손가락 두 개로 이미 해결된다. 대괄호를 Q/W에서 치면 오른새끼의 이동을 왼새끼·약지가 나눠 맡는다. End의 `;`와 양쪽 Shift의 괄호 탭에는 여전히 새끼손가락을 쓴다. |
-| 니모닉 | H–Home, B–Break, P–Print Screen, Z/X/C/V의 편집 위치, 숫자열의 F1–F12, IJKL의 역T 모양은 회상이 쉽다. Backslash와 Backtick은 이름의 앞부분을 공유하며 `Fn+/`는 방향이 반대인 백슬래시다. Y–Insert, N/M–등호·빼기는 따로 익혀야 한다. Vim에서는 같은 J/K/L이 기본층과 SpaceFn에서 다른 방향을 뜻한다. |
+| 니모닉 | H–Home, B–Break, P–Print Screen, Z/X/C/V의 편집 위치, 숫자열의 F1–F12, IJKL의 역T 모양은 회상이 쉽다. Backslash와 Backtick은 이름의 앞부분을 공유하며 `Fn+/`는 방향이 반대인 백슬래시다. `Fn+N`은 Negative Move Tab(`Ctrl+Shift+Tab`), `Fn+M`은 Move Tab(`Ctrl+Tab`)이다. Y–Insert는 따로 익혀야 한다. Vim에서는 같은 J/K/L이 기본층과 SpaceFn에서 다른 방향을 뜻한다. |
 | 숫자 입력과 포인터 | K5의 숫자패드에서는 오른손 한 위치로 연속 숫자와 연산자를 입력한다. SpaceFn을 잡으면 같은 숫자패드에서 오른엄지에 좌버튼을, 나머지 손가락에 방향 조작을 맡길 수 있다. 탐색에는 물리 방향키 또는 SpaceFn의 IJKL을 쓴다. |
 | 시간 의존성 | 기본 Space는 `tap-hold 0 150`이다. 공백 직후에도 새 Space 누름을 150ms 유지해야 SpaceFn이 켜진다. 양쪽 Shift를 겹쳐 누르면 다음 키의 눌림이 먼저 누른 Shift를 홀드로 판정할 수 있다. |
 
@@ -82,7 +82,7 @@ Kanata의 `prtsc`는 Windows에서 Print Screen(`VK_SNAPSHOT`), Linux에서 `KEY
 
 | 작업 | 효율이 나는 경로 | 남는 비용 |
 | --- | --- | --- |
-| C · 포인터, 배열, 조건문 | `()`는 두 Shift 탭, `[]`는 기본 키 또는 `Fn+Q/W`, `{}`는 Shift를 더해 입력한다. `Fn+N/M`으로 `=`와 `-`에 접근한다. | 비트 OR는 물리 Shift+백슬래시 두 키로 입력한다. `->`와 `&&`에는 기본 기호·Shift 조합을 쓰며, 괄호 두 개는 겹치지 않게 탭해야 한다. |
+| C · 포인터, 배열, 조건문 | `()`는 두 Shift 탭, `[]`는 기본 키 또는 `Fn+Q/W`, `{}`는 Shift를 더해 입력한다. `=`와 `-`는 Base 숫자열에 있고 Shift를 더하면 `+`와 `_`가 된다. | 비트 OR는 물리 Shift+백슬래시 두 키로 입력한다. `->`와 `&&`에는 기본 기호·Shift 조합을 쓰며, 괄호 두 개는 겹치지 않게 탭해야 한다. |
 | Java · 메서드·중첩 블록·IDE | 호출 괄호와 배열 편집, `Fn+F/D` 정정, `Fn+H/;` 줄 경계가 유용하다. F5/F10/F11/F12에 숫자열로 접근해 IDE 단축키를 재사용할 수 있다. | 꺾쇠와 중괄호는 Shift를 쓴다. `Fn+Shift+Q/W`로 중괄호 한 쌍을 치면 4회, 기본 `Shift+[ ]`는 3회다. 익숙한 쪽을 고를 수 있다. |
 | JavaScript · 템플릿과 논리식 | 도면의 60%·TKL·K5에서 좌상단 물리 백틱으로 템플릿을 열고 닫는다. 논리 OR는 Shift를 유지하고 물리 백슬래시를 두 번 친다. | `Fn+\`로 오른손에서 백틱을 입력하고, Shift를 더하면 틸드가 된다. 좌상단 키가 Esc인 60%에서는 이 경로로 백틱·틸드를 입력할 수 있다. |
 | Python · 들여쓰기와 인덱싱 | 물리 Tab과 `Fn+T`, `Fn+R`의 Enter, `Fn+Q/W` 인덱스, `Fn+F` 정정이 유용하다. | 콜론·밑줄은 기존 Shift 조합이다. 공백으로 들여쓰는 편집기에서는 Tab 확장 설정과 공백 탭 후 재홀드 동작이 실제 편의성을 좌우한다. |
@@ -128,7 +128,7 @@ def pick(xs): return xs[0] if xs else None
 
 물리 백틱·Pause·Print Screen은 Base에서 각각 백틱 리터럴(`` ` ``), `pause`, `prtsc`를 사용한다. 세 물리 키의 SpaceFn 칸은 모두 `▽`로 Base를 상속한다. `sasq`는 네 글자 형식에 맞춘 내부 별칭이며, `SpaceFn+물리 Delete`에서 `@sasq`로 참조해 `C-A-del`을 보낸다. [현재 실행 설정][1] · [K5 SpaceFn 도면](../assets/superwork-spacefn.svg)
 
-**이전 기준 대비 매핑 차이.** Base와 SpaceFn은 각각 108자리를 정의한다. 공식 키 이름과 별칭의 동등성을 적용하면 SpaceFn의 직접 배치가 달라진 곳은 **Tab, 백슬래시, 슬래시, 왼쪽 Ctrl, 오른쪽 Ctrl** 5자리다. B의 `brk`와 `break`, P의 `prnt`와 `prtsc`는 각각 같은 키코드다. 기존 Scroll Lock 재정의를 제거하고 다섯 탭·홀드 키의 공용 재누름 시간을 150ms에서 0ms로 바꿨다. Base의 키 위치와 탭·홀드 출력 키코드, 음량 콤보는 동일하다. [현재 설정][1] · [비교 기준 설정][29]
+**이전 기준 대비 매핑 차이.** [`ce2999e`][29]와 [현재 설정][1]의 Base와 SpaceFn은 각각 108자리다. 같은 키코드를 가리키는 이름과 별칭을 제외하면 Base는 **물리 Insert 1자리**가 달라졌다. 단독 줄 선택은 유지하고 Ctrl·Shift·Alt·Win이 활성화되면 원래 Insert 조합을 보낸다. SpaceFn에서 직접 바뀐 곳은 **Tab, 백슬래시, N, M, 슬래시, 왼쪽 Ctrl, 오른쪽 Ctrl 7자리**다. 이 중 [12월 13일 변경](k5-pro-shortcuts-2026-12-13.md)으로 N은 `Ctrl+Shift+Tab`, M은 `Ctrl+Tab`을 보낸다. 물리 Insert는 SpaceFn에서도 Base를 상속한다. 기존 Scroll Lock 재정의를 제거하고 다섯 탭·홀드 키의 공용 재누름 시간을 150ms에서 0ms로 바꿨다. 탭·홀드 출력 키코드와 음량 콤보는 동일하다.
 
 같은 ANSI 61키 도면으로 이전 설정도 검토했다. 두 설정 모두 표준 키코드 **87/87개**를 제공한다. Scroll Lock의 경로는 이전의 `Fn+왼쪽 Shift+오른쪽 Ctrl`에서 현재의 `Fn+오른쪽 Ctrl`로 짧아졌다. [현재 설정][1] · [비교 기준 설정][29]
 
@@ -140,24 +140,30 @@ K5 숫자패드에서는 왼엄지로 Space를 누른 채 오른엄지로 넓은
 
 ### K5용 VIA 파일
 
-[K5 Pro ANSI RGB용 VIA 파일][18]은 6×21 행렬과 VID/PID `3434:0250`에 맞춘다. Mac 스위치 위치의 레이어 0은 기본, 1은 SpaceFn이다. Win 스위치 위치의 레이어 2는 Kanata에 108개 원래 코드를 보낸다. 네 슬롯 형식에 맞춰 레이어 3의 실제 스위치 위치는 모두 투명으로 두었다. VIA로 교체하는 경우 네 레이어와 16개 매크로 슬롯을 먼저 백업한다. [QMK 레이어][20] · [K5 보드 정의][21] · [VIA 저장·불러오기][22] · [K5 스위치 구현][23]
+[기본 VIA 파일][18]은 6×21 행렬과 VID/PID `3434:0250`에 맞춘다. Mac 위치에서 0번이 Base, 1번이 SpaceFn, 3번이 Ctrl용이다. Win 위치의 2번은 Kanata에 108개 원래 코드를 보낸다. [Win 독립형](../src/keychron-k5-pro-ansi-rgb-win.layout.json)은 Win에서 2번, Mac에서 0번을 기본으로 두고 3번 SpaceFn과 1번 Ctrl 레이어를 공유한다. 이 파일은 양쪽에서 Kanata를 끄고 사용한다. 불러오기 전 네 레이어와 매크로 16개를 백업한다. [QMK 레이어][20] · [K5 보드 정의][21] · [VIA 저장·불러오기][22] · [K5 스위치 구현][23]
 
 | 기능 | Kanata 1.12.0 | K5 독립 VIA |
 | --- | --- | --- |
-| SpaceFn과 마우스 | Space 재누름 0ms, 홀드 150ms, SpaceFn 숫자패드 11곳에서 마우스 조작 | `LT(1,KC_SPC)`, 같은 숫자패드 위치에 QMK Mouse Keys |
+| SpaceFn과 마우스 | Space 재누름 0ms, 홀드 150ms, SpaceFn 숫자패드 11곳에서 마우스 조작 | `LT(1,KC_SPC)` 또는 `LT(3,KC_SPC)`, 같은 숫자패드 위치에 QMK Mouse Keys |
 | Pause/Break, 백슬래시, 백틱 | `Fn+B`는 `break`, `Fn+/`는 백슬래시, `Fn+\`는 백틱(`` ` ``) | 같은 위치에 `KC_PAUS`, `KC_BSLS`, `KC_GRV` |
 | 작은따옴표와 Menu | 작은따옴표는 Base 상속, `Fn+Tab`은 Menu | 따옴표는 `KC_TRNS`, Tab 자리는 `KC_APP` |
 | Print Screen | Base의 물리 Print Screen과 `Fn+P`의 `prtsc` | 같은 위치의 `KC_PSCR` |
 | Caps Lock, Scroll Lock | `Fn+왼쪽 Ctrl`은 `caps`, `Fn+오른쪽 Ctrl`은 `slck` | 같은 위치의 `KC_CAPS`, `KC_SLCK`. 물리 Caps Lock 자리는 SpaceFn에서도 Base의 왼쪽 Ctrl을 상속한다. |
 | Ctrl+Alt+Delete 키 조합 | `Fn+물리 Delete`의 `@sasq`가 `C-A-del`을 보낸다. | `Fn+물리 Delete`의 `C(A(KC_DEL))` |
 | 음량 감소·증가·음소거 | 기본층의 세 콤보 | SpaceFn에서 물리 Print Screen / Scroll Lock / Pause. 동시 눌림 자체를 재현하려면 QMK Combo 설정이 필요하다. |
-| 개인 배치 | Caps→LCtrl, Shift 탭 괄호, Insert 한 줄 선택, Num Lock 등호, 오른쪽 Alt/Ctrl 탭·홀드 | 같은 기능을 기본 수식키·Space Cadet·M0·등호·Mod-Tap으로 구현한다. 탭 시간과 커서 가속은 펌웨어 설정을 따른다. [QMK Space Cadet][26] |
+| 탭 전환 | `Fn+N/M`은 `C-S-tab` / `C-tab` | 두 독립형 경로 모두 `C(S(KC_TAB))` / `C(KC_TAB)` |
+| 물리 Insert | 단독 줄 선택, 수식키와 조합하면 Insert | 단독 M0, 물리 왼쪽 Ctrl 또는 Caps Lock을 먼저 누르면 `LM`으로 `KC_INS`를 노출한다. |
+| 개인 배치 | Caps→LCtrl, Shift 탭 괄호, Num Lock 등호, 오른쪽 Alt/Ctrl 탭·홀드 | 같은 기능을 기본 수식키·Space Cadet·M0·등호·Mod-Tap으로 구현한다. 탭 시간과 커서 가속은 펌웨어 설정을 따른다. [QMK Space Cadet][26] |
 
-**VIA 기능 이식 판정.** `defchordsv2` 음량 콤보 세 개를 제외하면, K5 Pro ANSI RGB용 VIA 설정은 현행 Kanata의 편집·탐색·시스템 키·잠금 키·숫자패드 마우스 동작을 기본 키코드, 레이어, Mod-Tap, Space Cadet, 매크로 슬롯으로 구현한다. 두 잠금 키는 직접 키코드를 쓰므로 `fork`나 키 재정의에 의존하지 않는다. K5 펌웨어 소스의 `mousekey`와 VIA 활성화도 확인했다. [K5 보드 정의][21] · [K5 VIA 빌드 설정][34] · [VIA 변환기][28]
+**VIA 기능 이식 판정.** 두 파일은 N/M과 왼쪽 Ctrl·Caps Lock의 Insert 조합을 지원한다. Win 독립형의 2번 Insert는 투명하며 해당 Ctrl 경로에서 1번 `KC_INS`, 평상시에는 [0번으로 복귀](https://github.com/Keychron/qmk_firmware/blob/666862cb8123b64a6b96718d739c6203ad99031f/quantum/action_layer.c#L323-L339)해 M0을 실행한다. 두 Ctrl 경로를 겹쳐 잡고 하나를 놓으면 보조 레이어가 꺼질 수 있다. SpaceFn을 연 뒤 Ctrl을 추가할 때는 물리 Caps Lock을 쓴다. [K5 VIA 빌드][34] · [VIA 변환기][28]
+
+**독립형의 물리 Shift+Insert는 피한다.** Shift·오른쪽 Ctrl 홀드·Alt·Win만으로는 M0이 그대로 실행된다. Shift와 조합하면 선택 영역이 바뀌고 짧은 해제 시 `9` 또는 `)`까지 입력될 수 있다. 오른쪽 Ctrl 홀드와 조합하면 문서 전체가 선택될 수 있다. 붙여넣기는 `Fn+V` 또는 F15, 원래 Insert는 `Fn+Y`를 쓴다. 단독 Insert와 `Fn+G`로 줄을 선택할 때는 수식키를 먼저 놓는다. [독립형 사용 시 주의점과 펌웨어 재생 결과](k5-pro-shortcuts-2026-12-13.md#독립-via-사용-시-주의점)
 
 **입력 시간.** Kanata의 공용 `tap-repress-timeout`은 0ms이고 `hold-timeout`은 150ms다. K5의 `LT`와 Mod-Tap은 펌웨어의 `TAPPING_TERM`과 `QUICK_TAP_TERM`을 따르며, 순정 VIA 저장 파일은 이 값을 지정할 수 없다. 확인한 K5 펌웨어 소스의 기본 `TAPPING_TERM`은 200ms다. Space Cadet은 누를 때 Shift를 등록하고, Kanata의 Shift `tap-hold-press`는 다른 키의 눌림이나 시간 경과에 따라 홀드를 판정한다. 마우스 반복·가속도 각 엔진의 설정을 따른다. [QMK Quick Tap Term][38] · [K5의 QMK 탭 판정 기본값][35] · [K5의 Space Cadet 구현][36] · [QMK 마우스 키][24]
 
-**위치 비교.** Base는 108자리 모두 대응하고, SpaceFn은 89/108자리가 대응한다. 독립 VIA의 나머지 19자리는 조명·NKRO·블루투스·배터리 16자리와 미디어 키 3자리다. F1–F12는 SpaceFn 숫자열에서, Print Screen·Scroll Lock·Pause는 `Fn+P` / `Fn+오른쪽 Ctrl` / `Fn+B`에서 양쪽 모두 쓸 수 있다. 이식성 점수와 60% 목록은 Kanata 실행 설정을 기준으로 한다. [VIA 키맵][18] · [현재 실행 설정][1]
+**위치 비교.** 수식키가 없는 단독 기능 기준으로 Base는 108자리 모두 대응하고, SpaceFn은 89/108자리가 대응한다. 독립 VIA의 나머지 19자리는 조명·NKRO·블루투스·배터리 16자리와 미디어 키 3자리다. F1–F12는 SpaceFn 숫자열에서, Print Screen·Scroll Lock·Pause는 `Fn+P` / `Fn+오른쪽 Ctrl` / `Fn+B`에서 양쪽 모두 쓸 수 있다. 이식성 점수와 60% 목록은 Kanata 실행 설정을 기준으로 한다. [VIA 키맵][18] · [현재 실행 설정][1]
+
+**Kanata를 실행할 수 없는 Windows/Linux 환경**에서는 [Win 독립형](../src/keychron-k5-pro-ansi-rgb-win.layout.json)을 저장하고 Win 위치를 쓴다. 공개 v1.02에서 물리 Space·Caps Lock·T 조합을 재생했다. Space를 199ms에 놓으면 공백과 Ctrl+T, 200ms에 놓으면 Ctrl+Tab이 나왔다. 공백 탭 직후의 재누름도 별도로 확인했다. 장치에 설치된 버전과 실물 동작은 미확인이다. [Kanata와 독립 VIA 요약](k5-pro-shortcuts-2026-12-13.md#kanata와-독립-via-요약)
 
 ## 7. 이전 입력 시뮬레이션 기록
 
@@ -177,12 +183,13 @@ K5 숫자패드에서는 왼엄지로 Space를 누른 채 오른엄지로 넓은
 
 - 번들 Kanata 1.12.0의 `--check`로 설정 문법을 검증하고, 공식 키 이름과 `defsrc`·Base·SpaceFn의 각 108자리를 대조했다. [릴리스][16] · [공식 키 이름][4]
 - `tap-repress-timeout 0`, `hold-timeout 150`과 다섯 별칭의 공용 변수 참조를 정적으로 확인했다. 회귀 자료에는 두 설정값의 확인을 추가했다. [실행 설정][1] · [회귀 자료][27]
-- Base와 SpaceFn SVG의 각 108개 물리 키 위치, 투명 키, Caps Lock·Scroll Lock 표시와 B·P·백슬래시의 새 레이블을 설정과 대조했다. VIA 키맵은 504칸과 16개 매크로 슬롯의 형식을 유지하며 SpaceFn의 세 위치를 Kanata와 맞췄다. [VIA 변환기][28] · [VIA 저장·불러오기][22]
+- 각 108키 도면의 물리 순서와 Insert·N/M 레이블을 검사한다. VIA 두 파일은 각각 504칸과 매크로 16개이며, Ctrl 임시 레이어의 효과는 Insert 한 자리에 한정된다. [VIA 변환기][28] · [회귀 검사][27]
 - 기준 도면의 흰색 키를 행별 14·14·13·12·8자리로 세고, 이 61자리에 대응하는 `defsrc`와 두 레이어의 출력 코드를 대조했다. 회귀 자료도 같은 61자리와 표준 출력 87개를 기준으로 삼는다. 이번 판정은 설정 문법과 키코드 경로에 한정한다. [ANSI 폼팩터 도면][33] · [회귀 자료][27]
 
 ```powershell
 .\src\kanata_windows_tty_winIOv2_x64.exe --check --cfg .\src\kanata.kbd
 node --check test/layout-regression.mjs
+node test/layout-regression.mjs
 ```
 
 [1]: ../src/kanata.kbd

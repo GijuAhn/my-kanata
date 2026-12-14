@@ -13,11 +13,12 @@ async function download(name, hash) {
   return bytes;
 }
 
-const [glue, wasm, config, viaFile, ...diagrams] = await Promise.all([
+const [glue, wasm, config, viaFile, winFile, ...diagrams] = await Promise.all([
   download('kanata_wasm.js', 'dc5ff5e02753ac559cdfb1743076c66cff3894ed5d4760979716991c216d6e1e'),
   download('kanata_wasm_bg.wasm', '5045df95a7f3a539725c3b09400de7f8dc0958b8d262984d71f91721a79182ec'),
   readFile(new URL('../src/kanata.kbd', import.meta.url), 'utf8'),
   readFile(new URL('../src/keychron-k5-pro-ansi-rgb.layout.json', import.meta.url), 'utf8'),
+  readFile(new URL('../src/keychron-k5-pro-ansi-rgb-win.layout.json', import.meta.url), 'utf8'),
   readFile(new URL('../assets/superwork-base.svg', import.meta.url), 'utf8'),
   readFile(new URL('../assets/superwork-spacefn.svg', import.meta.url), 'utf8'),
 ]);
@@ -35,9 +36,24 @@ for (const diagram of diagrams) {
   const ids = [...diagram.matchAll(/<g id="(key-[^"]+)"/g)].map(match => match[1]);
   assert.deepEqual(ids, keyIds);
 }
+const cap = (layer, key) => diagrams[layer].match(new RegExp('<g id="key-' + key + '"[^>]*>([\\s\\S]*?)</g>'))[1];
+const legend = (layer, key) => cap(layer, key).replace(/<title>.*?<\/title>|<[^>]+>|\s/g, '');
+assert.equal(legend(0, 'ins'), 'SelectLine');
+assert.match(cap(0, 'ins'), /Ctrl, Shift, Alt or Win/);
+assert.equal(legend(1, 'ins'), '▽');
+assert.equal(legend(1, 'n'), 'Ctrl+Shift+Tab');
+assert.equal(legend(1, 'm'), 'Ctrl+Tab');
+for (const [key, mnemonic] of [['n', 'Negative Move Tab'], ['m', 'Move Tab']]) {
+  assert.ok(cap(1, key).includes(key.toUpperCase() + ' · ' + mnemonic + ' ('));
+  assert.ok(config.includes(key.toUpperCase() + ': ' + mnemonic));
+}
 const neutral = '(defsrc ' + keys.join(' ') + ')\n(deflayer neutral ' + keys.join(' ') + ')';
 const tap = (key) => 'd:' + key + ' t:24 u:' + key + ' t:5';
-const trace = (cfg, inputs) => engine.simulate(cfg, 't:250 ' + inputs + ' t:220');
+const trace = (cfg, inputs) => {
+  const result = engine.simulate(cfg, 't:250 ' + inputs + ' t:220');
+  assert.doesNotMatch(result, /Config or simulation input has error/);
+  return result;
+};
 const fn = 'd:spc t:200 ';
 const withoutTime = (output) => output.split('\n').filter(line => line && !line.startsWith('t:'));
 const events = (inputs) => withoutTime(trace(config, inputs));
@@ -87,6 +103,76 @@ sameKeys(quickSpaceTab, quickSpaceTab);
 const quickSpaceQuote = "d:spc t:25 d:' t:20 u:' t:12 u:spc";
 sameKeys(quickSpaceQuote, quickSpaceQuote);
 sameKeys(fn + tap('tab') + ' u:spc', tap('menu'));
+
+// Only physical Insert forks. G still runs the line macro, and synthetic Insert stays native.
+const selectLine = tap('home') + ' d:lsft t:4 ' + tap('end') + ' u:lsft';
+sameKeys(tap('ins'), selectLine);
+sameKeys(fn + tap('ins') + ' u:spc', selectLine);
+sameKeys(fn + tap('g') + ' u:spc', selectLine);
+sameKeys(fn + tap('y') + ' u:spc', tap('ins'));
+for (const [physical, modifier] of Object.entries({
+  lctl: 'lctl', caps: 'lctl', lsft: 'lsft', rsft: 'rsft', lalt: 'lalt', lmet: 'lmet', rmet: 'rmet',
+  rctl: 'lctl', ralt: 'lsft',
+})) {
+  const dualRole = physical === 'rctl' || physical === 'ralt';
+  for (const delay of dualRole ? [185] : [8, 35, 185]) {
+    for (const releaseModifierFirst of [false, true]) {
+      const insert = (m) => 'd:' + m + ' t:' + delay + ' d:ins t:24 ' +
+        (releaseModifierFirst ? 'u:' + m + ' t:5 u:ins' : 'u:ins t:5 u:' + m) + ' t:12 ' + tap('a');
+      sameKeys(insert(physical), insert(modifier));
+    }
+  }
+}
+native('d:lctl t:5 d:lsft t:30 ' + tap('ins') + ' u:lsft t:8 u:lctl');
+for (const [key, extra, modifier] of [['c', 'f14', 'lctl'], ['v', 'f15', 'lsft']]) {
+  const expected = 'd:' + modifier + ' t:5 d:ins t:24 u:' + modifier + ' t:5 u:ins';
+  sameKeys(fn + tap(key) + ' u:spc', expected);
+  sameKeys(tap(extra), expected);
+}
+
+// Tapping N/M normally releases Ctrl each time. Caps keeps Ctrl down across a switcher sequence.
+const negativeTab = 'd:lctl t:5 d:lsft t:5 d:tab t:24 u:lctl t:5 u:lsft t:5 u:tab';
+const moveTab = 'd:lctl t:5 d:tab t:24 u:lctl t:5 u:tab';
+sameKeys(fn + tap('n') + ' ' + tap('m') + ' u:spc', negativeTab + ' t:5 ' + moveTab);
+sameKeys(fn + 'd:m t:12 u:spc t:12 u:m t:10 ' + tap('m'), moveTab + ' t:10 ' + tap('m'));
+for (const prefix of [fn + 'd:caps t:8 ', 'd:caps t:8 ' + fn]) {
+  for (const [physical, out] of Object.entries({ t: 'tab', u: 'pgup', o: 'pgdn', ins: 'ins', y: 'ins' })) {
+    sameKeys(prefix + tap(physical) + ' u:caps u:spc', 'd:lctl t:5 ' + tap(out) + ' u:lctl');
+  }
+  sameKeys(prefix + tap('m') + ' ' + tap('n') + ' ' + tap('m') + ' u:caps u:spc',
+    'd:lctl t:5 ' + tap('tab') + ' d:lsft t:5 d:tab t:24 u:lsft t:5 u:tab t:5 ' + tap('tab') + ' u:lctl');
+}
+for (const key of ['n', 'm', '=', '-']) {
+  native(tap(key));
+  sameKeys('d:rsft t:185 ' + tap(key) + ' u:rsft', 'd:rsft t:185 ' + tap(key) + ' u:rsft');
+}
+for (const key of ['pgup', 'pgdn']) {
+  sameKeys('d:rctl t:185 ' + tap(key) + ' u:rctl', 'd:lctl t:185 ' + tap(key) + ' u:lctl');
+}
+// Left-side Ctrl+Shift targets in the K5 shortcut review, and the two-hand alternatives.
+const leftTargets = ['1', '5', '`', ...'qwertasdfgzxcvb', 'f2', 'f3', 'f5', 'spc', 'tab'];
+for (const key of leftTargets) {
+  const twoHolds = (x, y) => 'd:' + x + ' t:12 d:' + y + ' t:185 ' + tap(key) + ' u:' + y + ' t:5 u:' + x;
+  sameKeys(twoHolds('caps', 'lsft'), twoHolds('lctl', 'lsft'));
+  sameKeys(twoHolds('rctl', 'ralt'), twoHolds('lctl', 'lsft'));
+  sameKeys(twoHolds('ralt', 'rctl'), twoHolds('lsft', 'lctl'));
+}
+for (const key of ['2', '3', '5']) {
+  sameKeys('d:caps t:12 d:lsft t:152 ' + fn + tap(key) + ' u:spc u:lsft u:caps',
+    'd:lctl t:12 d:lsft t:152 ' + tap('f' + key) + ' u:lsft u:lctl');
+}
+sameKeys('d:caps t:12 d:rsft t:50 ' + tap('t') + ' u:rsft u:caps',
+  'd:lctl t:12 d:rsft t:50 ' + tap('t') + ' u:rsft u:lctl');
+sameKeys('d:rctl t:185 d:ralt t:190 d:lalt t:12 ' + tap('t') + ' u:lalt u:ralt u:rctl',
+  'd:lctl t:185 d:lsft t:190 d:lalt t:12 ' + tap('t') + ' u:lalt u:lsft u:lctl');
+sameKeys(fn + tap('esc') + ' u:spc', 'd:lctl t:5 d:lsft t:5 d:esc t:24 u:lctl t:5 u:lsft t:5 u:esc');
+for (const [key, dir] of [[',', 'left'], ['.', 'rght']]) {
+  sameKeys(fn + 'd:rsft t:180 ' + tap(key) + ' u:rsft u:spc',
+    'd:rsft t:180 d:lctl t:5 d:' + dir + ' t:24 u:lctl t:5 u:' + dir + ' u:rsft');
+}
+for (const key of ['rctl', 'ralt']) {
+  sameKeys('d:' + key + ' t:12 ' + tap('ins') + ' u:' + key, 'd:' + key + ' t:12 ' + tap('ins') + ' u:' + key);
+}
 sameKeys('d:lctl t:20 ' + tap("'") + ' u:lctl', 'd:lctl t:20 ' + tap("'") + ' u:lctl');
 native("d:' t:500 " + tap('k') + " u:'");
 
@@ -211,7 +297,7 @@ assert.equal(via.vendorProductId, 0x34340250);
 assert.equal(via.layers.length, 4);
 assert.equal(via.macros.length, 16);
 assert.equal(via.macros[0], '{KC_HOME}{+KC_LSFT}{KC_END}{-KC_LSFT}');
-const [base, spaceFn, raw, reserved] = via.layers;
+const [base, spaceFn, raw, ctrl] = via.layers;
 for (const layer of via.layers) {
   assert.equal(layer.length, 6 * 21);
   assert.deepEqual(layer.map(k => k === 'KC_NO'), raw.map(k => k === 'KC_NO'));
@@ -223,7 +309,7 @@ const cell = (layer, physical) => {
   return layer[index];
 };
 for (const [key, code] of Object.entries({
-  KC_LCTL: 'KC_LCTL', KC_TAB: 'KC_TAB', KC_SPC: 'LT(1,KC_SPC)', KC_CAPS: 'KC_LCTL',
+  KC_LCTL: 'LM(3,MOD_LCTL)', KC_TAB: 'KC_TAB', KC_SPC: 'LT(1,KC_SPC)', KC_CAPS: 'LM(3,MOD_LCTL)',
   KC_INS: 'MACRO(0)', KC_NLCK: 'KC_EQL', KC_LSFT: 'KC_LSPO', KC_RSFT: 'KC_RSPC',
   KC_RALT: 'MT(MOD_LSFT,KC_RALT)', KC_RCTL: 'MT(MOD_LCTL,KC_RCTL)',
 })) {
@@ -233,6 +319,12 @@ assert.equal(cell(spaceFn, 'KC_TAB'), 'KC_APP');
 assert.equal(cell(spaceFn, 'KC_QUOT'), 'KC_TRNS');
 assert.equal(cell(spaceFn, 'KC_DEL'), 'C(A(KC_DEL))');
 assert.equal(cell(spaceFn, 'KC_CAPS'), 'KC_TRNS');
+assert.equal(cell(spaceFn, 'KC_N'), 'C(S(KC_TAB))');
+assert.equal(cell(spaceFn, 'KC_M'), 'C(KC_TAB)');
+assert.equal(cell(spaceFn, 'KC_T'), 'KC_TAB');
+assert.equal(cell(spaceFn, 'KC_Y'), 'KC_INS');
+assert.equal(cell(spaceFn, 'KC_G'), 'MACRO(0)');
+assert.equal(cell(spaceFn, 'KC_INS'), 'KC_TRNS');
 for (const key of ['KC_UP', 'KC_LEFT', 'KC_DOWN', 'KC_RGHT', 'KC_END', 'KC_PGDN']) {
   assert.equal(cell(spaceFn, key), 'KC_TRNS');
   assert.equal(cell(base, key), key);
@@ -246,10 +338,73 @@ for (const [index, layer] of via.layers.entries()) {
   const mouseCells = layer.flatMap((key, position) => key.startsWith('KC_MS_') ? [[raw[position], key]] : []);
   assert.deepEqual(Object.fromEntries(mouseCells), index === 1 ? viaMouseKeys : {}, 'VIA layer ' + index);
 }
-assert.ok(reserved.every(key => key === 'KC_TRNS' || key === 'KC_NO'));
+assert.deepEqual(ctrl, raw.map(k => k === 'KC_NO' || k === 'KC_INS' ? k : 'KC_TRNS'));
 for (const [key, out] of Object.entries({
   B: 'PAUS', SLSH: 'BSLS', BSLS: 'GRV', P: 'PSCR', LCTL: 'CAPS', RCTL: 'SLCK', PSCR: 'VOLD', SLCK: 'VOLU', PAUS: 'MUTE',
 })) {
   assert.equal(cell(spaceFn,'KC_' + key), 'KC_' + out);
 }
-console.log('OK: Ctrl timing, Base volume chords, numpad-only mouse and drag, shortcuts, TKL/60% coverage, K5 VIA layout and diagrams');
+
+// The standalone-only export shares SpaceFn #3 across both switch positions.
+// With #2 active, a transparent Insert resolves to #1 under Ctrl and otherwise falls back to #0.
+const win = JSON.parse(winFile);
+const winBase = base.map(k => k === 'LM(3,MOD_LCTL)' ? 'LM(1,MOD_LCTL)' : k);
+winBase[raw.indexOf('KC_SPC')] = 'LT(3,KC_SPC)';
+const fallback = winBase.slice();
+winBase[raw.indexOf('KC_INS')] = 'KC_TRNS';
+assert.deepEqual(win, { ...via, layers: [fallback, ctrl, winBase, spaceFn] });
+for (const [profile, main, fnLayer, overlay] of [[via, 0, 1, 3], [win, 2, 3, 1], [win, 0, 3, 1]]) {
+  const resolve = (active, pos) => {
+    for (let i = 3; i >= 0; i--) {
+      if (active.includes(i) && profile.layers[i][pos] !== 'KC_TRNS') return profile.layers[i][pos];
+    }
+    return profile.layers[0][pos];
+  };
+  for (const active of [[main], [main, fnLayer]]) {
+    assert.equal(resolve(active, raw.indexOf('KC_CAPS')), 'LM(' + overlay + ',MOD_LCTL)');
+    assert.equal(resolve(active, raw.indexOf('KC_LCTL')), active.length === 1 ? 'LM(' + overlay + ',MOD_LCTL)' : 'KC_CAPS');
+    assert.equal(resolve(active, raw.indexOf('KC_T')), active.length === 1 ? 'KC_T' : 'KC_TAB');
+    assert.equal(resolve(active, raw.indexOf('KC_INS')), 'MACRO(0)');
+    raw.forEach((key, pos) => {
+      const expected = key === 'KC_INS' ? 'KC_INS' : resolve(active, pos);
+      assert.equal(resolve([...active, overlay], pos), expected, 'Ctrl overlay: ' + key);
+    });
+  }
+}
+console.log('OK: modifier-aware Insert, N/M tab switching, Ctrl timing, volume chords, mouse/drag, TKL/60%, both VIA profiles and diagrams');
+
+// Optional full event comparison, including timings. Requires a checkout with the original revision.
+if (process.argv.includes('--compare')) {
+  const { execFileSync } = await import('node:child_process');
+  const before = execFileSync('git', ['show', '7217e9d9920d692f9cb11402dca9fdf6bad756b0:src/kanata.kbd'],
+    { cwd: new URL('../', import.meta.url), encoding: 'utf8' });
+  assert.equal(createHash('sha256').update(before).digest('hex'), 'a83c7e7517090d500ced604eeb88663539f8bfe283f8eaa612c80b1db035d8eb');
+  const down = (k, ms) => 'd:' + k + ' t:' + ms + ' ';
+  const up = k => ' u:' + k + ' t:5 ';
+  let total = 0, changes = 0;
+  function compare(input, allowed) {
+    total++;
+    if (trace(before, input) === trace(config, input)) return;
+    assert.ok(allowed, 'Unexpected change: ' + input);
+    changes++;
+  }
+  for (const k of keys) {
+    for (const press of [tap(k), down(k, 210) + up(k)]) {
+      compare(press, false);
+      if (k !== 'spc') compare(fn + press + up('spc'), k === 'n' || k === 'm');
+    }
+    for (const m of ['lctl', 'caps', 'lsft', 'rsft', 'lalt', 'lmet', 'rmet', 'rctl', 'ralt']) {
+      if (m === k) continue;
+      compare(down(m, 185) + tap(k) + up(m), k === 'ins');
+      if (k === 'spc') continue;
+      for (const prefix of [down(m, 185) + fn, fn + down(m, 185)]) {
+        compare(prefix + tap(k) + up(m) + up('spc'), ['ins', 'n', 'm'].includes(k));
+      }
+    }
+  }
+  const typing = [...'abcdefghijklmnopqrstuvwxyz', ',', '.', '/', ';', "'", 'spc', 'tab', '-', '='];
+  for (const a of typing) for (const b of typing) {
+    if (a !== b) compare(down(a, 44) + down(b, 28) + up(a) + up(b), false);
+  }
+  console.log('Compared against 7217e9d:', total, 'sequences,', total - changes, 'identical,', changes, 'targeted changes');
+}

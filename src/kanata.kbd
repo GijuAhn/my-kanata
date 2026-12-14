@@ -20,7 +20,7 @@
 (deflayer base
     esc         f1    f2    f3    f4       f5    f6    f7    f8       f9    f10   f11   f12     prtsc slck  pause    @sall @copy @pste bspc
 
-    `     1     2     3     4     5     6     7     8     9     0     -     =        bspc       @line home  pgup     =     kp/   kp*   kp-
+    `     1     2     3     4     5     6     7     8     9     0     -     =        bspc       @sins home  pgup     =     kp/   kp*   kp-
       tab    q     w     e     r     t     y     u     i     o     p     [     ]       \        del   end   pgdn     kp7   kp8   kp9   kp+
       lctl     a     s     d     f     g     h     j     k     l     ;     '        ret                              kp4   kp5   kp6
         @lpar     z     x     c     v     b     n     m     ,     .     /          @rpar              up             kp1   kp2   kp3   kprt
@@ -33,7 +33,7 @@
     _     f1    f2    f3    f4    f5    f6    f7    f8    f9    f10   f11   f12      _          _     _     _        nlck  _     _     _
       menu   [     ]     esc   ret   tab   ins   pgup  up    pgdn  prtsc @pvap @nxap   `        @sasq _     _        @whup @mvup @whdn mrgt
       _        lalt  spc   del   bspc  @line home  left  down  rght  end   _        _                                @mvlt @mvdn @mvrt
-        _         @undo @xcut @copy @pste break =     -     @clft @crgt \          _                  _              mbck  mmid  mfwd  _
+        _         @undo @xcut @copy @pste break @ntab @mtab @clft @crgt \          _                  _              mbck  mmid  mfwd  _
      caps   _       _                     _                      _      _       _      slck     _     _     _           mlft     _
 )
 
@@ -63,6 +63,9 @@
      pvap           A-S-esc                       ;; Previous app
      sasq           C-A-del                       ;; SAS key chord. Windows handles secure attention separately.
      line           (macro home S-end)            ;; M0 selects the current line.
+     sins           (fork @line ins (lctl rctl lsft rsft lalt ralt lmet rmet)) ;; Physical Insert only
+     ntab           C-S-tab                       ;; N: Negative Move Tab
+     mtab           C-tab                         ;; M: Move Tab
 )
 
 (defalias
