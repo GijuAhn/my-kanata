@@ -297,20 +297,23 @@ assert.equal(via.vendorProductId, 0x34340250);
 assert.equal(via.layers.length, 4);
 assert.equal(via.macros.length, 16);
 assert.equal(via.macros[0], '{KC_HOME}{+KC_LSFT}{KC_END}{-KC_LSFT}');
-const [base, spaceFn, raw, ctrl] = via.layers;
+const [base, spaceFn, raw, unused] = via.layers;
 for (const layer of via.layers) {
   assert.equal(layer.length, 6 * 21);
   assert.deepEqual(layer.map(k => k === 'KC_NO'), raw.map(k => k === 'KC_NO'));
 }
 assert.equal(new Set(raw.filter(k => k !== 'KC_NO')).size, 108);
+// Anchor the physical positions in the 6 x 21 matrix before using the raw layer as an index.
+assert.deepEqual([raw[3 * 21], raw[5 * 21], raw[21 + 14]], ['KC_CAPS', 'KC_LCTL', 'KC_INS']);
+assert.deepEqual(unused, raw.map(k => k === 'KC_NO' ? 'KC_NO' : 'KC_TRNS'));
 const cell = (layer, physical) => {
   const index = raw.indexOf(physical);
   assert.notEqual(index, -1, physical);
   return layer[index];
 };
 for (const [key, code] of Object.entries({
-  KC_LCTL: 'LM(3,MOD_LCTL)', KC_TAB: 'KC_TAB', KC_SPC: 'LT(1,KC_SPC)', KC_CAPS: 'LM(3,MOD_LCTL)',
-  KC_INS: 'MACRO(0)', KC_NLCK: 'KC_EQL', KC_LSFT: 'KC_LSPO', KC_RSFT: 'KC_RSPC',
+  KC_TAB: 'KC_TAB', KC_NLCK: 'KC_EQL', KC_LSFT: 'KC_LSPO', KC_RSFT: 'KC_RSPC',
+  KC_F14: 'C(KC_INS)', KC_F15: 'S(KC_INS)',
   KC_RALT: 'MT(MOD_LSFT,KC_RALT)', KC_RCTL: 'MT(MOD_LCTL,KC_RCTL)',
 })) {
   assert.equal(cell(base, key), code);
@@ -321,10 +324,11 @@ assert.equal(cell(spaceFn, 'KC_DEL'), 'C(A(KC_DEL))');
 assert.equal(cell(spaceFn, 'KC_CAPS'), 'KC_TRNS');
 assert.equal(cell(spaceFn, 'KC_N'), 'C(S(KC_TAB))');
 assert.equal(cell(spaceFn, 'KC_M'), 'C(KC_TAB)');
-assert.equal(cell(spaceFn, 'KC_T'), 'KC_TAB');
 assert.equal(cell(spaceFn, 'KC_Y'), 'KC_INS');
 assert.equal(cell(spaceFn, 'KC_G'), 'MACRO(0)');
 assert.equal(cell(spaceFn, 'KC_INS'), 'KC_TRNS');
+assert.equal(cell(spaceFn, 'KC_C'), 'C(KC_INS)');
+assert.equal(cell(spaceFn, 'KC_V'), 'S(KC_INS)');
 for (const key of ['KC_UP', 'KC_LEFT', 'KC_DOWN', 'KC_RGHT', 'KC_END', 'KC_PGDN']) {
   assert.equal(cell(spaceFn, key), 'KC_TRNS');
   assert.equal(cell(base, key), key);
@@ -338,40 +342,40 @@ for (const [index, layer] of via.layers.entries()) {
   const mouseCells = layer.flatMap((key, position) => key.startsWith('KC_MS_') ? [[raw[position], key]] : []);
   assert.deepEqual(Object.fromEntries(mouseCells), index === 1 ? viaMouseKeys : {}, 'VIA layer ' + index);
 }
-assert.deepEqual(ctrl, raw.map(k => k === 'KC_NO' || k === 'KC_INS' ? k : 'KC_TRNS'));
 for (const [key, out] of Object.entries({
-  B: 'PAUS', SLSH: 'BSLS', BSLS: 'GRV', P: 'PSCR', LCTL: 'CAPS', RCTL: 'SLCK', PSCR: 'VOLD', SLCK: 'VOLU', PAUS: 'MUTE',
+  B: 'PAUS', SLSH: 'BSLS', BSLS: 'GRV', P: 'PSCR', RCTL: 'SLCK', PSCR: 'VOLD', SLCK: 'VOLU', PAUS: 'MUTE',
 })) {
   assert.equal(cell(spaceFn,'KC_' + key), 'KC_' + out);
 }
 
-// The standalone-only export shares SpaceFn #3 across both switch positions.
-// With #2 active, a transparent Insert resolves to #1 under Ctrl and otherwise falls back to #0.
+// Both standalone switch positions bind Insert directly to M0 and share SpaceFn #3.
 const win = JSON.parse(winFile);
-const winBase = base.map(k => k === 'LM(3,MOD_LCTL)' ? 'LM(1,MOD_LCTL)' : k);
+const winBase = base.slice();
 winBase[raw.indexOf('KC_SPC')] = 'LT(3,KC_SPC)';
-const fallback = winBase.slice();
-winBase[raw.indexOf('KC_INS')] = 'KC_TRNS';
-assert.deepEqual(win, { ...via, layers: [fallback, ctrl, winBase, spaceFn] });
-for (const [profile, main, fnLayer, overlay] of [[via, 0, 1, 3], [win, 2, 3, 1], [win, 0, 3, 1]]) {
-  const resolve = (active, pos) => {
-    for (let i = 3; i >= 0; i--) {
-      if (active.includes(i) && profile.layers[i][pos] !== 'KC_TRNS') return profile.layers[i][pos];
-    }
-    return profile.layers[0][pos];
+assert.deepEqual(win, { ...via, layers: [winBase, unused, winBase, spaceFn] });
+for (const [profile, main, fnLayer] of [[via, 0, 1], [win, 0, 3], [win, 2, 3]]) {
+  const baseKey = key => cell(profile.layers[main], key);
+  const fnKey = key => {
+    const action = cell(profile.layers[fnLayer], key);
+    return action === 'KC_TRNS' ? baseKey(key) : action;
   };
-  for (const active of [[main], [main, fnLayer]]) {
-    assert.equal(resolve(active, raw.indexOf('KC_CAPS')), 'LM(' + overlay + ',MOD_LCTL)');
-    assert.equal(resolve(active, raw.indexOf('KC_LCTL')), active.length === 1 ? 'LM(' + overlay + ',MOD_LCTL)' : 'KC_CAPS');
-    assert.equal(resolve(active, raw.indexOf('KC_T')), active.length === 1 ? 'KC_T' : 'KC_TAB');
-    assert.equal(resolve(active, raw.indexOf('KC_INS')), 'MACRO(0)');
-    raw.forEach((key, pos) => {
-      const expected = key === 'KC_INS' ? 'KC_INS' : resolve(active, pos);
-      assert.equal(resolve([...active, overlay], pos), expected, 'Ctrl overlay: ' + key);
-    });
+  assert.equal(baseKey('KC_SPC'), 'LT(' + fnLayer + ',KC_SPC)');
+  assert.equal(baseKey('KC_LCTL'), 'KC_LCTL');
+  for (const letter of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ') {
+    assert.equal(baseKey('KC_' + letter), 'KC_' + letter);
+  }
+  assert.equal(fnKey('KC_LCTL'), 'KC_CAPS');
+  assert.equal(fnKey('KC_T'), 'KC_TAB');
+  for (const action of [baseKey, fnKey]) {
+    assert.equal(action('KC_CAPS'), 'KC_LCTL');
+    assert.equal(action('KC_INS'), 'MACRO(0)');
   }
 }
-console.log('OK: modifier-aware Insert, N/M tab switching, Ctrl timing, volume chords, mouse/drag, TKL/60%, both VIA profiles and diagrams');
+// The only layer keys in either export are the standalone Space holds.
+for (const [profile, expected] of [[via, ['LT(1,KC_SPC)']], [win, ['LT(3,KC_SPC)', 'LT(3,KC_SPC)']]]) {
+  assert.deepEqual(profile.layers.flat().filter(k => /^(LT|LM|MO|TG|TO|TT|DF|OSL)\(/.test(k)), expected);
+}
+console.log('OK: Kanata Insert fork, VIA plain Ctrl and line macro, N/M tab switching, Ctrl timing, volume chords, mouse/drag, TKL/60% and diagrams');
 
 // Optional full event comparison, including timings. Requires a checkout with the original revision.
 if (process.argv.includes('--compare')) {

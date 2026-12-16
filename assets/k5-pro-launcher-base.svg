@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="470" viewBox="0 0 1480 470" role="img" aria-labelledby="title desc">
+  <title id="title">K5 Pro ANSI RGB · Keychron Launcher · Win Base #2</title>
+  <desc id="desc">Tap Space for a space. Hold Space or Fn for layer 3. Insert always runs M0. Release modifiers before selecting a line.</desc>
+  <style>
+    text { font-family: "Segoe UI", "Malgun Gothic", "DejaVu Sans", "Noto Sans KR", sans-serif; }
+    .keys rect { fill: #F8FAFC; stroke: #9AAABB; }
+    .keys text { fill: #293B4B; text-anchor: middle; dominant-baseline: central; }
+    .remapped rect { fill: #E5D9FB; stroke: #9074B7; } .remapped text { fill: #4A316B; }
+  </style>
+  <rect width="1480" height="470" rx="10" fill="#f1f4f7"/>
+  <g id="heading" fill="#1A344C">
+    <text x="12" y="30" font-size="22" font-weight="700">Superwork   /   Base</text>
+    <text x="270" y="29" font-size="16" font-weight="600" fill="#46627A">Keychron Launcher   ·   K5 Pro ANSI RGB</text>
+    <text x="1335" y="28" font-size="14" text-anchor="end" font-weight="600" letter-spacing="1.2">WINDOWS / LINUX</text>
+    <rect x="1350" y="9" width="118" height="28" rx="7" fill="#1A4456"/>
+    <text x="1409" y="29" font-size="16" font-weight="700" text-anchor="middle" fill="#FFFFFF">Layer 2</text>
+    <path d="M12 45.5H1468" fill="none" stroke="#c4cfd9"/>
+  </g>
+  <g id="positions" font-weight="600" font-size="14" text-anchor="middle" fill="#4A6275">
+    <text x="42.25" y="64">Esc</text>
+    <text x="170.25" y="64">F1</text>
+    <text x="234.25" y="64">F2</text>
+    <text x="298.25" y="64">F3</text>
+    <text x="362.25" y="64">F4</text>
+    <text x="458.25" y="64">F5</text>
+    <text x="522.25" y="64">F6</text>
+    <text x="586.25" y="64">F7</text>
+    <text x="650.25" y="64">F8</text>
+    <text x="746.25" y="64">F9</text>
+    <text x="810.25" y="64">F10</text>
+    <text x="874.25" y="64">F11</text>
+    <text x="938.25" y="64">F12</text>
+    <text x="1027.85" y="64">PrtSc</text>
+    <text x="1091.85" y="64">ScrLk</text>
+    <text x="1155.85" y="64">Pause</text>
+    <text x="1245.45" y="64">○</text>
+    <text x="1309.45" y="64">△</text>
+    <text x="1373.45" y="64">□</text>
+    <text x="1437.45" y="64">×</text>
+  </g>
+  <g id="keyboard" transform="translate(0 64)">
+  <g id="row-1" class="keys" font-size="17.5" font-weight="600">
+    <g id="key-esc" data-row="0" data-col="0" data-code="41" transform="translate(12 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Esc</text></g>
+    <g id="key-f1" data-row="0" data-col="1" data-code="58" transform="translate(140 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F1</text></g>
+    <g id="key-f2" data-row="0" data-col="2" data-code="59" transform="translate(204 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F2</text></g>
+    <g id="key-f3" data-row="0" data-col="3" data-code="60" transform="translate(268 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F3</text></g>
+    <g id="key-f4" data-row="0" data-col="4" data-code="61" transform="translate(332 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F4</text></g>
+    <g id="key-f5" data-row="0" data-col="5" data-code="62" transform="translate(428 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F5</text></g>
+    <g id="key-f6" data-row="0" data-col="6" data-code="63" transform="translate(492 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F6</text></g>
+    <g id="key-f7" data-row="0" data-col="7" data-code="64" transform="translate(556 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F7</text></g>
+    <g id="key-f8" data-row="0" data-col="8" data-code="65" transform="translate(620 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F8</text></g>
+    <g id="key-f9" data-row="0" data-col="9" data-code="66" transform="translate(716 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F9</text></g>
+    <g id="key-f10" data-row="0" data-col="10" data-code="67" transform="translate(780 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F10</text></g>
+    <g id="key-f11" data-row="0" data-col="11" data-code="68" transform="translate(844 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F11</text></g>
+    <g id="key-f12" data-row="0" data-col="12" data-code="69" transform="translate(908 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F12</text></g>
+    <g id="key-prtsc" data-row="0" data-col="14" data-code="70" transform="translate(997.6 8)"><title>Print Screen / SysRq (prtsc)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">PrtSc</text></g>
+    <g id="key-slck" data-row="0" data-col="15" data-code="71" transform="translate(1061.6 8)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">ScrLk</text></g>
+    <g id="key-pause" data-row="0" data-col="16" data-code="72" transform="translate(1125.6 8)"><title>Pause / Break (pause)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Pause</text></g>
+    <g id="key-extra-circle" class="remapped" data-row="0" data-col="17" data-code="260" transform="translate(1215.2 8)">
+      <title>F13 · Select All (Ctrl+A)</title>
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Select</tspan><tspan x="30.25" y="35.75">All</tspan></text>
+    </g>
+    <g id="key-extra-triangle" class="remapped" data-row="0" data-col="18" data-code="329" transform="translate(1279.2 8)"><title>F14 · Copy (Ctrl+Insert)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Copy</text></g>
+    <g id="key-extra-square" class="remapped" data-row="0" data-col="19" data-code="585" transform="translate(1343.2 8)"><title>F15 · Paste (Shift+Insert)</title><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Paste</text></g>
+    <g id="key-extra-cross" class="remapped" data-row="0" data-col="20" data-code="42" transform="translate(1407.2 8)">
+      <title>F16 · Backspace</title>
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Back</tspan><tspan x="30.25" y="35.75">space</tspan></text>
+    </g>
+  </g>
+  <g id="row-2" class="keys" font-size="17.5" font-weight="600">
+    <g id="key--60" data-row="1" data-col="0" data-code="53" transform="translate(12 72)"><title>Backtick (`). Add Shift for tilde.</title><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">~</tspan><tspan x="30.25" y="35.75">`</tspan></text></g>
+    <g id="key-1" data-row="1" data-col="1" data-code="30" transform="translate(76 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">!</tspan><tspan x="30.25" y="35.75">1</tspan></text></g>
+    <g id="key-2" data-row="1" data-col="2" data-code="31" transform="translate(140 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">@</tspan><tspan x="30.25" y="35.75">2</tspan></text></g>
+    <g id="key-3" data-row="1" data-col="3" data-code="32" transform="translate(204 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">#</tspan><tspan x="30.25" y="35.75">3</tspan></text></g>
+    <g id="key-4" data-row="1" data-col="4" data-code="33" transform="translate(268 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">$</tspan><tspan x="30.25" y="35.75">4</tspan></text></g>
+    <g id="key-5" data-row="1" data-col="5" data-code="34" transform="translate(332 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">%</tspan><tspan x="30.25" y="35.75">5</tspan></text></g>
+    <g id="key-6" data-row="1" data-col="6" data-code="35" transform="translate(396 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">^</tspan><tspan x="30.25" y="35.75">6</tspan></text></g>
+    <g id="key-7" data-row="1" data-col="7" data-code="36" transform="translate(460 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">&amp;</tspan><tspan x="30.25" y="35.75">7</tspan></text></g>
+    <g id="key-8" data-row="1" data-col="8" data-code="37" transform="translate(524 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">*</tspan><tspan x="30.25" y="35.75">8</tspan></text></g>
+    <g id="key-9" data-row="1" data-col="9" data-code="38" transform="translate(588 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">(</tspan><tspan x="30.25" y="35.75">9</tspan></text></g>
+    <g id="key-0" data-row="1" data-col="10" data-code="39" transform="translate(652 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">)</tspan><tspan x="30.25" y="35.75">0</tspan></text></g>
+    <g id="key--2d" data-row="1" data-col="11" data-code="45" transform="translate(716 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">_</tspan><tspan x="30.25" y="35.75">-</tspan></text></g>
+    <g id="key--3d" data-row="1" data-col="12" data-code="46" transform="translate(780 72)"><rect width="60.5" height="51.5" rx="5"/><text><tspan x="30.25" y="15.75">+</tspan><tspan x="30.25" y="35.75">=</tspan></text></g>
+    <g id="key-bspc" data-row="1" data-col="13" data-code="42" transform="translate(844 72)"><rect width="124.5" height="51.5" rx="5"/><text x="62.25" y="25.75">Backspace</text></g>
+    <g id="key-ins" class="remapped" data-row="1" data-col="14" data-code="30464" transform="translate(997.6 72)">
+      <title>M0 · Select line (Home, then Shift+End). Release modifiers first.</title>
+      <rect width="60.5" height="51.5" rx="5"/>
+      <text><tspan x="30.25" y="15.75">Select</tspan><tspan x="30.25" y="35.75">Line</tspan></text>
+    </g>
+    <g id="key-home" data-row="1" data-col="15" data-code="74" transform="translate(1061.6 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Home</text></g>
+    <g id="key-pgup" data-row="1" data-col="16" data-code="75" transform="translate(1125.6 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">PgUp</text></g>
+    <g id="key-nlck" class="remapped" data-row="1" data-col="17" data-code="46" transform="translate(1215.2 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">=</text></g>
+    <g id="key-kp-2f" data-row="1" data-col="18" data-code="84" transform="translate(1279.2 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">÷</text></g>
+    <g id="key-kp-2a" data-row="1" data-col="19" data-code="85" transform="translate(1343.2 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">×</text></g>
+    <g id="key-kp-2d" data-row="1" data-col="20" data-code="86" transform="translate(1407.2 72)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">−</text></g>
+  </g>
+  <g id="row-3" class="keys" font-size="17.5" font-weight="600">
+    <g id="key-tab" data-row="2" data-col="0" data-code="43" transform="translate(12 127)"><rect width="92.5" height="51.5" rx="5"/><text x="46.25" y="25.75">Tab</text></g>
+    <g id="key-q" data-row="2" data-col="1" data-code="20" transform="translate(108 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Q</text></g>
+    <g id="key-w" data-row="2" data-col="2" data-code="26" transform="translate(172 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">W</text></g>
+    <g id="key-e" data-row="2" data-col="3" data-code="8" transform="translate(236 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">E</text></g>
+    <g id="key-r" data-row="2" data-col="4" data-code="21" transform="translate(300 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">R</text></g>
+    <g id="key-t" data-row="2" data-col="5" data-code="23" transform="translate(364 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">T</text></g>
+    <g id="key-y" data-row="2" data-col="6" data-code="28" transform="translate(428 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Y</text></g>
+    <g id="key-u" data-row="2" data-col="7" data-code="24" transform="translate(492 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">U</text></g>
+    <g id="key-i" data-row="2" data-col="8" data-code="12" transform="translate(556 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">I</text></g>
+    <g id="key-o" data-row="2" data-col="9" data-code="18" transform="translate(620 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">O</text></g>
+    <g id="key-p" data-row="2" data-col="10" data-code="19" transform="translate(684 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">P</text></g>
+    <g id="key--5b" data-row="2" data-col="11" data-code="47" transform="translate(748 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">[</text></g>
+    <g id="key--5d" data-row="2" data-col="12" data-code="48" transform="translate(812 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">]</text></g>
+    <g id="key--5c" data-row="2" data-col="13" data-code="49" transform="translate(876 127)"><rect width="92.5" height="51.5" rx="5"/><text x="46.25" y="25.75">\</text></g>
+    <g id="key-del" data-row="2" data-col="14" data-code="76" transform="translate(997.6 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Delete</text></g>
+    <g id="key-end" data-row="2" data-col="15" data-code="77" transform="translate(1061.6 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">End</text></g>
+    <g id="key-pgdn" data-row="2" data-col="16" data-code="78" transform="translate(1125.6 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">PgDn</text></g>
+    <g id="key-kp7" data-row="2" data-col="17" data-code="95" transform="translate(1215.2 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">7</text></g>
+    <g id="key-kp8" data-row="2" data-col="18" data-code="96" transform="translate(1279.2 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">8</text></g>
+    <g id="key-kp9" data-row="2" data-col="19" data-code="97" transform="translate(1343.2 127)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">9</text></g>
+    <g id="key-kp-2b" data-row="2" data-col="20" data-code="87" transform="translate(1407.2 127)"><rect width="60.5" height="106.5" rx="5"/><text x="30.25" y="53.25">+</text></g>
+  </g>
+  <g id="row-4" class="keys" font-size="17.5" font-weight="600">
+    <g id="key-caps" class="remapped" data-row="3" data-col="0" data-code="224" transform="translate(12 182)"><rect width="108.5" height="51.5" rx="5"/><text x="54.25" y="25.75">LCtrl</text></g>
+    <g id="key-a" data-row="3" data-col="1" data-code="4" transform="translate(124 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">A</text></g>
+    <g id="key-s" data-row="3" data-col="2" data-code="22" transform="translate(188 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">S</text></g>
+    <g id="key-d" data-row="3" data-col="3" data-code="7" transform="translate(252 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">D</text></g>
+    <g id="key-f" data-row="3" data-col="4" data-code="9" transform="translate(316 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">F</text></g>
+    <g id="key-g" data-row="3" data-col="5" data-code="10" transform="translate(380 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">G</text></g>
+    <g id="key-h" data-row="3" data-col="6" data-code="11" transform="translate(444 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">H</text></g>
+    <g id="key-j" data-row="3" data-col="7" data-code="13" transform="translate(508 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">J</text></g>
+    <g id="key-k" data-row="3" data-col="8" data-code="14" transform="translate(572 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">K</text></g>
+    <g id="key-l" data-row="3" data-col="9" data-code="15" transform="translate(636 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">L</text></g>
+    <g id="key--3b" data-row="3" data-col="10" data-code="51" transform="translate(700 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">;</text></g>
+    <g id="key--27" data-row="3" data-col="11" data-code="52" transform="translate(764 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">'</text></g>
+    <g id="key-ret" data-row="3" data-col="13" data-code="40" transform="translate(828 182)"><rect width="140.5" height="51.5" rx="5"/><text x="70.25" y="25.75">Enter</text></g>
+    <g id="key-kp4" data-row="3" data-col="17" data-code="92" transform="translate(1215.2 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">4</text></g>
+    <g id="key-kp5" data-row="3" data-col="18" data-code="93" transform="translate(1279.2 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">5</text></g>
+    <g id="key-kp6" data-row="3" data-col="19" data-code="94" transform="translate(1343.2 182)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">6</text></g>
+  </g>
+  <g id="row-5" class="keys" font-size="17.5" font-weight="600">
+    <g id="key-lsft" class="remapped" data-row="4" data-col="0" data-code="31770" transform="translate(12 237)">
+      <title>Tap for an opening parenthesis. Hold for Left Shift.</title>
+      <rect width="140.5" height="51.5" rx="5"/>
+      <text font-size="16"><tspan x="70.25" y="15.75">TAP: (</tspan><tspan x="70.25" y="35.75">HOLD: LShift</tspan></text>
+    </g>
+    <g id="key-z" data-row="4" data-col="2" data-code="29" transform="translate(156 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">Z</text></g>
+    <g id="key-x" data-row="4" data-col="3" data-code="27" transform="translate(220 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">X</text></g>
+    <g id="key-c" data-row="4" data-col="4" data-code="6" transform="translate(284 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">C</text></g>
+    <g id="key-v" data-row="4" data-col="5" data-code="25" transform="translate(348 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">V</text></g>
+    <g id="key-b" data-row="4" data-col="6" data-code="5" transform="translate(412 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">B</text></g>
+    <g id="key-n" data-row="4" data-col="7" data-code="17" transform="translate(476 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">N</text></g>
+    <g id="key-m" data-row="4" data-col="8" data-code="16" transform="translate(540 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">M</text></g>
+    <g id="key--2c" data-row="4" data-col="9" data-code="54" transform="translate(604 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">,</text></g>
+    <g id="key--2e" data-row="4" data-col="10" data-code="55" transform="translate(668 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">.</text></g>
+    <g id="key--2f" data-row="4" data-col="11" data-code="56" transform="translate(732 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">/</text></g>
+    <g id="key-rsft" class="remapped" data-row="4" data-col="13" data-code="31771" transform="translate(796 237)">
+      <title>Tap for a closing parenthesis. Hold for Right Shift.</title>
+      <rect width="172.5" height="51.5" rx="5"/>
+      <text font-size="16"><tspan x="86.25" y="15.75">TAP: )</tspan><tspan x="86.25" y="35.75">HOLD: RShift</tspan></text>
+    </g>
+    <g id="key-up" data-row="4" data-col="15" data-code="82" transform="translate(1061.6 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">↑</text></g>
+    <g id="key-kp1" data-row="4" data-col="17" data-code="89" transform="translate(1215.2 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">1</text></g>
+    <g id="key-kp2" data-row="4" data-col="18" data-code="90" transform="translate(1279.2 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">2</text></g>
+    <g id="key-kp3" data-row="4" data-col="19" data-code="91" transform="translate(1343.2 237)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">3</text></g>
+    <g id="key-kprt" data-row="4" data-col="20" data-code="88" transform="translate(1407.2 237)"><rect width="60.5" height="106.5" rx="5"/><text x="30.25" y="53.25">Enter</text></g>
+  </g>
+  <g id="row-6" class="keys" font-size="17.5" font-weight="600">
+    <g id="key-lctl" data-row="5" data-col="0" data-code="224" transform="translate(12 292)"><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75">LCtrl</text></g>
+    <g id="key-lmet" data-row="5" data-col="1" data-code="227" transform="translate(92 292)"><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75">LWin</text></g>
+    <g id="key-lalt" data-row="5" data-col="2" data-code="226" transform="translate(172 292)"><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75">LAlt</text></g>
+    <g id="key-spc" class="remapped" data-row="5" data-col="6" data-code="17196" transform="translate(252 292)">
+      <title>Tap for Space. Hold to activate the SpaceFn layer.</title>
+      <rect width="396.5" height="51.5" rx="5"/>
+      <text font-size="16"><tspan x="198.25" y="15.75">TAP: Space</tspan><tspan x="198.25" y="35.75">HOLD: SpaceFn Layer</tspan></text>
+    </g>
+    <g id="key-ralt" class="remapped" data-row="5" data-col="10" data-code="8934" transform="translate(652 292)">
+      <title>Tap for Right Alt (한/영 on Korean Type 1). Hold for Left Shift.</title>
+      <rect width="76.5" height="51.5" rx="5"/>
+      <text font-size="14.5"><tspan x="38.25" y="11.75">T: RAlt</tspan><tspan x="38.25" y="25.75">(한/영)</tspan><tspan x="38.25" y="39.75">H: LShift</tspan></text>
+    </g>
+    <g id="key-rmet" data-row="5" data-col="11" data-code="231" transform="translate(732 292)"><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75">RWin</text></g>
+    <g id="key-fn" class="remapped" data-row="5" data-col="12" data-code="21027" transform="translate(812 292)"><title>Fn · MO(3) · Hold for SpaceFn</title><rect width="76.5" height="51.5" rx="5"/><text x="38.25" y="25.75">Fn</text></g>
+    <g id="key-rctl" class="remapped" data-row="5" data-col="13" data-code="8676" transform="translate(892 292)">
+      <title>Tap for Right Ctrl (한자 on Korean Type 1). Hold for Left Ctrl.</title>
+      <rect width="76.5" height="51.5" rx="5"/>
+      <text font-size="14.5"><tspan x="38.25" y="11.75">T: RCtrl</tspan><tspan x="38.25" y="25.75">(한자)</tspan><tspan x="38.25" y="39.75">H: LCtrl</tspan></text>
+    </g>
+    <g id="key-left" data-row="5" data-col="14" data-code="80" transform="translate(997.6 292)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">←</text></g>
+    <g id="key-down" data-row="5" data-col="15" data-code="81" transform="translate(1061.6 292)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">↓</text></g>
+    <g id="key-rght" data-row="5" data-col="16" data-code="79" transform="translate(1125.6 292)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">→</text></g>
+    <g id="key-kp0" data-row="5" data-col="17" data-code="98" transform="translate(1215.2 292)"><rect width="124.5" height="51.5" rx="5"/><text x="62.25" y="25.75">0</text></g>
+    <g id="key-kp-2e" data-row="5" data-col="19" data-code="99" transform="translate(1343.2 292)"><rect width="60.5" height="51.5" rx="5"/><text x="30.25" y="25.75">.</text></g>
+  </g>
+  </g>
+  <g id="legend" role="group" aria-label="Key color legend">
+    <path d="M12 420.5H1468" fill="none" stroke="#c4cfd9"/>
+    <g class="remapped" transform="translate(12 436)"><rect width="18" height="18" rx="4"/><text x="26" y="14" font-size="15" font-weight="600">변경·추가된 키 / Remapped or added</text></g>
+    <text x="1468" y="450" text-anchor="end" font-size="15" font-weight="600" fill="#334155">Insert → M0  ·  Release modifiers first    |    SpaceFn + Y → Insert    |    SpaceFn + C / V → Copy / Paste</text>
+  </g>
+</svg>

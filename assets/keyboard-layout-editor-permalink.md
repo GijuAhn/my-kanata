@@ -1,8 +1,10 @@
 # Keyboard layout references
 
-The current Superwork diagrams show the Windows host mappings. In SpaceFn, physical Left Ctrl sends Caps Lock, Right Ctrl sends Scroll Lock, and the numeric keypad contains all 11 mouse actions. The key titles give the Kanata spellings for backtick, Pause, Print Screen and `@sasq`. [Runtime configuration](../src/kanata.kbd) · [Base layer](superwork-base.svg) · [SpaceFn layer](superwork-spacefn.svg) · [Key reference](../README.md#spacefn-layer)
+**Kanata** diagrams show the Windows host mappings. In SpaceFn, physical Left Ctrl sends Caps Lock, Right Ctrl sends Scroll Lock, and the numeric keypad contains all 11 mouse actions. The key titles give the Kanata spellings for backtick, Pause, Print Screen and `@sasq`. [Runtime configuration](../src/kanata.kbd) · [Base layer](superwork-base.svg) · [SpaceFn layer](superwork-spacefn.svg) · [Key reference](../README.md#spacefn-layer)
 
-On the K5, SpaceFn+N is **Negative Move Tab** (`Ctrl+Shift+Tab`) and SpaceFn+M is **Move Tab** (`Ctrl+Tab`). Bare Insert selects the line. Kanata preserves modified Insert shortcuts. The two standalone VIA layouts support the Left Ctrl and Caps Lock paths described in the [K5 profile guide](../README.md#run-on-the-keyboard-with-via).
+**Keychron Launcher** has separate Win diagrams. Hold physical Fn or Space for layer 3. Teal marks the 19 retained device and media actions. Fn+F3/F4 send My Computer and Calculator. Insert always runs M0. [Base 2](k5-pro-launcher-base.svg) · [SpaceFn 3](k5-pro-launcher-spacefn.svg) · [Keymap and M0 guide](../docs/k5-pro-launcher.md)
+
+On the K5, SpaceFn+N is **Negative Move Tab** (`Ctrl+Shift+Tab`) and SpaceFn+M is **Move Tab** (`Ctrl+Tab`). Bare Insert selects the line. The Kanata diagram's modified Insert shortcuts apply only to Kanata. Both standalone VIA layouts use plain Left Ctrl on the Base Caps Lock and Left Ctrl positions. Physical Insert always runs M0. Use SpaceFn+C/V for copy/paste and SpaceFn+Y for native Insert. [K5 profile guide](../README.md#run-on-the-keyboard-with-via)
 
 ## Earlier compact Base layout
 
