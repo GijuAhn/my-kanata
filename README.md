@@ -6,13 +6,21 @@ The Silakka54 split version runs on Vial with SpaceFn and A/S/D/F holds for mous
 
 ## Run on Windows
 
-Run this command from the repository root. The bundled WinIOv2 build is Kanata 1.12.0.
+The [Kanata 1.13.0 archive](releases/v1.13.0/README.md) includes the source, licenses and binaries for Windows, Linux and macOS. The Windows x64 WinIOv2 builds in [src/v1.13.0](src/v1.13.0/) share [kanata.kbd](src/kanata.kbd) with the previous release.
+
+Run the following from the repository root to validate the configuration. Remove `--check --no-wait` to start the remapper.
+
+```powershell
+.\src\v1.13.0\kanata_windows_tty_winIOv2_x64.exe --check --no-wait --cfg .\src\kanata.kbd
+```
+
+The original `src` paths still contain Kanata 1.12.0. On Windows systems where App Control blocks 1.13.0, use the following command if the 1.12.0 TTY build is allowed.
 
 ```powershell
 .\src\kanata_windows_tty_winIOv2_x64.exe --cfg .\src\kanata.kbd
 ```
 
-To check the configuration without starting the remapper, add `--check` to the command. In the keyboard profile used with Kanata, send the ordinary physical key codes, including `Space`, `Caps Lock`, `Insert` and `Num Lock`. Set the three keys above `Insert`, `Home`, and `Page Up` to `Print Screen`, `Scroll Lock`, and `Pause`. Set the Fn position between Right Win and Right Ctrl to `Menu` (Application) and the four keys above the number pad to `F13` through `F16` from left to right. [K5 Pro factory keymap](https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k5_pro/ansi/rgb/keymaps/via/keymap.c)
+In the keyboard profile used with Kanata, send the ordinary physical key codes, including `Space`, `Caps Lock`, `Insert` and `Num Lock`. Set the three keys above `Insert`, `Home`, and `Page Up` to `Print Screen`, `Scroll Lock`, and `Pause`. Set the Fn position between Right Win and Right Ctrl to `Menu` (Application) and the four keys above the number pad to `F13` through `F16` from left to right. [K5 Pro factory keymap](https://github.com/Keychron/qmk_firmware/blob/wireless_playground/keyboards/keychron/k5_pro/ansi/rgb/keymaps/via/keymap.c)
 
 The configuration and diagrams use the K5 Pro 108-key ANSI layout.
 
@@ -73,7 +81,7 @@ The Base and SpaceFn diagrams show **Kanata**. See the [Kanata and standalone VI
 | `Right Alt` | Right Alt (한/영 on Korean Type 1) | Left Shift |
 | `Right Ctrl` | Right Ctrl (한자 on Korean Type 1) | Left Ctrl |
 
-In Kanata, all five dual-role keys use `tap-repress-timeout` of **0 ms** and `hold-timeout` of **150 ms**. A quick re-press starts a fresh tap or hold decision. After tapping Space, press it again and hold for 150 ms to enter SpaceFn. For repeating spaces, hold `S` while SpaceFn is active. Either Shift also resolves as a hold when you press another key while holding it. [Kanata tap-hold](https://jtroo.github.io/config-1.12.0.html#tap-hold)
+In Kanata, all five dual-role keys use `tap-repress-timeout` of **0 ms** and `hold-timeout` of **150 ms**. A quick re-press starts a fresh tap or hold decision. After tapping Space, press it again and hold for 150 ms to enter SpaceFn. For repeating spaces, hold `S` while SpaceFn is active. Either Shift also resolves as a hold when you press another key while holding it. [Kanata tap-hold](https://jtroo.github.io/config-1.13.0.html#tap-hold)
 
 The Korean IME functions depend on the Windows keyboard layout. The two tap actions send the original right-side modifier keys.
 
@@ -81,7 +89,7 @@ The Korean IME functions depend on the Windows keyboard layout. The two tap acti
 | --- | --- |
 | `Caps Lock` | Left Ctrl |
 | Physical `Left Ctrl` | Immediate Left Ctrl, including Ctrl+K, Ctrl+O, Ctrl+click and Ctrl+wheel. |
-| `Insert` | **Alone, Select Line.** Press and release `Home`, then press `Shift+End`. In Kanata an active Ctrl, Shift, Alt or Win preserves the native Insert shortcut. The [fork](https://jtroo.github.io/config-1.12.0.html#fork) applies only to physical Insert. See the standalone limitation above. |
+| `Insert` | **Alone, Select Line.** Press and release `Home`, then press `Shift+End`. In Kanata an active Ctrl, Shift, Alt or Win preserves the native Insert shortcut. The [fork](https://jtroo.github.io/config-1.13.0.html#fork) applies only to physical Insert. See the standalone limitation above. |
 | `Num Lock` | `=` (hold Shift for `+`). Use `SpaceFn+Num Lock` to toggle Num Lock. |
 | `Menu` | Menu (the Windows Application key) |
 | `F13` | Select all (`Ctrl+A`) |
@@ -97,7 +105,7 @@ The Korean IME functions depend on the Windows keyboard layout. The two tap acti
 | M and period | Volume up |
 | Comma and period | Mute |
 
-On Base, press the two keys within 20 ms. Kanata skips chord detection for 100 ms after ordinary input. Both keys must be released to end the chord. [Kanata input chords](https://jtroo.github.io/config-1.12.0.html#input-chords-v2)
+On Base, press the two keys within 20 ms. Kanata skips chord detection for 100 ms after ordinary input. Both keys must be released to end the chord. [Kanata input chords](https://jtroo.github.io/config-1.13.0.html#input-chords-v2)
 
 ## SpaceFn layer
 
@@ -141,7 +149,7 @@ Release modifiers before using `SpaceFn+G`. The line macro inherits held modifie
 
 ### Numeric keypad
 
-Hold SpaceFn to use the 11 mouse actions on the full-size numeric keypad. TKL and 60% layouts have no keyboard mouse bindings. In Kanata, holding a direction accelerates the pointer and holding a wheel key repeats one notch every 50 ms. On the K5, one possible grip for a left-button drag is the right thumb on the left edge of keypad `0`, with the index finger on `4`, middle finger on `8`/`5`, and ring finger on `6`.
+Hold SpaceFn to use the 11 mouse actions on the full-size numeric keypad. TKL and 60% layouts have no keyboard mouse bindings. In Kanata, holding a direction accelerates the pointer and holding a wheel key repeats one notch every 50 ms. In Kanata 1.13.0, holding keypad `4`, pressing `6` and releasing `6` resumes movement to the left. The same rule applies to vertical movement and scrolling. On the K5, one possible grip for a left-button drag is the right thumb on the left edge of keypad `0`, with the index finger on `4`, middle finger on `8`/`5`, and ring finger on `6`.
 
 | Key | Action | Key | Action |
 | --- | --- | --- | --- |
@@ -162,11 +170,11 @@ Hold SpaceFn to use the 11 mouse actions on the full-size numeric keypad. TKL an
 | [K5 VIA dual mode](src/keychron-k5-pro-ansi-rgb.layout.json) / [Win standalone](src/keychron-k5-pro-ansi-rgb-win.layout.json) | Choose the switch behavior before importing |
 | [K5 Launcher keymap](src/keychron-launcher/k5-pro-superwork-keymap.json) + [M0](src/keychron-launcher/k5-pro-line-selection.json) | [Win Superwork, preserved Mac layers and media row](docs/k5-pro-launcher.md) |
 | [Silakka54 Vial layout](src/silakka54-superwork.vil) · [Diagram](assets/silakka54-superwork.svg) · [Checks](test/silakka54-layout.mjs) | Six active layers with SpaceFn tab switching and Sign symbols |
-| [Regression material](test/layout-regression.mjs) | Artifact assertions and prior input cases for the pinned Kanata simulator. |
-| [Layout evaluation and changes (Korean)](docs/layout-audit-v1.12.0.md) | Form-factor coverage, score, and SpaceFn mappings |
+| [Regression checks](test/layout-regression.mjs) | Key events, VIA profiles and diagrams checked with the pinned Kanata 1.13.0 simulator. |
+| [Layout evaluation and changes (Kanata 1.12.0, Korean)](docs/layout-audit-v1.12.0.md) | Form-factor coverage, score, and SpaceFn mappings |
 | [K5 shortcut review (Korean)](docs/k5-pro-shortcuts-2026-12-13.md) | One-handed reach, modifier behavior and verification |
 | [Superwork evaluation (Korean)](docs/superwork-layout-review-2026-12-11.md) | Editing tasks, typing examples and timing |
 | [Layout references](assets/keyboard-layout-editor-permalink.md) | Current diagrams and earlier layout-editor links |
 | [Core layout](assets/kanata_core.kbd) / [expanded layout](assets/kanata_expand.kbd) | Earlier compact layout and experimental layers |
 
-Configuration syntax and platform key names are documented upstream. [Kanata 1.12.0 guide](https://jtroo.github.io/config-1.12.0.html) · [Kanata key names](https://github.com/jtroo/kanata/blob/v1.12.0/parser/src/keys/mod.rs)
+Configuration syntax and platform key names are documented upstream. [Kanata 1.13.0 guide](https://jtroo.github.io/config-1.13.0.html) · [Kanata key names](https://github.com/jtroo/kanata/blob/v1.13.0/parser/src/keys/mod.rs)

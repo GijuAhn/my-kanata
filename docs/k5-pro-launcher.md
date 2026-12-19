@@ -8,7 +8,7 @@
 
 **두 파일을 한 쌍으로 사용한다.** 키맵만 적용한 상태에서 Insert나 Fn+G를 누르면 기기에 기존에 저장돼 있던 M0이 실행된다. **매크로 저장 시 M1–M15가 모두 비워진다.** 기존 매크로가 필요하면 먼저 별도 백업을 확인한다.
 
-| 순서 | [Keychron Launcher](https://launcher.keychron.com/) 화면 | 파일과 기록 범위 |
+| 순서 | [Keychron Launcher][launcher] 화면 | 파일과 기록 범위 |
 | --- | --- | --- |
 | 1 | **Keymap**에서 가져오기 | [k5-pro-superwork-keymap.json](../src/keychron-launcher/k5-pro-superwork-keymap.json) · 네 레이어 전체 |
 | 2 | **Macro**에서 **M0** 선택 → 가져오기 → **저장** | [k5-pro-line-selection.json](../src/keychron-launcher/k5-pro-line-selection.json) · M0 줄 선택, 나머지 15칸 공란 |
@@ -97,7 +97,8 @@ node test/keychron-launcher.mjs --verify "C:\Backup\after-keymap.json" "C:\Backu
 
 - [오프라인 검사](../test/keychron-launcher.mjs)는 변경 10칸을 역으로 복원해 첨부 키맵 배열의 SHA-256과 대조한다. 기기별 원본 매크로 파일은 읽지 않는다. 키맵은 `id=875823696`, `version="1.0.0"`, 레이어마다 6×21칸 중 108키와 비장착 18칸이다. 이 버전 문자열은 파일 형식에 쓰이며 설치된 펌웨어 버전 판정에는 쓸 수 없다.
 - [Keymap 가져오기][mapjs]의 `MD5`는 `JSON.stringify(keymap)`, [Macro 가져오기][macrojs]의 `md5`는 `JSON.stringify(macro) + "875823696"`의 소문자 MD5다. 파일 전체의 해시와 구분한다. M0의 키 누름·해제 6개와 1ms 지연 5개만 허용하며 배포본의 16개 이름은 모두 비워 두었다.
-- **제작 시 별도 검사**에서 [공식 키 위치][matrix] 108개와 [VIA 12 키코드][via]를 대조했다. Launcher의 가져오기·저장 함수와 [전송 코드][mainjs]를 모의 장치에서 실행해 504개 키 전송값, [레이어 상속][layers]을 적용한 432자리, 매크로 54바이트를 확인했다. M0은 Home 누름·해제 → 왼쪽 Shift 누름 → End 누름·해제 → Shift 해제 순서로 종료됐다. M1–M15에는 이벤트가 없었다. 모델 ID 오류, 체크섬 불일치, 매크로 공간 부족과 읽기 결과 변조도 검사했다.
+- **제작 시 별도 검사**에서 [공식 키 위치][matrix] 108개와 [VIA 12 키코드][via]를 대조했다. 당시 Launcher의 가져오기·저장 함수와 전송 코드(`main.90ad3005c22267e4.js`)를 모의 장치에서 실행해 504개 키 전송값, [레이어 상속][layers]을 적용한 432자리, 매크로 54바이트를 확인했다. M0은 Home 누름·해제 → 왼쪽 Shift 누름 → End 누름·해제 → Shift 해제 순서로 종료됐다. M1–M15에는 이벤트가 없었다. 모델 ID 오류, 체크섬 불일치, 매크로 공간 부족과 읽기 결과 변조도 검사했다.
+- 전송 코드의 파일명은 배포마다 달라질 수 있다. 현재 파일은 [Launcher][launcher]의 페이지 소스에서 `main.*.js`를 참조하는 `script` 태그로 확인한다.
 - **실물 확인은 남아 있다.** 이 결과는 [공개 펌웨어의 저장 방식][firmware]과 [매크로 해석 규칙][send]을 대조한 시뮬레이션이다. 이 키맵으로 실제 펌웨어 바이너리 실행, 기기 기록·전원 재연결, USB·블루투스 전송이나 앱별 출력까지 검증하지 않았다.
 
 [stock]: https://github.com/Keychron/qmk_firmware/blob/666862cb8123b64a6b96718d739c6203ad99031f/keyboards/keychron/k5_pro/ansi/rgb/keymaps/via/keymap.c#L52-L58
@@ -111,4 +112,4 @@ node test/keychron-launcher.mjs --verify "C:\Backup\after-keymap.json" "C:\Backu
 [send]: https://github.com/Keychron/qmk_firmware/blob/666862cb8123b64a6b96718d739c6203ad99031f/quantum/dynamic_keymap.c#L303
 [mapjs]: https://launcher.keychron.com/147.8579ae25d72cd65b.js
 [macrojs]: https://launcher.keychron.com/144.ff23c614c19d89bb.js
-[mainjs]: https://launcher.keychron.com/main.90ad3005c22267e4.js
+[launcher]: https://launcher.keychron.com/

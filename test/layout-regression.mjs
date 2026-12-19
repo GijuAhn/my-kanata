@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 
-const revision = '87de4d9bef978110968686d16291cf289c3cd25b';
+// Kanata v1.13.0, published in jtroo/jtroo.github.io.
+const revision = 'b58d389cc5796b4b17b4626e63d081a4f571d2ae';
 const root = 'https://raw.githubusercontent.com/jtroo/jtroo.github.io/' + revision + '/';
 async function download(name, hash) {
   const response = await fetch(root + name);
@@ -15,7 +16,7 @@ async function download(name, hash) {
 
 const [glue, wasm, config, viaFile, winFile, ...diagrams] = await Promise.all([
   download('kanata_wasm.js', 'dc5ff5e02753ac559cdfb1743076c66cff3894ed5d4760979716991c216d6e1e'),
-  download('kanata_wasm_bg.wasm', '5045df95a7f3a539725c3b09400de7f8dc0958b8d262984d71f91721a79182ec'),
+  download('kanata_wasm_bg.wasm', '6b87bedf1a2f1f5f2943c4cc031ba1036d9ccb779a025dea5fe6344effab527c'),
   readFile(new URL('../src/kanata.kbd', import.meta.url), 'utf8'),
   readFile(new URL('../src/keychron-k5-pro-ansi-rgb.layout.json', import.meta.url), 'utf8'),
   readFile(new URL('../src/keychron-k5-pro-ansi-rgb-win.layout.json', import.meta.url), 'utf8'),
@@ -103,6 +104,16 @@ sameKeys(quickSpaceTab, quickSpaceTab);
 const quickSpaceQuote = "d:spc t:25 d:' t:20 u:' t:12 u:spc";
 sameKeys(quickSpaceQuote, quickSpaceQuote);
 sameKeys(fn + tap('tab') + ' u:spc', tap('menu'));
+
+// A key pressed after Shift is released must not turn the queued parenthesis tap into a hold.
+for (const pending of ['spc', 'ralt', 'rctl']) {
+  for (const [shift, digit] of [['lsft', '9'], ['rsft', '0']]) {
+    sameKeys(
+      'd:' + pending + ' t:30 d:' + shift + ' t:20 u:' + shift + ' t:15 d:a t:35 u:a t:18 u:' + pending,
+      'd:' + pending + ' t:5 d:lsft t:5 d:' + digit + ' t:5 u:lsft t:5 u:' + digit + ' t:5 ' + tap('a') + ' u:' + pending,
+    );
+  }
+}
 
 // Only physical Insert forks. G still runs the line macro, and synthetic Insert stays native.
 const selectLine = tap('home') + ' d:lsft t:4 ' + tap('end') + ' u:lsft';
@@ -194,6 +205,16 @@ for (const [key, direction] of Object.entries(mouseWheels)) {
   const inputs = fn + 'd:' + key + ' t:120 u:' + key + ' u:spc';
   const out = events(inputs);
   assert.ok(out.length >= 2 && out.every(s => s === 'scroll:' + direction + ',120'), inputs);
+}
+// Releasing the opposite direction resumes the move or scroll that is still held.
+const mouseAction = key => mouseMoves[key] ? 'out🖰:move ' + mouseMoves[key] : 'scroll:' + mouseWheels[key];
+for (const [a, b] of [['kp4', 'kp6'], ['kp8', 'kp5'], ['kp7', 'kp9']]) {
+  for (const [held, opposite] of [[a, b], [b, a]]) {
+    const inputs = fn + 'd:' + held + ' t:156 d:' + opposite + ' t:123 u:' + opposite + ' t:128 u:' + held + ' t:15 u:spc';
+    const actions = events(inputs).map(event => event.split(',')[0]);
+    const changes = actions.filter((action, i) => action !== actions[i - 1]);
+    assert.deepEqual(changes, [held, opposite, held].map(mouseAction), inputs);
+  }
 }
 for (const [key, button] of Object.entries(mouseButtons)) {
   const inputs = fn + tap(key) + ' u:spc';
